@@ -1,10 +1,10 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings and jokes in 1979–86 arcade games, found by reading the original ROMs and proved in MAME with recordings of real inputs. The individual sections say which triggers were replayed and which entries were read from the ROM table.
+Hidden credits, greetings, jokes and ownership screens in 1979–86 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 ## Eggs table
 
-A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. An Easter egg is a credit, greeting or joke left in for fun, triggered by a player's action. If it was put there to deal with copying, it is a trap or ownership mark, not an Easter egg. ROM text, a dat-file address or a driver comment is context, not an egg.
+This repo holds hidden features outside normal gameplay that are triggered by a player's actions: credits, greetings, jokes and ownership screens, whether or not they were put there to deal with copying. A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. The anti-piracy research stays in arcade-bootleg-traps; player-triggered ownership screens are documented in both repos. ROM text, a dat-file address or a driver comment is context, not an egg.
 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
@@ -12,7 +12,7 @@ A trap is code that punishes a copy. An ownership mark is a hidden notice that p
 
 | Game | Released | Egg | Egg status | Trigger found | Years hidden |
 |---|---|---|---|---|---|
-| Fire One (Exidy) | 1979 | TMI production credits | ★ New trigger (credits listed on the Atari Compendium, TMI entry and Button 2 hold not given) (limited search) | 2026 | 47 |
+| Fire One (Exidy) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
 | Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
@@ -24,7 +24,7 @@ Trigger found means the first trigger found in the sources checked. Years hidden
 
 ## Fire One (Exidy, 1979)
 
-**★ New trigger (credits listed on the Atari Compendium, TMI entry and Button 2 hold not given) (limited search):**
+**★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search):**
 
 In the ROM since 1979; first trigger found in the sources checked: 2026.
 
@@ -89,15 +89,74 @@ Follow the initials-entry steps above with one of the jokes in the table; Button
 
 In the ROM since 1981; first trigger found in the sources checked: 2026.
 
-The 1980 release year and the court's autumn 1981 date for encoding the notice describe different dates. Stand + Cancel held as a hand of two pair or better is scored. See [the ownership mark, steps and GIF](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md) in arcade-bootleg-traps.
+The 1980 release year and the court's autumn 1981 date for encoding the notice describe different dates.
+
+MAME sets `dphl`, `smshilo` and the bootleg `krampcb5`. Intel 8080 at 2 MHz. MAME 0.285, ROMs from 0.277 sets.
+
+**Already published.** The 1986 Andrews opinion credits Robert Battaglia with encoding
+the hidden notice in autumn 1981. It describes an abnormal button sequence and accepts
+the notice's presence in the defendants' game as conclusive proof of copying. MAME's
+`norautp.cpp` historical notes cite the case. Atari Compendium lists the legend and
+Joker Poker 54 in its Easter egg contest.
+[Court opinion](https://law.justia.com/cases/federal/appellate-courts/F2/783/421/41759/),
+[MAME notes](https://github.com/mamedev/mame/blob/master/src/mame/misc/norautp.cpp#L78-L90),
+[contest listing](https://www.ataricompendium.com/game_library/easter_eggs/eastereggcontest.html).
+
+What the research adds is the exact trigger, read in code and run in MAME.
+Hold Stand and Cancel together while a final hand of two pair or better is scored.
+The screen reads `M. KRAMER INC.  9-24-80`, with two spaces before the date.
+The same trigger works in all three sets, including `krampcb5`.
+The link between that bootleg and the historical Joker Poker 54 is not established.
+
+<img src="docs/img/dphl-kramer-legend-pair.gif" width="720" alt="Genuine dphl on both sides. Stand alone gives the ordinary win on the left. Stand plus Cancel shows the Kramer notice on the right. Both continue after release.">
+
+*Left: the same input recording with Cancel blocked at the input port read (Stand only).
+Right: Stand + Cancel. All other inputs match. All game state natural, nothing poked.
+MAME 0.285, frames 300–702. Both sides continue to the Hi-Lo offer after release.
+Made with `kramer/demo_kramer.sh` and `scripts/gif_pair.py`.*
+
+### Player instructions
+
+1. Insert a coin and press **Deal**. One coin at the default switches suffices.
+2. Aim to finish with **two pair or better**. In the recorded deal there were two jacks and two sevens. Press **Hold 3** to select the middle card for replacement, leaving both pairs intact.
+3. Press **Draw**. As soon as the replacement starts, press and hold **Stand and Cancel together**. Have both down before the game finishes scoring the hand.
+4. Keep both held to read the legend beneath the cards. Release either to let scoring continue. If the opportunity passes, play another qualifying hand.
+
+**Read in code.** The choice of card is specific to this deal. The recurring condition is the final hand rank and the two switches held at the scoring check. There is no sequence counter or minimum hold timer in that check. In attract mode the program does not execute it. Waiting for the Hi-Lo offer is too late.
+
+### Proof in MAME
+
+**Ran in MAME.** Fresh NVRAM and configuration, default switches, single ROM folder, 60 Hz. All game state natural, nothing poked. The driver script changes only MAME button fields. The hand on all three replays was J♦ 7♣ A♥ 7♠ J♠. The INPs include release of the chord and the return to scoring.
+
+**Ran in MAME.** Counting callbacks from one, [kramer_legend.lua](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/kramer/kramer_legend.lua) holds Coin 1 on frames 30 to 34, Deal on 45 to 55, Hold 3 on 260 to 270, Draw on 300 to 309, and Stand plus Cancel on 312 to 580, inclusive. The demo playback mode only takes a snapshot. On two further fresh runs of smshilo, omitting either switch preserved the winning hand and suppressed the legend. `proof/negative-Stand-0000.png` and `proof/negative-Cancel-0000.png`.
+
+The original input recordings are retained privately. The historical Joker Poker 54 has not been positively identified with `krampcb5`.
+
+For the anti-piracy side, see [the Kramer research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md).
 
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
 **Previously known (cmonkey, UKVAC, 2016):**
 
-In the ROM since 1983; first trigger found in the sources checked: earlier.
+In the ROM since 1983; first trigger found in the sources checked: cmonkey, UKVAC, July 2016.
 
-With every DIP switch On (which includes free play) and a 4-player game whose players register as ISI, HAR, A·L and ABO, the name-entry screen shows "©KONAMI 1983" and the game stops. See [Konami's ownership signature](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature) in arcade-bootleg-traps.
+Track & Field and Hyper Olympic carry a hidden message, first published by cmonkey on the UKVAC forum in July 2016 ("TnF/Hyper
+Sports initial entry Easter Eggs"). With every DIP switch On (which includes free play) and a 4-player game whose
+players register as ISI, HAR, A·L and ABO, the name-entry screen shows "©KONAMI 1983" and the game stops
+(`$F77D`–`$F78A` test the switches at each game start; `$FA2C`–`$FA8E` compare the names and write the message).
+It changes nothing else, so it reads as an ownership signature: a way to show that a board runs Konami's code,
+which would still work on a straight copy. I've confirmed it from the code and in MAME on `trackfld`, `trackfldc`, `trackfldu`, `hyprolym`, `hyprolyma`, `hyprolymb`, `hyprolymba` and `trackfldnz`.
+
+### Player instructions
+
+1. Set every DIP switch On, including free play.
+2. Start a 4-player game.
+3. Register the four players as ISI, HAR, A·L and ABO.
+4. The name-entry screen shows "©KONAMI 1983" and the game stops.
+
+The trigger is confirmed from code and in MAME; there is no GIF of this particular screen in the source repository. The existing Track & Field GIFs show the copy checks, not the ownership signature.
+
+For the anti-piracy side, see [the Track & Field research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature).
 
 ## Return of the Invaders (Taito, 1985)
 
@@ -199,7 +258,7 @@ Published, and not claimed here:
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
-  The Atari Compendium's Fire One page lists the text and the credits (not fetched for this repo), though it runs "HI SUBODH"
+  The Atari Compendium's Fire One page lists the text and possible credits (not fetched for this repo), though it runs "HI SUBODH"
   into "WASH YOUR MOUTH!", which the ROM dispatches separately.
 
 Not found in the sources checked: Super Speed Race Junior's bump-count trigger; Fire One's Button 2 condition and the TMI
@@ -213,7 +272,7 @@ For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob
 
 TCRF was not checked for these three games; the individual source lists above define the scope of the search.
 
-The TMI label is cautious: the Compendium page was not re-read, so a report of the credits appearing in play cannot be ruled out.
+The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
 
 ## Rerun notes
 
@@ -230,4 +289,4 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 
 ## Related
 
-[arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps) covers traps and ownership marks.
+[arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps) covers traps and the anti-piracy side of ownership marks.
