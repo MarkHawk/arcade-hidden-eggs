@@ -8,12 +8,12 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
-- **Previously known (source):** the steps were already published.
+- **Previously known (source):** the steps were already published. For the Fire One greetings, the known initials and messages are credited under this label; the additional Button 2 condition is documented separately.
 
 | Game | Released | Egg | Egg status | Trigger found | Years hidden |
 |---|---|---|---|---|---|
 | Fire One (Exidy) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 |
-| Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
+| Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | Previously known (Atari Compendium) | earlier | – |
 | Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
 | Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
 | Track & Field / Hyper Olympic (Konami) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – |
@@ -69,11 +69,15 @@ the ROM table; they were not each replayed.
 
 ### Greetings
 
-**★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search):**
+**Previously known (Atari Compendium):**
 
-In the ROM since 1979; first trigger found in the sources checked: 2026.
+In the ROM since 1979; first trigger found in the sources checked: earlier.
 
-Follow the TMI steps above with DBR, TZM, SKO or SKT instead. The other entries were read from the ROM table; they were not each replayed.
+1. Start a one-player game, qualify for the high-score table and let the game end.
+2. On the initials screen, select DBR, TZM, SKO or SKT with the handle, pressing and releasing Button 1 for each letter.
+3. **Hold Button 2 through the post-entry music and message check.** The corresponding greeting appears.
+
+The greetings are previously known from the Atari Compendium. The Button 2 condition was read from the ROM dispatch code and was not found in the sources checked (limited search). These four entries were not individually replayed; the Button 2 condition was demonstrated with TMI.
 
 ### Joke initials
 
