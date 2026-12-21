@@ -1,0 +1,233 @@
+# Hidden arcade Easter eggs
+
+Hidden credits, greetings and jokes in 1979–86 arcade games, found by reading the original ROMs and proved in MAME with recordings of real inputs. The individual sections say which triggers were replayed and which entries were read from the ROM table.
+
+## Eggs table
+
+A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. An Easter egg is a credit, greeting or joke left in for fun, triggered by a player's action. If it was put there to deal with copying, it is a trap or ownership mark, not an Easter egg. ROM text, a dat-file address or a driver comment is context, not an egg.
+
+- **★ New egg (what was known before):** no earlier report of it appearing in play.
+- **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
+- **Previously known (source):** the steps were already published.
+
+| Game | Released | Egg | Egg status | Trigger found | Years hidden |
+|---|---|---|---|---|---|
+| Fire One (Exidy) | 1979 | TMI production credits | ★ New trigger (credits listed on the Atari Compendium, TMI entry and Button 2 hold not given) (limited search) | 2026 | 47 |
+| Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
+| Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
+| Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
+| Track & Field / Hyper Olympic (Konami) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – |
+| Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New egg (names known only as ROM text, MAME driver) | 2026 | 41 |
+| Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
+
+Trigger found means the first trigger found in the sources checked. Years hidden counts from the release year, not from when the egg was programmed.
+
+## Fire One (Exidy, 1979)
+
+**★ New trigger (credits listed on the Atari Compendium, TMI entry and Button 2 hold not given) (limited search):**
+
+In the ROM since 1979; first trigger found in the sources checked: 2026.
+
+**The code.** The initials table starts at `$302E`: three letter codes and a little-endian routine pointer per entry. After a
+high-score entry, the routine at `$2FF0-$302D` reads the ranked record, checks fifteen entries and calls the match, which
+prints inline text. Five of them first call `$3079`: if bit 6 of `(IX+7)` is clear, `$307E-$3082` discards the return
+address and leaves the message path. That bit is the **Button 2** level, kept by the input handler at `$080D-$081D`.
+
+| Initials | Routine | What it shows | Button 2 |
+|---|---|---|---|
+| DBR | `$3083` | HI DAVE / I HOPE / YOU ARE WELL | needed |
+| TZM | `$30B4` | HI TED / THE FORCE / IS WITH US! | needed |
+| SKO | `$30EA` | HI SUSAN / HAVE A NICE DAY | needed |
+| SKT | `$3113` | HI SUBODH | needed |
+| TMI | `$31B4` | FIRE ONE! credits: Technical Magic, Ted Michon, David Rolfe, Susan Ogg, JJ Mallory, "VERSION OF 4 OCT 79" | needed |
+| ASS, FUK, TIT | `$3126` | WASH YOUR MOUTH! | not needed |
+| GOD | `$313D` | I AM HONORED | not needed |
+| DOG | `$3150` | WOOF WOOF | not needed |
+| CAT, COW | `$3160`, `$316C` | MEOW!, MOO! | not needed |
+| SEX | `$3177` | UNAVAILABLE / AT THIS TIME | not needed |
+| RAT | `$319B` | FINK | not needed |
+| DEI | `$31A6` | F E I F | not needed |
+
+**Steps** (TMI): start a one-player game, qualify for the high-score table and let the game end. On the initials screen,
+select T, M and I with the handle, pressing and releasing Button 1 for each letter. **Hold Button 2 through the
+post-entry music and message check.** The credits appear on the left of the game-over screen; their last line gives the
+version date, 4 October 1979. DOG, which is not gated, can be used to check an entry: it shows with Button 2 released.
+
+<img src="docs/img/fireone-tmi-pair.gif" width="720" alt="Fire One game-over screen, two copies side by side after the initials TMI: on the left, with Button 2 held, the FIRE ONE credits scroll (Produced by Technical Magic, Directed by Ted Michon, Written by David Rolfe, Animation by Susan Ogg, Music by JJ Mallory, Version of 4 Oct 79); on the right, with Button 2 released, the table of top players showing only TMI">
+
+*Left: Button 2 held through the check. Right: the same entry with Button 2 released: the table, with no credits. Both in MAME,
+from paired recordings of legitimate inputs assembled by script (coin, DIP, Start and the buttons recorded; the analogue
+paddle positions written into the recording file); playback pokes nothing. Frame 8600. Not yet done by hand.*
+
+**How it was proved.** The base run used the 75-second Game Time DIP, coin at frame 300 and Start at 700; rank 1 came at
+frame 6751. The paddle positions that select T, M and I were encoded into the recording by script; on playback they are
+written at frames 7256, 7355 and 7454. The table check at frame 8383 read `$827E` as `$40` with Button 2 held and the first
+credits line was read at frame 8384; with Button 2 released the same entry read `$827E` as `$00` and the board went back to
+attract by frame 9751. A first DOG attempt stored DAG, because the sharp move from D to O crossed the paddle-wrap clamp at
+`$082C-$0843`; passing through M fixed it, and it showed WOOF WOOF with Button 2 released. The other entries were read from
+the ROM table; they were not each replayed.
+
+### Greetings
+
+**★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search):**
+
+In the ROM since 1979; first trigger found in the sources checked: 2026.
+
+Follow the TMI steps above with DBR, TZM, SKO or SKT instead. The other entries were read from the ROM table; they were not each replayed.
+
+### Joke initials
+
+**Previously known (Atari Compendium):**
+
+In the ROM since 1979; first trigger found in the sources checked: earlier.
+
+Follow the initials-entry steps above with one of the jokes in the table; Button 2 is not needed. Only DOG was replayed here.
+
+## Draw Poker HI-LO / HI-LO Double Up Joker Poker (M. Kramer, 1980)
+
+**★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published):**
+
+In the ROM since 1981; first trigger found in the sources checked: 2026.
+
+The 1980 release year and the court's autumn 1981 date for encoding the notice describe different dates. Stand + Cancel held as a hand of two pair or better is scored. See [the ownership mark, steps and GIF](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md) in arcade-bootleg-traps.
+
+## Track & Field / Hyper Olympic (Konami, 1983)
+
+**Previously known (cmonkey, UKVAC, 2016):**
+
+In the ROM since 1983; first trigger found in the sources checked: earlier.
+
+With every DIP switch On (which includes free play) and a 4-player game whose players register as ISI, HAR, A·L and ABO, the name-entry screen shows "©KONAMI 1983" and the game stops. See [Konami's ownership signature](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature) in arcade-bootleg-traps.
+
+## Return of the Invaders (Taito, 1985)
+
+**★ New egg (names known only as ROM text, MAME driver):**
+
+In the ROM since 1985; first trigger found in the sources checked: 2026.
+
+The game's main ROM holds four lines that nothing in normal play shows: **NOBUO KODERA, AKIRA NAKAKUMA, HIKARU KASAHARA
+and COMIX LTD. 1985**. Another block holds "Programed by NAKAKUMA AKIRA V 1.0
+(85.3.15)": only the surname is read (the main code compares it with `$7B00` to hook in a diagnostic ROM, as MAME's
+driver notes). The strings are identical in all six sets; the bootlegs kept the routine byte for byte.
+
+**Trigger, with real inputs, in all six sets:**
+
+1. In attract mode, hold **1P Start, 2P Start, P1 Left, P1 Fire, P2 Left and P2 Fire** together for a moment (the test
+   held them from frame 500 to 559). The routine at `$04BA` checks all six at once, and the key `$9969-$996A = AA 55`
+   is stored a frame later (frame 503 in the run).
+2. **Keep 2P Start held**, with Left, Right and Fire released on both players. At the next attract screen change the routine
+   at `$1DAE` clears the screen and prints the four lines for the length of that screen's delay. If 2P Start is not held
+   at that moment the key is spent and nothing shows.
+
+In MAME no memory is poked. The inputs came from a Lua script held through MAME's own recording and replay; the
+recording replays to the same read at frame 989 and a no-input control shows nothing. A tap on the tile RAM of both CPUs
+caught a planted "KODERA" and the real combination, and caught nothing in three minutes of plain attract or of attract
+with Service 1 and Tilt pulsed. The strings were read at frames 989 (`retofinv`), 986 (`retofinvb`, `retofinvb1`) and 951
+(`retofinvb2`, `retofinvb3`, `retofinvbv`).
+
+<img src="docs/img/retofinv-credits.gif" width="360" alt="Return of the Invaders attract mode, then the four staff lines NOBUO KODERA, AKIRA NAKAKUMA, HIKARU KASAHARA and COMIX LTD. 1985 on a black screen">
+
+*Genuine `retofinv` in MAME, from a replayed recording of real inputs (six inputs held at frames 500 to 559, then 2P Start
+kept held); nothing poked. The credits appear at frame 989. The captions follow the recorded schedule. The recording is not committed.*
+
+## Super Speed Race Junior (Taito, 1985)
+
+**★ New egg (history.dat gives only the text's address) (limited search):**
+
+In the ROM since 1985; first trigger found in the sources checked: 2026.
+
+**The code.** The roll is drawn by the routine at `$3A39`, whose only caller is the game-end screen code at `$1165`. It holds
+12 records (screen address, attribute, text): "DEVELOPMENT STAFF", "<PRODUCE>", "JUNJI YARITA", "<HARD WARE>", "AKIRA IWAI",
+"<SOFT WARE>", "HIROSHI TINA", "TAKASHI KURIYAMA", "JOHNNY ANKOBA", "<SOUND>", "NAOTO YAGISHITA" and "HISAYOSHI OGURA".
+Nothing else loads the routine or its table. The game-end code scrolls it for about 512 frames.
+
+**The gate** (`$10E8-$10F4`): the roll is drawn only if the credit counter `$E160` is 0 **and** `$E2E8` equals exactly 3.
+Otherwise the code jumps on to the normal return to attract.
+
+- `$E2E8` is written in one place, an `INC` at `$235E`, run when object slot 2 (another vehicle) leaves the screen and
+  `$E2E9` is exactly 7. `$E2E9` is then cleared.
+- `$E2E9` counts side contacts with that slot-2 vehicle, one per push. The push timer `$E2DE` pushes the other vehicle sideways
+  for about 104 frames, so bumps cannot come faster than that.
+- Which slots appear depends on the course. At default DIPs (Normal difficulty, control type 1, which gives course 3) slot 2
+  never appears, so **the roll cannot be earned at the default settings**.
+
+**Steps** (classification: shown by a real trigger, as a DIP setting plus game state):
+
+1. Set the Difficulty DIP to Difficult with Controls Type 1 (course 4), or any other setting that gives course 1, 4 or 6.
+2. In one game, side-bump the same slot-2 vehicle **exactly 7 times** before it leaves the screen (a green motorcycle in the
+   recorded run). Do this for **3 separate vehicles, and no more**: a fourth makes the count 4 and the roll is lost. Eight
+   bumps on one pass do not count.
+3. Let the game end with **no credits left**. The roll scrolls up before the title screen.
+
+**How it was proved.** The proof is a recording of legitimate inputs, assembled by script: the coin was recorded live
+through MAME's recorder; the pedal, the DIP and the steering were written into the recording file by script (MAME 0.285's Lua
+`set_value` on this analogue pedal writes into the coin and tilt bits instead, so the pedal had to be written into the file). The
+steering values came from a bot that read RAM to decide where to steer. On playback the only script reads memory and watches
+writes: it sets no input and pokes nothing. Playback: `$E2E8` is 1 at frame 1855, 2 at 3187 and 3 at 5142, stays 3, and the
+roll's first letter is written to `$C130` at frame 8362. Controls: the same recording with no steering never moves `$E2E8`
+and never draws the roll in 15,000 frames; with default DIPs and `$E2E8` **poked** to 3 at frame 2000 the roll does appear at
+the game end (frame 9466), so the difficulty setting only matters because it decides whether slot 2 is used.
+
+<img src="docs/img/ssrj-staff-roll.gif" width="360" alt="Super Speed Race Junior game-over screen with the DEVELOPMENT STAFF roll scrolling up: PRODUCE Junji Yarita, HARD WARE Akira Iwai, SOFT WARE Hiroshi Tina, Takashi Kuriyama, Johnny Ankoba, SOUND Naoto Yagishita, Hisayoshi Ogura">
+
+*Super Speed Race Junior in MAME: the staff roll at the end of a game with no credits left, from a recording of
+legitimate inputs assembled by script (coin recorded live; pedal, DIP and steering written into the file); playback pokes
+nothing. Difficult DIP, Type 1 controls (course 4); three slot-2 vehicles bumped exactly seven times each. This is an
+every-second-frame copy of the original capture, reduced to 64 colours. Not yet done by hand.*
+
+## Caveats
+
+- MAME 0.285, emulation only, not real hardware.
+- **Neither trigger has been done by hand.** Both proofs are recordings of legitimate inputs assembled by script: the coin
+  and Start were recorded live; the analogue pedal and steering (Super Speed Race Junior), the paddle positions (Fire One)
+  and the DIP were written into the recording file. Playback pokes nothing. The default-DIP roll was shown with `$E2E8`
+  poked, as a control only.
+- The Super Speed Race Junior colour PROM has no known good dump in MAME, so the colours in the picture may differ from a
+  real board's.
+- The other thirteen Fire One initials are accounted for by the ROM table; only TMI, DOG and the Button 2 control were replayed.
+- The credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
+  not tried by hand.
+- "Not found in the sources checked" means not found online, in Computer Archeology, 6502disassembly.com or the
+  arcade history databases, and, except for Time Pilot '84, Gyruss and the eight later games (see the TCRF
+  note above), in TCRF. For Gyruss and those eight, each doc lists the sources it checked: MAME's driver sources and change
+  history, MAME Testers, Arcade Museum forum threads, jammarcade.net, Arcade History, Arcade Database and others. If you know otherwise, open an issue; I'd love to hear it.
+
+### Prior art and sources checked
+
+Published, and not claimed here:
+
+- `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
+  3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
+- `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
+  The Atari Compendium's Fire One page lists the text and the credits (not fetched for this repo), though it runs "HI SUBODH"
+  into "WASH YOUR MOUTH!", which the ROM dispatches separately.
+
+Not found in the sources checked: Super Speed Race Junior's bump-count trigger; Fire One's Button 2 condition and the TMI
+trigger. Sources checked: `history.dat`, the Arcade Database and one web search for Super Speed Race Junior's staff credits; for
+Fire One, `history.dat`, the Atari Compendium listing (from a saved copy, not fetched for this repo) and a supplementary
+search, which returned nothing. The Atari Compendium has no page for Super Speed Race Junior in its arcade list. TCRF was not
+checked: TCRF does not allow automated access.
+
+
+For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. A search for a cheat entry that shows the credits found a cheat file credit list naming the game with no contents. The button combination was not found in the sources checked.
+
+TCRF was not checked for these three games; the individual source lists above define the scope of the search.
+
+The TMI label is cautious: the Compendium page was not re-read, so a report of the credits appearing in play cannot be ruled out.
+
+## Rerun notes
+
+See [ROMLIST.md](ROMLIST.md) for the MAME sets.
+
+The recordings, the scripts that assemble them and the observing Lua scripts are kept outside the repo for now. A recording is
+rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base run with a script, then replayed with
+[`scripts/mame.sh`](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/scripts/mame.sh) using `-playback` and a Lua script that only reads memory. By hand:
+
+- Super Speed Race Junior: set the DIP as above and play the three bumps; watch `$E2E8` rise to 3, then let credits run out.
+- Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
+
+- Return of the Invaders: hold the six inputs for 60 frames in attract and keep 2P Start held.
+
+## Related
+
+[arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps) covers traps and ownership marks.
