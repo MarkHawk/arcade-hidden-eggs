@@ -2,6 +2,10 @@
 
 Hidden credits, greetings, jokes and ownership screens in 1978–86 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
+| [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
+|---|---|
+| <img src="docs/img/bagman-valadon.gif" width="360" alt="Bagman showing the hidden Valadon ownership screen"> | <img src="docs/img/ssrj-staff-roll.gif" width="360" alt="Super Speed Race Junior showing the hidden development staff roll"> |
+
 ## Eggs table
 
 This repo holds hidden features outside normal gameplay that are triggered by a player's actions: credits, greetings, jokes and ownership screens, whether or not they were put there to deal with copying. A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. The anti-piracy research stays in arcade-bootleg-traps; player-triggered ownership screens are documented in both repos. ROM text, a dat-file address or a driver comment is context, not an egg.
@@ -10,35 +14,37 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
 
-| Game | Released | Egg | Egg status | Trigger found | Years hidden |
-|---|---|---|---|---|---|
-| Space Invaders (Taito) | 1978 | "TAITO COP" under the scores | Previously known (TCRF, arcade-history) | earlier | – |
-| Fire One (Exidy) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 |
-| Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
-| Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
-| Straight Flush (Taito) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 |
-| Space Invaders Part II / Deluxe (Taito) | 1979 | "TAITO CORP." under the scores | Previously known (TCRF, Atari Compendium) | earlier | – |
-| Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
-| Space Dungeon (Taito America) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – |
-| Bagman / Le Bagnard / Super Bagman (Valadon Automation) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
-| Zoo Keeper (Taito America) | 1982 | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
-| Track & Field / Hyper Olympic (Konami) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – |
-| Change Lanes (Taito America) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 |
-| Gyrodine / Buzzard (Crux) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
-| Gyrodine / Buzzard (Crux) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
-| Ben Bero Beh (Taito) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – |
-| Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – |
-| Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not) | 2026 | 41 |
-| Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
-| Lady Master of Kung Fu / Nunchackun (Kaneko / Taito) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 |
-| The Fairyland Story (Taito) | 1985 | Staff roll | Previously known (TCRF) | earlier | – |
-| Typhoon Gal (Taito) | 1985 | Special names | Previously known (TCRF) | earlier | – |
-| Halley's Comet (Taito America) | 1986 | Staff list | Previously known (TCRF) | earlier | – |
-| KiKi KaiKai / Knight Boy (Taito) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – |
-| Land Sea Air Squad / Storming Party (Taito) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – |
-| Slap Fight / Alcon (Toaplan / Taito) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – |
+| Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
+|---|---|---|---|---|---|---|
+| [Space Invaders (Taito)](#space-invaders-taito-1978) | 1978 | "TAITO COP" under the scores | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
+| [Fire One (Exidy)](#fire-one-exidy-1979) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 | real inputs, one input written by script |
+| [Fire One (Exidy)](#greetings) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 | ROM table only; not replayed |
+| [Fire One (Exidy)](#joke-initials) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – | DOG: real inputs, one input written by script; others: ROM table only |
+| [Straight Flush (Taito)](#straight-flush-taito-1979) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 | real inputs, one input written by script |
+| [Space Invaders Part II / Deluxe (Taito)](#space-invaders-part-ii--deluxe-taito-1979) | 1979 | "TAITO CORP." under the scores | Previously known (TCRF, Atari Compendium) | earlier | – | real inputs in MAME |
+| [Hi-Lo Double-Up Joker Poker (Kramer)](#draw-poker-hi-lo--hi-lo-double-up-joker-poker-m-kramer-1980) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 | real inputs in MAME |
+| [Space Dungeon (Taito America)](#space-dungeon-taito-america-1981) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
+| [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
+| [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
+| [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
+| [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
+| [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
+| [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
+| [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
+| [Lady Master of Kung Fu / Nunchackun (Kaneko / Taito)](#lady-master-of-kung-fu--nunchackun-kaneko--taito-1985) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 | real inputs in MAME |
+| [The Fairyland Story (Taito)](#the-fairyland-story-taito-1985) | 1985 | Staff roll | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Typhoon Gal (Taito)](#typhoon-gal-taito-1985) | 1985 | Special names | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Halley's Comet (Taito America)](#halleys-comet-taito-america-1986) | 1986 | Staff list | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [KiKi KaiKai / Knight Boy (Taito)](#kiki-kaikai--knight-boy-taito-1986) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
+| [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 
-Trigger found means the first trigger found in the sources checked. Years hidden counts from the release year, not from when the egg was programmed.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings.
+
+Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
 ## Space Invaders (Taito, 1978)
 
@@ -163,7 +169,7 @@ the notice's presence in the defendants' game as conclusive proof of copying. MA
 Joker Poker 54 in its Easter egg contest.
 [Court opinion](https://law.justia.com/cases/federal/appellate-courts/F2/783/421/41759/),
 [MAME notes](https://github.com/mamedev/mame/blob/master/src/mame/misc/norautp.cpp#L78-L90),
-[contest listing](https://www.ataricompendium.com/game_library/easter_eggs/eastereggcontest.html).
+Atari Compendium (Easter Egg Contest).
 
 What the research adds is the exact trigger, read in code and run in MAME.
 Hold Stand and Cancel together while a final hand of two pair or better is scored.
@@ -244,6 +250,8 @@ All 17 MAME sets tested carry the comparison and the text. 14 show it. Three boo
 | `bagmanmc`, `bagmanm2`, `bagmanm3` | bootlegs on Moon Cresta hardware | **not shown**: call blanked |
 
 ## Zoo Keeper (Taito America, 1982)
+
+The title screen and MAME give 1982; some sources give May 1983 as the release date ([arcade-history.com](https://www.arcade-history.com/?id=3258&n=zoo-keeper&page=detail)). The table uses 1982 to match MAME.
 
 **★ New egg (not found in the sources checked) (limited search):**
 
@@ -369,9 +377,10 @@ In the ROM since 1984; first trigger found in the sources checked: earlier.
 
 ## Return of the Invaders (Taito, 1985)
 
-**★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not):**
+**Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets.**
 
-In the ROM since 1985; first trigger found in the sources checked: 2026.
+In the ROM since 1985. Gaming Hell published the two-stage trigger in November 2026, crediting TCRF.
+Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 The game's main ROM holds four lines that nothing in normal play shows: **NOBUO KODERA, AKIRA NAKAKUMA, HIKARU KASAHARA
 and COMIX LTD. 1985**. Another block holds "Programed by NAKAKUMA AKIRA V 1.0
@@ -568,12 +577,12 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 Not in the table above. Each was seen only with a memory write ("poked"), so none is a proven egg. Real-hardware information is welcome.
 
-| Game | What is hidden | Why it is only a candidate |
-|---|---|---|
-| Metal Soldier Isaac II (Taito, 1985), `msisaac` | SEX becomes three red hearts | The score table cannot be reached in MAME: the stand-in for its protection chip resets the phase. Phase poked, letters entered normally |
-| Super Rider (Taito, Venture Line licence, 1983), `suprridr` | "(C) DAIEI CO. LTD" | Hangs off an input bit MAME does not map |
-| Funny Mouse (Taito, Chuo licence, 1982), `funnymou` | "CHUO CO., LTD", then the game freezes | The same kind of unmapped bit, read during play |
-| Fighting Roller / Roller Aces (Kaneko, 1983), `fightrol`, `rollace`, `rollace2` | Screen filled with the KANEKO logo | Hangs off an address MAME does not map; two of the sets also need particular DIP settings |
+| Game | What is hidden | Why it is only a candidate | Evidence |
+|---|---|---|---|
+| Metal Soldier Isaac II (Taito, 1985), `msisaac` | SEX becomes three red hearts | The score table cannot be reached in MAME: the stand-in for its protection chip resets the phase. Phase poked, letters entered normally | poked |
+| Super Rider (Taito, Venture Line licence, 1983), `suprridr` | "(C) DAIEI CO. LTD" | Hangs off an input bit MAME does not map | poked |
+| Funny Mouse (Taito, Chuo licence, 1982), `funnymou` | "CHUO CO., LTD", then the game freezes | The same kind of unmapped bit, read during play | poked |
+| Fighting Roller / Roller Aces (Kaneko, 1983), `fightrol`, `rollace`, `rollace2` | Screen filled with the KANEKO logo | Hangs off an address MAME does not map; two of the sets also need particular DIP settings | poked |
 
 ## Caveats
 
@@ -598,7 +607,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 Published, and not claimed here:
 
 - The rows marked "Previously known" name their sources in the label. These are TCRF, arcade-history, the Atari Compendium,
-  Lost in Translation and the shmups wiki.
+  Lost in Translation, Gaming Hell and the shmups wiki.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -612,7 +621,8 @@ search, which returned nothing. The Atari Compendium has no page for Super Speed
 checked: TCRF does not allow automated access.
 
 
-For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. A search for a cheat entry that shows the credits found a cheat file credit list naming the game with no contents. TCRF has published the six-input attract press. The 2P Start hold at the next attract change was not found in the sources checked.
+For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. Gaming Hell published both stages of the trigger in November 2026, crediting TCRF. What this repo adds is the check of the exact inputs, the timing and the six MAME sets.
+Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
