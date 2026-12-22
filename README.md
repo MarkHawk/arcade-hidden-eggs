@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1979–86 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–86 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 ## Eggs table
 
@@ -12,22 +12,44 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 
 | Game | Released | Egg | Egg status | Trigger found | Years hidden |
 |---|---|---|---|---|---|
+| Space Invaders (Taito) | 1978 | "TAITO COP" under the scores | Previously known (TCRF, arcade-history) | earlier | – |
 | Fire One (Exidy) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
 | Straight Flush (Taito) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 |
+| Space Invaders Part II / Deluxe (Taito) | 1979 | "TAITO CORP." under the scores | Previously known (TCRF, Atari Compendium) | earlier | – |
 | Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
+| Space Dungeon (Taito America) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – |
 | Bagman / Le Bagnard / Super Bagman (Valadon Automation) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
 | Zoo Keeper (Taito America) | 1982 | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
 | Track & Field / Hyper Olympic (Konami) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – |
 | Change Lanes (Taito America) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 |
 | Gyrodine / Buzzard (Crux) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
 | Gyrodine / Buzzard (Crux) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
+| Ben Bero Beh (Taito) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – |
 | Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not) | 2026 | 41 |
 | Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
 | Lady Master of Kung Fu / Nunchackun (Kaneko / Taito) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 |
+| The Fairyland Story (Taito) | 1985 | Staff roll | Previously known (TCRF) | earlier | – |
+| Typhoon Gal (Taito) | 1985 | Special names | Previously known (TCRF) | earlier | – |
+| Halley's Comet (Taito America) | 1986 | Staff list | Previously known (TCRF) | earlier | – |
+| KiKi KaiKai / Knight Boy (Taito) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – |
+| Land Sea Air Squad / Storming Party (Taito) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – |
+| Slap Fight / Alcon (Toaplan / Taito) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – |
 
 Trigger found means the first trigger found in the sources checked. Years hidden counts from the release year, not from when the egg was programmed.
+
+## Space Invaders (Taito, 1978)
+
+**Previously known (TCRF, arcade-history):**
+
+In the ROM since 1978; first trigger found in the sources checked: earlier.
+
+**Steps**, during the attract demo: hold **2P Start + Fire + Left + Right**, then **1P Start + Fire + Left**. "TAITO COP" appears under the scores. Left and Right are needed together. Interpretation: that may not be possible on a cabinet with a joystick.
+
+<img src="docs/img/invaders-taito-cop.gif" width="360" alt="Space Invaders attract demo with TAITO COP written under the scores">
+
+*`invaders` in MAME; inputs set by script, nothing poked. Control: with no inputs nothing appears.*
 
 ## Fire One (Exidy, 1979)
 
@@ -109,6 +131,18 @@ MAME 0.285 maps no control to the serve button (also used to enter letters), whi
 
 *`sflush` in MAME, from a recording with the serve button written in by script; nothing poked. Control: the same Start presses without the serve button show no logo.*
 
+## Space Invaders Part II / Deluxe (Taito, 1979)
+
+**Previously known (TCRF, Atari Compendium):**
+
+In the ROM since 1979; first trigger found in the sources checked: earlier.
+
+**Steps**, during the attract demo: hold **2P Start + Fire + Right**, then **1P Start + Fire + Left**. "TAITO CORP." appears under the scores (`invadpt2`, `invadpt2a`, `invadpt2br`, `invaddlx`, `moonbase`; `moonbasea` shows "NICHIBUTSU.").
+
+<img src="docs/img/invadpt2-taito-corp.gif" width="360" alt="Space Invaders Part II attract demo with TAITO CORP. written under the scores">
+
+*`invadpt2` in MAME; inputs set by script, nothing poked. The other sets named were run with the same inputs.*
+
 ## Draw Poker HI-LO / HI-LO Double Up Joker Poker (M. Kramer, 1980)
 
 **★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published):**
@@ -159,6 +193,25 @@ Made with `kramer/demo_kramer.sh` and `scripts/gif_pair.py`.*
 The original input recordings are retained privately. The historical Joker Poker 54 has not been positively identified with `krampcb5`.
 
 For the anti-piracy side, see [the Kramer research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md).
+
+## Space Dungeon (Taito America, 1981)
+
+**Previously known (TCRF):**
+
+In the ROM since 1981; first trigger found in the sources checked: earlier.
+
+"DESIGNED AND PROGRAMMED BY / REXFORD AYERS BATTENBERG / FOR / TAITO AMERICA CORP" appears on the high-score page.
+
+**Steps**, on the high-score page, each within 40 frames of the one before:
+
+1. Hold both Starts, left stick Up-Left and right stick Down-Right.
+2. Left stick Up.
+3. 1P Start.
+4. Right stick Down.
+
+<img src="docs/img/sdungeon-credit.gif" width="360" alt="Space Dungeon high-score page with the credit DESIGNED AND PROGRAMMED BY REXFORD AYERS BATTENBERG FOR TAITO AMERICA CORP">
+
+*`sdungeon` in MAME; inputs set by script, nothing poked. Also run on `sdungeona`.*
 
 ## Bagman / Le Bagnard / Super Bagman (Valadon Automation, 1982)
 
@@ -244,6 +297,20 @@ Interpretation: the picture looks like a toilet roll, which fits the initials.
 <img src="docs/img/changela-shid.gif" width="360" alt="Change Lanes high-score table with a small brown picture drawn over the name in seventh place">
 
 *`changela` in MAME, from a recording of real digital inputs; nothing poked. To reach the score, Controls was set to joystick and both collision switches were off; the check reads none of them. Control: entering S, H, D in three letters shows no picture.*
+
+## Ben Bero Beh (Taito, 1984)
+
+**Previously known (TCRF, arcade-history):**
+
+In the ROM since 1984; first trigger found in the sources checked: earlier.
+
+"COPYRIGHT BY KUMAGAYA TSC" appears with a small red bear.
+
+**Steps:** at GAME OVER, hold both Start buttons and press player 1's two buttons together **exactly twice**, within about 1.5 seconds.
+
+<img src="docs/img/benberob-kumagaya.gif" width="360" alt="Ben Bero Beh screen reading COPYRIGHT BY KUMAGAYA TSC above a small red bear labelled TSC">
+
+*`benberob` in MAME, from a recording of real inputs; nothing poked. Control: pressing the two buttons once shows no credit.*
 
 ## Gyrodine / Buzzard (Crux, 1984)
 
@@ -346,6 +413,41 @@ legitimate inputs assembled by script (coin recorded live; pedal, DIP and steeri
 nothing. Difficult DIP, Type 1 controls (course 4); three slot-2 vehicles bumped exactly seven times each. This is an
 every-second-frame copy of the original capture, reduced to 64 colours. Not yet done by hand.*
 
+## The Fairyland Story (Taito, 1985)
+
+**Previously known (TCRF):**
+
+In the ROM since 1985; first trigger found in the sources checked: earlier.
+
+**Steps:** insert a real coin, play, and leave no credits. Hold player 1's **Button 1** as the game ends, or after finishing your name on the high-score screen. The staff roll plays. A service credit does not count.
+
+<img src="docs/img/flstory-staff.gif" width="360" alt="The Fairyland Story staff roll listing names beside a tower of blocks">
+
+*`flstory` in MAME, from a recording of real inputs; nothing poked. Control: without the button the normal title shows. Also run on `flstoryo`.*
+
+## Typhoon Gal (Taito, 1985)
+
+**Previously known (TCRF):**
+
+In the ROM since 1985; first trigger found in the sources checked: earlier.
+
+Onna Sanshirou: rude words and six staff names get their own replies in the ranking table.
+
+**Steps:** score more than the lowest entry (55,000) and enter the name. ♥ and ★ are the heart and star on the letter grid.
+
+| Name entered | Table shows |
+|---|---|
+| H.ARASHI♥★ | DARUI ! |
+| S.KATO♥★♥★ | SHUJI ! |
+| K.YAMADA♥★ | BAKABON ! |
+| T.NAKASE♥★ | TAKAFUMI.N |
+| Y.TANAKA♥★ | FUJISHIRO. |
+| ♥ KURANAGA | SATOSHI.K |
+
+<img src="docs/img/onna34ro-arashi.gif" width="360" alt="Typhoon Gal best ten table with DARUI ! in first place">
+
+*`onna34ro` in MAME, from a recording of real inputs; nothing poked. The Invulnerability switch was on while the score was built; the name check does not read it. Control: H.ARASHI without the symbols stays as typed.*
+
 ## Lady Master of Kung Fu / Nunchackun (Kaneko / Taito, 1985)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -359,6 +461,72 @@ Every remaining credit is wiped, along with any part-paid coins.
 <img src="docs/img/ladymstr-credit-wipe.gif" width="360" alt="Lady Master of Kung Fu started with four coins in; after the game the title sequence returns with no credits">
 
 *`ladymstr` in MAME, from a recording of real inputs; nothing poked: four coins, then the chord with Start; the count goes from 4 to 0. Control: holding Up only takes it from 4 to 3. Also run on `ladymstra` and `nunchaku`.*
+
+## Halley's Comet (Taito America, 1986)
+
+**Previously known (TCRF):**
+
+In the ROM since 1986; first trigger found in the sources checked: earlier.
+
+A hidden ten-line staff list. **Steps:** when an area opens (RESCUE THE ... FROM THE COMETS !), fly to the top of the screen before the planet scrolls away: "DO NOT ERASE !" appears. Do the same with **player 2's fire button held** and the line changes with the area: areas 1, 4, 7 and so on up to 28.
+
+| Animation | All ten lines |
+|---|---|
+| <img src="docs/img/halleysc-donot-erase.gif" width="360" alt="Halley's Comet opening message with DO NOT ERASE ! above it"> | <img src="docs/img/halleysc-staff-all.png" width="360" alt="The ten hidden lines of the Halley's Comet staff list, one per area"> |
+
+*`halleysc` in MAME, from recordings of real inputs; nothing poked. Later areas were reached with the game's own Start Area, Invincibility and Infinite Lives switches, which the staff code does not read. The area 4 line also shows on `halleysc87`, `halleyscj` and `halleyscja`.*
+
+## KiKi KaiKai / Knight Boy (Taito, 1986)
+
+**Previously known (TCRF, arcade-history):**
+
+In the ROM since 1986; first trigger found in the sources checked: earlier.
+
+**Steps:** let a game end with no credits left and hold **Up and nothing else** as GAME OVER finishes. A small red bear appears on the title page. Put a coin in while it shows and start: the game gives one life more than the switch setting.
+
+<img src="docs/img/kikikai-extra-life.gif" width="360" alt="KiKi KaiKai title page with a small red bear in a green field above the TAITO logo">
+
+*`kikikai` in MAME, from a recording of real inputs; nothing poked. Control: letting go of Up just before the test shows no bear and no extra life. Also run on `knightb`.*
+
+## Land Sea Air Squad / Storming Party (Taito, 1986)
+
+**Previously known (TCRF):**
+
+In the ROM since 1986; first trigger found in the sources checked: earlier.
+
+**Steps:** after ROUND n CLEAR, with the stick centred as the round clears, enter one of these before the soldier walks on. U, D, L and R are the stick directions.
+
+| Code (11 moves) | Result |
+|---|---|
+| U U R R R D D D D D D | Taito copyright line and 10 points |
+| U D R L U D R L D D D | "KEY WORD 2.3.6" and 7,770 points |
+| L U D R R U L U L D D | "POWER UP !!" and 30 points |
+
+| Copyright line | KEY WORD |
+|---|---|
+| <img src="docs/img/lsasquad-original.gif" width="360" alt="Round clear screen with the Taito America copyright and ORIGINAL GAME"> | <img src="docs/img/lsasquad-keyword.gif" width="360" alt="Round clear screen with KEY WORD 2.3.6"> |
+| <img src="docs/img/lsasquad-powerup.gif" width="360" alt="Round clear screen with POWER UP !!"> | |
+
+*`lsasquad` in MAME, from recordings of real inputs; nothing poked. Round 1 was played with the Invulnerability switch on; the code check does not read it. Also run on `storming`.*
+
+## Slap Fight / Alcon (Toaplan / Taito, 1986)
+
+**Previously known (Lost in Translation, arcade-history, shmups wiki):**
+
+In the ROM since 1986; first trigger found in the sources checked: earlier.
+
+**Steps:**
+
+- **Zero-score power-up:** score nothing at all, then lose the ship. The next one arrives with wings, side shots, shield and 1,000 points. In area 4 or later the game also jumps far ahead with a large bonus.
+- **SPEED lit:** hold exactly **Up + Right + both buttons** as a ship appears.
+- **10,000 points:** hold exactly **Down + Left + Button 2** as the first ship appears. The score on screen changes when you next score.
+
+| Zero-score warp | SPEED lit |
+|---|---|
+| <img src="docs/img/slapfigh-warp.gif" width="360" alt="Slap Fight ship arriving fully equipped with the score at 180,000"> | <img src="docs/img/slapfigh-star.gif" width="360" alt="Slap Fight first ship with SPEED already lit in the power-up bar"> |
+| <img src="docs/img/slapfigh-score.gif" width="360" alt="Slap Fight score reading 10,500 early in the first area"> | |
+
+*Top left: zero-score warp. Top right: SPEED chord. Below: 10,000 bonus. `slapfigh` in MAME, from recordings made by a script that reads memory to steer and presses only the controls; nothing poked. The warp was also run on the other five sets and both chords on `alcon`.*
 
 ## Caveats
 
