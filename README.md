@@ -27,6 +27,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | Gyrodine / Buzzard (Crux) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
 | Gyrodine / Buzzard (Crux) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
 | Ben Bero Beh (Taito) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – |
+| Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – |
 | Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not) | 2026 | 41 |
 | Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
 | Lady Master of Kung Fu / Nunchackun (Kaneko / Taito) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 |
@@ -332,6 +333,29 @@ Player 1's Button 1 with player 2's Button 2 works too (tested on the `gyrodine`
 | <img src="docs/img/gyrodine-title.gif" width="360" alt="Gyrodine title page with PROGRAMED BY AIM in place of the score table"> | <img src="docs/img/gyrodine-gameover.gif" width="360" alt="Gyrodine game over screen reading UNLUCKY MATA KITENE!!"> |
 
 *`gyrodine` in MAME, from recordings of real inputs; nothing poked. Controls: with nothing held the title shows the score table; with Button 1 alone the game ends with GAME OVER.*
+
+## SEX-name replies (Taito, 1984–86)
+
+**Previously known (TCRF notes most Taito games replace SEX in the score table):**
+
+In the ROM since 1984; first trigger found in the sources checked: earlier.
+
+**Steps:** enter **SEX** as your name.
+
+| Game and set | What it shows |
+|---|---|
+| Field Day (`fieldday`, `undoukai`, 1984), name screen at the start | XXX, with a sound and a pause |
+| The Fairyland Story (`flstory`, `flstoryo`, 1985), high-score table | H ! |
+| Halley's Comet (all five sets, 1986), BEST 5 table | H ! |
+| N.Y. Captor (`nycaptor`, 1985), name board (shoot the letters) | three small round symbols, after a flash of colour |
+
+| Field Day | The Fairyland Story |
+|---|---|
+| <img src="docs/img/fieldday-sex.gif" width="360" alt="Field Day scoreboard showing XXX as the player's name"> | <img src="docs/img/flstory-sex.gif" width="360" alt="The Fairyland Story best five with H ! in second place"> |
+| **Halley's Comet** | **N.Y. Captor** |
+| <img src="docs/img/halleysc-sex.gif" width="360" alt="Halley's Comet BEST 5 with H ! in first place"> | <img src="docs/img/nycaptor-sex.gif" width="360" alt="N.Y. Captor best five with three round symbols as the first name"> |
+
+*All in MAME, from recordings, nothing poked. N.Y. Captor's gun positions were written into the recording by script. Operator switches were used in some games to reach the score (N.Y. Captor, Halley's Comet and The Fairyland Story); the name checks do not read them.*
 
 ## Return of the Invaders (Taito, 1985)
 
