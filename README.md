@@ -23,7 +23,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | Change Lanes (Taito America) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 |
 | Gyrodine / Buzzard (Crux) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
 | Gyrodine / Buzzard (Crux) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
-| Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New egg (names known only as ROM text, MAME driver) | 2026 | 41 |
+| Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not) | 2026 | 41 |
 | Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
 | Lady Master of Kung Fu / Nunchackun (Kaneko / Taito) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 |
 
@@ -268,7 +268,7 @@ Player 1's Button 1 with player 2's Button 2 works too (tested on the `gyrodine`
 
 ## Return of the Invaders (Taito, 1985)
 
-**★ New egg (names known only as ROM text, MAME driver):**
+**★ New trigger (six-input attract press published on TCRF; the 2P Start hold at the next attract change, which actually shows the credits, was not):**
 
 In the ROM since 1985; first trigger found in the sources checked: 2026.
 
@@ -277,14 +277,18 @@ and COMIX LTD. 1985**. Another block holds "Programed by NAKAKUMA AKIRA V 1.0
 (85.3.15)": only the surname is read (the main code compares it with `$7B00` to hook in a diagnostic ROM, as MAME's
 driver notes). The strings are identical in all six sets; the bootlegs kept the routine byte for byte.
 
-**Trigger, with real inputs, in all six sets:**
+**Steps.** The six-input press only arms the credits; 2P Start at the next screen change shows them.
 
-1. In attract mode, hold **1P Start, 2P Start, P1 Left, P1 Fire, P2 Left and P2 Fire** together for a moment (the test
-   held them from frame 500 to 559). The routine at `$04BA` checks all six at once, and the key `$9969-$996A = AA 55`
-   is stored a frame later (frame 503 in the run).
-2. **Keep 2P Start held**, with Left, Right and Fire released on both players. At the next attract screen change the routine
-   at `$1DAE` clears the screen and prints the four lines for the length of that screen's delay. If 2P Start is not held
-   at that moment the key is spent and nothing shows.
+1. In attract mode, press all six together once: **P1 Left, P1 Fire, 1P Start, P2 Left, P2 Fire and 2P Start**. The routine
+   at `$04BA` needs all six at once, and stores the key `$9969-$996A = AA 55`.
+2. Let go.
+3. Have **2P Start** down, with Left, Right and Fire released on both players, when the attract screen next changes. It does
+   not need to stay held in between. The routine at `$1DAE` then prints the four lines for the length of that screen's
+   delay.
+
+Holding all six right through does not work, because Left and Fire must be released at step 3. Leaving out any one of the
+six never armed it (six runs on `retofinv`). The shortest form above was tested on `retofinv` and `retofinvb1`. The form
+with 2P Start kept held after step 1 was run in all six sets.
 
 In MAME no memory is poked. The inputs came from a Lua script held through MAME's own recording and replay; the
 recording replays to the same read at frame 989 and a no-input control shows nothing. A tap on the tile RAM of both CPUs
@@ -366,7 +370,7 @@ Every remaining credit is wiped, along with any part-paid coins.
 - The Super Speed Race Junior colour PROM has no known good dump in MAME, so the colours in the picture may differ from a
   real board's.
 - The other thirteen Fire One initials are accounted for by the ROM table; only TMI, DOG and the Button 2 control were replayed.
-- The credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
+- The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
 - "Not found in the sources checked" means not found online, in Computer Archeology, 6502disassembly.com or the
   arcade history databases, and, except for Time Pilot '84, Gyruss and the eight later games (see the TCRF
@@ -390,9 +394,9 @@ search, which returned nothing. The Atari Compendium has no page for Super Speed
 checked: TCRF does not allow automated access.
 
 
-For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. A search for a cheat entry that shows the credits found a cheat file credit list naming the game with no contents. The button combination was not found in the sources checked.
+For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. A search for a cheat entry that shows the credits found a cheat file credit list naming the game with no contents. TCRF has published the six-input attract press. The 2P Start hold at the next attract change was not found in the sources checked.
 
-TCRF was not checked for these three games; the individual source lists above define the scope of the search.
+TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
 
@@ -407,7 +411,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Super Speed Race Junior: set the DIP as above and play the three bumps; watch `$E2E8` rise to 3, then let credits run out.
 - Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
 
-- Return of the Invaders: hold the six inputs for 60 frames in attract and keep 2P Start held.
+- Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
 ## Related
 
