@@ -15,10 +15,17 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | Fire One (Exidy) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 |
 | Fire One (Exidy) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – |
+| Straight Flush (Taito) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 |
 | Hi-Lo Double-Up Joker Poker (Kramer) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 |
+| Bagman / Le Bagnard / Super Bagman (Valadon Automation) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
+| Zoo Keeper (Taito America) | 1982 | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 |
 | Track & Field / Hyper Olympic (Konami) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – |
+| Change Lanes (Taito America) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 |
+| Gyrodine / Buzzard (Crux) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
+| Gyrodine / Buzzard (Crux) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 |
 | Return of the Invaders (Taito) | 1985 | Hidden staff credits | ★ New egg (names known only as ROM text, MAME driver) | 2026 | 41 |
 | Super Speed Race Junior (Taito) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 |
+| Lady Master of Kung Fu / Nunchackun (Kaneko / Taito) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 |
 
 Trigger found means the first trigger found in the sources checked. Years hidden counts from the release year, not from when the egg was programmed.
 
@@ -83,6 +90,25 @@ In the ROM since 1979; first trigger found in the sources checked: earlier.
 
 Follow the initials-entry steps above with one of the jokes in the table; Button 2 is not needed. Only DOG was replayed here.
 
+## Straight Flush (Taito, 1979)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1979; first trigger found in the sources checked: 2026.
+
+A small TAITO logo appears at the top right of the title page. It is built from three spare characters at the end of the game's font.
+
+**Steps**, in attract mode:
+
+1. Hold both Start buttons and press the serve button 16 times.
+2. Then hold the serve button and press 2P Start 16 times.
+
+MAME 0.285 maps no control to the serve button (also used to enter letters), which the game reads as bit `$08` of `$800B`. Interpretation: it is the cabinet's button beside the paddle knob. The Start presses were recorded normally; the button was written into the recording by script.
+
+<img src="docs/img/sflush-taito-logo.gif" width="360" alt="Straight Flush title page with a small TAITO logo at the top right of the playfield">
+
+*`sflush` in MAME, from a recording with the serve button written in by script; nothing poked. Control: the same Start presses without the serve button show no logo.*
+
 ## Draw Poker HI-LO / HI-LO Double Up Joker Poker (M. Kramer, 1980)
 
 **★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published):**
@@ -134,6 +160,47 @@ The original input recordings are retained privately. The historical Joker Poker
 
 For the anti-piracy side, see [the Kramer research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md).
 
+## Bagman / Le Bagnard / Super Bagman (Valadon Automation, 1982)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1982; first trigger found in the sources checked: 2026.
+
+The screen reads "CE JEU LE BAGNARD A ETE CREE PAR VALADON AUTOMATION" (this game, Le Bagnard, was created by Valadon Automation), and the game freezes. It is an ownership screen: see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982).
+
+**Steps:** during play, hold **Up + Button 1 + 1P Start + Coin 1** together. On the Super Bagman sets MAME calls the start input "P1 Button 2". It does not work in attract mode. The colour of the text depends on what the game was doing when it froze, so on some sets it is dark blue on black and it can blink.
+
+<img src="docs/img/bagman-valadon.gif" width="360" alt="Bagman during play, then the message CE JEU LE BAGNARD A ETE CREE PAR VALADON AUTOMATION across the top of the frozen screen">
+
+*`bagman` in MAME, from a recording of real inputs; nothing poked. Control: the same recording without Start and Coin 1 shows no message.*
+
+All 17 MAME sets tested carry the comparison and the text. 14 show it. Three bootlegs on Moon Cresta hardware keep the code but have the call to it replaced with three NOPs.
+
+| Sets | Made by (from MAME) | Result in MAME |
+|---|---|---|
+| `bagman`, `bagnard`, `bagnarda`, `sbagman`, `sbagman2` | Valadon Automation | shown |
+| `bagnardi`, `bagnardio`, `sbagmani` | Valadon Automation (Itisa licence) | shown |
+| `bagmans`, `bagmans3`, `bagmans4`, `sbagmans` | Valadon Automation (Stern licence) | shown |
+| `bagmanj` | Valadon Automation (Taito licence) | shown |
+| `bagmanf` | bootleg on Crazy Kong hardware | shown |
+| `bagmanmc`, `bagmanm2`, `bagmanm3` | bootlegs on Moon Cresta hardware | **not shown**: call blanked |
+
+## Zoo Keeper (Taito America, 1982)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1982; first trigger found in the sources checked: 2026.
+
+The attract demo shows "COPYRIGHT 1982 / TAITO AMERICA / PROGRAMMED BY / JOHN P. MORGAN" for about half a second. The text is stored XOR `$AA`, so a plain search of the ROM does not find it.
+
+**Steps:** during the attract demo, press **Up + Left + Jump + both Starts** together.
+
+It needs Up and Left closed in the same frame, so an 8-way stick, or a 4-way stick passing through a diagonal. MAME defines a 4-way stick. This was shown in MAME with the diagonal written into the recording. Confirmation on a real cabinet is welcome.
+
+<img src="docs/img/zookeep-credit.gif" width="360" alt="Zoo Keeper attract demo with COPYRIGHT 1982, TAITO AMERICA, PROGRAMMED BY JOHN P. MORGAN written over the zoo">
+
+*`zookeep` in MAME; inputs set by script, nothing poked. Control: a run without the chord shows no text. The same code is in `zookeep2` and `zookeep3`.*
+
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
 **Previously known (cmonkey, UKVAC, 2016):**
@@ -157,6 +224,47 @@ which would still work on a straight copy. I've confirmed it from the code and i
 The trigger is confirmed from code and in MAME; there is no GIF of this particular screen in the source repository. The existing Track & Field GIFs show the copy checks, not the ownership signature.
 
 For the anti-piracy side, see [the Track & Field research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature).
+
+## Change Lanes (Taito America, 1983)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1983; first trigger found in the sources checked: 2026.
+
+The game is credited to Software and Hardware Innovative Technologies.
+
+**Steps:**
+
+1. Make the high-score table (the default tenth place is 180,986) and enter **S, H, I**.
+2. A fourth letter is then allowed. Make it **D**. It replaces the I on screen, so the table reads SHD.
+3. Play another game that sets no high score. The table at the end of it draws a small brown picture over that name.
+
+Interpretation: the picture looks like a toilet roll, which fits the initials.
+
+<img src="docs/img/changela-shid.gif" width="360" alt="Change Lanes high-score table with a small brown picture drawn over the name in seventh place">
+
+*`changela` in MAME, from a recording of real digital inputs; nothing poked. To reach the score, Controls was set to joystick and both collision switches were off; the check reads none of them. Control: entering S, H, D in three letters shows no picture.*
+
+## Gyrodine / Buzzard (Crux, 1984)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1984; first trigger found in the sources checked: 2026.
+
+Two messages share one test: both fire buttons held.
+
+**Steps:**
+
+- **"PROGRAMED BY AIM":** in attract mode, hold **Button 1 + Button 2** as the title page draws its text. It replaces the score table.
+- **"UNLUCKY MATA KITENE!!":** hold **Button 1 + Button 2** as your last life ends. It replaces "GAME OVER".
+
+Player 1's Button 1 with player 2's Button 2 works too (tested on the `gyrodine` title page). The sets are `gyrodine`, `gyrodinet` (Taito licence) and `buzzard`.
+
+| Title page | Game over |
+|---|---|
+| <img src="docs/img/gyrodine-title.gif" width="360" alt="Gyrodine title page with PROGRAMED BY AIM in place of the score table"> | <img src="docs/img/gyrodine-gameover.gif" width="360" alt="Gyrodine game over screen reading UNLUCKY MATA KITENE!!"> |
+
+*`gyrodine` in MAME, from recordings of real inputs; nothing poked. Controls: with nothing held the title shows the score table; with Button 1 alone the game ends with GAME OVER.*
 
 ## Return of the Invaders (Taito, 1985)
 
@@ -233,6 +341,20 @@ the game end (frame 9466), so the difficulty setting only matters because it dec
 legitimate inputs assembled by script (coin recorded live; pedal, DIP and steering written into the file); playback pokes
 nothing. Difficult DIP, Type 1 controls (course 4); three slot-2 vehicles bumped exactly seven times each. This is an
 every-second-frame copy of the original capture, reduced to 64 colours. Not yet done by hand.*
+
+## Lady Master of Kung Fu / Nunchackun (Kaneko / Taito, 1985)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1985; first trigger found in the sources checked: 2026.
+
+Every remaining credit is wiped, along with any part-paid coins.
+
+**Steps:** with credits in, hold player 1 **Up + Button 1** while pressing Start. The game starts and no credits are left after it. Interpretation: possibly a developer shortcut; an operator function is another reading.
+
+<img src="docs/img/ladymstr-credit-wipe.gif" width="360" alt="Lady Master of Kung Fu started with four coins in; after the game the title sequence returns with no credits">
+
+*`ladymstr` in MAME, from a recording of real inputs; nothing poked: four coins, then the chord with Start; the count goes from 4 to 0. Control: holding Up only takes it from 4 to 3. Also run on `ladymstra` and `nunchaku`.*
 
 ## Caveats
 
