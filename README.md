@@ -552,10 +552,24 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 *Top left: zero-score warp. Top right: SPEED chord. Below: 10,000 bonus. `slapfigh` in MAME, from recordings made by a script that reads memory to steer and presses only the controls; nothing poked. The warp was also run on the other five sets and both chords on `alcon`.*
 
+## Candidates
+
+Not in the table above. Each was seen only with a memory write ("poked"), so none is a proven egg. Real-hardware information is welcome.
+
+| Game | What is hidden | Why it is only a candidate |
+|---|---|---|
+| Metal Soldier Isaac II (Taito, 1985), `msisaac` | SEX becomes three red hearts | The score table cannot be reached in MAME: the stand-in for its protection chip resets the phase. Phase poked, letters entered normally |
+| Super Rider (Taito, Venture Line licence, 1983), `suprridr` | "(C) DAIEI CO. LTD" | Hangs off an input bit MAME does not map |
+| Funny Mouse (Taito, Chuo licence, 1982), `funnymou` | "CHUO CO., LTD", then the game freezes | The same kind of unmapped bit, read during play |
+| Fighting Roller / Roller Aces (Kaneko, 1983), `fightrol`, `rollace`, `rollace2` | Screen filled with the KANEKO logo | Hangs off an address MAME does not map; two of the sets also need particular DIP settings |
+
 ## Caveats
 
 - MAME 0.285, emulation only, not real hardware.
-- **Neither trigger has been done by hand.** Both proofs are recordings of legitimate inputs assembled by script: the coin
+- The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
+  input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
+  written into the recording by script. Their recordings and scripts are not in this repo.
+- **Neither the Fire One nor the Super Speed Race Junior trigger has been done by hand.** Both proofs are recordings of legitimate inputs assembled by script: the coin
   and Start were recorded live; the analogue pedal and steering (Super Speed Race Junior), the paddle positions (Fire One)
   and the DIP were written into the recording file. Playback pokes nothing. The default-DIP roll was shown with `$E2E8`
   poked, as a control only.
@@ -564,15 +578,15 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 - The other thirteen Fire One initials are accounted for by the ROM table; only TMI, DOG and the Button 2 control were replayed.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" means not found online, in Computer Archeology, 6502disassembly.com or the
-  arcade history databases, and, except for Time Pilot '84, Gyruss and the eight later games (see the TCRF
-  note above), in TCRF. For Gyruss and those eight, each doc lists the sources it checked: MAME's driver sources and change
-  history, MAME Testers, Arcade Museum forum threads, jammarcade.net, Arcade History, Arcade Database and others. If you know otherwise, open an issue; I'd love to hear it.
+- "Not found in the sources checked" rests on the sources listed below for each game. For the other rows added from the
+  Taito and Bagman work it rests on a limited search. If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
 
 Published, and not claimed here:
 
+- The rows marked "Previously known" name their sources in the label. These are TCRF, arcade-history, the Atari Compendium,
+  Lost in Translation and the shmups wiki.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
