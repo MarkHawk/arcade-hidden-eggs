@@ -119,6 +119,8 @@ Follow the initials-entry steps above with one of the jokes in the table; Button
 
 In the ROM since 1979; first trigger found in the sources checked: 2026.
 
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
 A small TAITO logo appears at the top right of the title page. It is built from three spare characters at the end of the game's font.
 
 **Steps**, in attract mode:
@@ -220,6 +222,8 @@ In the ROM since 1981; first trigger found in the sources checked: earlier.
 
 In the ROM since 1982; first trigger found in the sources checked: 2026.
 
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
 The screen reads "CE JEU LE BAGNARD A ETE CREE PAR VALADON AUTOMATION" (this game, Le Bagnard, was created by Valadon Automation), and the game freezes. It is an ownership screen: see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982).
 
 **Steps:** during play, hold **Up + Button 1 + 1P Start + Coin 1** together. On the Super Bagman sets MAME calls the start input "P1 Button 2". It does not work in attract mode. The colour of the text depends on what the game was doing when it froze, so on some sets it is dark blue on black and it can blink.
@@ -244,6 +248,8 @@ All 17 MAME sets tested carry the comparison and the text. 14 show it. Three boo
 **★ New egg (not found in the sources checked) (limited search):**
 
 In the ROM since 1982; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
 
 The attract demo shows "COPYRIGHT 1982 / TAITO AMERICA / PROGRAMMED BY / JOHN P. MORGAN" for about half a second. The text is stored XOR `$AA`, so a plain search of the ROM does not find it.
 
@@ -285,6 +291,8 @@ For the anti-piracy side, see [the Track & Field research in arcade-bootleg-trap
 
 In the ROM since 1983; first trigger found in the sources checked: 2026.
 
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
 The game is credited to Software and Hardware Innovative Technologies.
 
 **Steps:**
@@ -318,6 +326,8 @@ In the ROM since 1984; first trigger found in the sources checked: earlier.
 **★ New egg (not found in the sources checked) (limited search):**
 
 In the ROM since 1984; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
 
 Two messages share one test: both fire buttons held.
 
@@ -478,6 +488,8 @@ Onna Sanshirou: rude words and six staff names get their own replies in the rank
 
 In the ROM since 1985; first trigger found in the sources checked: 2026.
 
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
 Every remaining credit is wiped, along with any part-paid coins.
 
 **Steps:** with credits in, hold player 1 **Up + Button 1** while pressing Start. The game starts and no credits are left after it. Interpretation: possibly a developer shortcut; an operator function is another reading.
@@ -578,8 +590,8 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The other thirteen Fire One initials are accounted for by the ROM table; only TMI, DOG and the Button 2 control were replayed.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the other rows added from the
-  Taito and Bagman work it rests on a limited search. If you know of an earlier report, open an issue; I'd love to hear it.
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito and Bagman eggs it rests on a limited
+  search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
 
@@ -605,6 +617,8 @@ For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
+
+Sources checked for the new Taito and Bagman eggs (December 2026, web search): Wikipedia, the Killer List of Videogames / Museum of the Game (arcade-museum.com), arcade-history.com, MobyGames, Lost in Translation (exotica.org.uk), StrategyWiki, shmups.wiki and the shmups forum, Hardcore Gaming 101, and search-engine summaries of The Cutting Room Floor and the Atari Compendium (pages not opened). GameFAQs and KLOV/UKVAC forum threads were not searched individually.
 
 ## Rerun notes
 
