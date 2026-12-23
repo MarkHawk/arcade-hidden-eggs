@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–86 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–87 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -23,6 +23,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Straight Flush (Taito)](#straight-flush-taito-1979) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 | real inputs, one input written by script |
 | [Space Invaders Part II / Deluxe (Taito)](#space-invaders-part-ii--deluxe-taito-1979) | 1979 | "TAITO CORP." under the scores | Previously known (TCRF, Atari Compendium) | earlier | – | real inputs in MAME |
 | [Hi-Lo Double-Up Joker Poker (Kramer)](#draw-poker-hi-lo--hi-lo-double-up-joker-poker-m-kramer-1980) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 | real inputs in MAME |
+| [Space Panic (Universal)](#space-panic-universal-1980) | 1980 | Second "UNIVERSAL" line (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 46 | real inputs in MAME |
 | [Space Dungeon (Taito America)](#space-dungeon-taito-america-1981) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
@@ -202,6 +203,24 @@ Made with `kramer/demo_kramer.sh` and `scripts/gif_pair.py`.*
 The original input recordings are retained privately. The historical Joker Poker 54 has not been positively identified with `krampcb5`.
 
 For the anti-piracy side, see [the Kramer research in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md).
+
+## Space Panic (Universal, 1980)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1980; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+A second "UNIVERSAL" line appears near the foot of the screen. It is stored in scrambled letters: the routine at `$1A13` draws "NATIONAL", writes "IVORS" over five of its letters, then adds a "U" and an "E". It is an ownership mark: see [the Space Panic page in arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
+
+**Steps:** insert a coin, then hold **Button 1 + Right + 1P Start**. To keep the line up, add **Button 2** and let go of Right and Start, holding Button 1 + Button 2. Shown on all six MAME sets: `panic`, `panic2`, `panic3`, `panic4`, `panich` and `panicger`.
+
+| Coin, then the buttons | Control: coin only |
+|---|---|
+| <img src="docs/img/panic-universal.gif" width="360" alt="Space Panic after a coin, with scrambled letters changing into a second UNIVERSAL line near the foot of the screen"> | <img src="docs/img/panic-control.png" width="360" alt="Space Panic after a coin with no buttons held: PUSH START BUTTON and no second UNIVERSAL line"> |
+
+*`panic` in MAME, from recordings of real inputs; nothing poked. Left: coin, then Button 1 + Right + 1P Start, then Button 1 + Button 2; the GIF is made of snapshots and its timing is not to scale. Right: the same moment with the coin only. The red UNIVERSAL at the top is in both and is not the hidden line.*
 
 ## Space Dungeon (Taito America, 1981)
 
@@ -587,6 +606,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 ## Caveats
 
 - MAME 0.285, emulation only, not real hardware.
+- The Space Panic recordings are of real inputs in MAME; the trigger has not been tried on a cabinet. The recordings and scripts are not in this repo.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -624,6 +644,8 @@ checked: TCRF does not allow automated access.
 For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob/mame0285/src/mame/taito/retofinv.cpp) records the staff names as ROM text only. Gaming Hell published both stages of the trigger in November 2026, crediting TCRF. What this repo adds is the check of the exact inputs, the timing and the six MAME sets.
 Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
+Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -641,6 +663,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Super Speed Race Junior: set the DIP as above and play the three bumps; watch `$E2E8` rise to 3, then let credits run out.
 - Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
 
+- Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
 ## Related
