@@ -13,7 +13,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
-- **Trigger found in the code; manuals not checked:** an operator screen, not an egg. No search for earlier reports has been made.
+- **Trigger found in the code; manuals not checked:** an operator screen, not an egg. A short web search (23 December 2026) found no earlier report.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
 |---|---|---|---|---|---|---|
@@ -251,7 +251,7 @@ In the ROM since 1981 (Snap Jack, the earliest of the twelve games).
 
 This is an operator screen reached by a secret code, not a developer egg. It shows running hours, time in play, the number of games, and counts of games by play time and by score. The soccer games add income and extra-time figures. No person or company is named on it.
 
-No DIP or service switch was found to open it. Universal's manuals have not been checked, so the codes may be printed there. No search for earlier reports has been made.
+No DIP or service switch was found to open it. Universal's manuals have not been checked, so the codes may be printed there. A short web search (23 December 2026) found no earlier report.
 
 **Steps:** enter the game's code during the attract demo. There is no time limit between steps. Return the stick to the centre and release a tapped button after each step.
 
@@ -646,6 +646,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 
 - MAME 0.285, emulation only, not real hardware.
 - The Space Panic and operator screen recordings are of real inputs in MAME; neither has been tried on a cabinet. Their recordings and scripts are not in this repo.
+- For the operator screen, the search for earlier reports was a short web search only, and Universal's manuals have not been checked.
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -686,7 +687,7 @@ Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
 
-For the Universal operator screen, no search for earlier reports has been made and Universal's manuals have not been checked.
+For the Universal operator screen, a short web search (23 December 2026) found no earlier report. Universal's manuals have not been checked.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
