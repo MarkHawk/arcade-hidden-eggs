@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–87 arcade games, triggered by player actions but not part of normal gameplay. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–87 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -13,6 +13,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
+- **Trigger found in the code; manuals not checked:** an operator screen, not an egg. No search for earlier reports has been made.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
 |---|---|---|---|---|---|---|
@@ -25,6 +26,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Hi-Lo Double-Up Joker Poker (Kramer)](#draw-poker-hi-lo--hi-lo-double-up-joker-poker-m-kramer-1980) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 | real inputs in MAME |
 | [Space Panic (Universal)](#space-panic-universal-1980) | 1980 | Second "UNIVERSAL" line (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 46 | real inputs in MAME |
 | [Space Dungeon (Taito America)](#space-dungeon-taito-america-1981) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; manuals not checked | – | – | real inputs in MAME |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
@@ -43,7 +45,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings and for the operator screen.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -240,6 +242,43 @@ In the ROM since 1981; first trigger found in the sources checked: earlier.
 <img src="docs/img/sdungeon-credit.gif" width="360" alt="Space Dungeon high-score page with the credit DESIGNED AND PROGRAMMED BY REXFORD AYERS BATTENBERG FOR TAITO AMERICA CORP">
 
 *`sdungeon` in MAME; inputs set by script, nothing poked. Also run on `sdungeona`.*
+
+## Universal's operator statistics screen (1981–87)
+
+**Trigger found in the code; manuals not checked**
+
+In the ROM since 1981 (Snap Jack, the earliest of the twelve games).
+
+This is an operator screen reached by a secret code, not a developer egg. It shows running hours, time in play, the number of games, and counts of games by play time and by score. The soccer games add income and extra-time figures. No person or company is named on it.
+
+No DIP or service switch was found to open it. Universal's manuals have not been checked, so the codes may be printed there. No search for earlier reports has been made.
+
+**Steps:** enter the game's code during the attract demo. There is no time limit between steps. Return the stick to the centre and release a tapped button after each step.
+
+| Games and sets | Code | Works from | To leave |
+|---|---|---|---|
+| Snap Jack (`snapjack`), Space Raider (`sraider`), Mrs. Dynamite (`mrsdyna`), Mr. Do! prototype (`mrdoy`), Mr. Do's Castle, older sets (`docastleo`, `douni`) | Hold **1P Start + 2P Start** and tap **Right** seven times | attract only | press Left |
+| Do! Run Run (`dorunrun`, `dorunrun2`, `dorunrunc`, `dorunrunca`, bootleg `runrun`), Super Pierrot (`spiero`) | **Button 1**, Right, Up, Left, Down; then, holding **Button 1**: Left, Right, Up, Down | attract and credit screen | hold Left |
+| Mr. Do's Wild Ride (`dowild`) | **Button 1**, Right, Up, **Button 1**, Left, Down, **Button 1** | attract and credit screen | hold Left |
+| Jumping Jack (`jjack`) | **Button 1**, Right, **Button 1**, Down, **Button 1**, Left, **Button 1**, Up, **Button 1** | attract and credit screen | hold Left |
+| Kick Rider (`kickridr`) | Holding **Button 1**: Left, Right, Up, Down | attract and credit screen | hold Left |
+| Indoor Soccer (`idsoccer`, `idsoccera`, `idsoccert`), American Soccer (`asoccer`) | Left stick: **Button 1**, Left three times, **Button 1**, Right three times, **Button 1** three times | attract and credit screen | hold Left |
+
+The released Mr. Do! sets and the current `docastle` and `docastle2` do not have the screen.
+
+**The counters.** They rise after real games, and are lost at reset or power-off: all were zero after a soft reset in MAME, and these drivers have no non-volatile memory. The running hours then count up again from zero. The screen did not time out within 25 seconds, and the code is not checked during play.
+
+**What was tested.** All 19 sets showed the screen in MAME from real inputs, each with a control: the same inputs without Button 1, or without 2P Start for the codes that hold both Starts, do not bring it up. The counter, reset and leave tests were run on one set of each of the 12 games. The Mrs. Dynamite screen is drawn blue on blue and is barely legible.
+
+<img src="docs/img/kickridr-statistics.gif" width="720" alt="Kick Rider attract demo, then the statistics screen listing operating hours, total plays and counts by play time and score">
+
+*`kickridr` in MAME, from a recording of real inputs; nothing poked. The counts are zero because no game had been played. Control: the same stick moves without Button 1 show no screen.*
+
+| Do! Run Run | Indoor Soccer |
+|---|---|
+| <img src="docs/img/dorunrun-statistics.png" width="360" alt="Do! Run Run statistics screen with operating hours, total plays and two columns of counts"> | <img src="docs/img/idsoccer-statistics.png" width="360" alt="Indoor Soccer statistics screen with income, extra-time and score counts for two players"> |
+
+*`dorunrun` and `idsoccer` in MAME, from recordings of real inputs; nothing poked.*
 
 ## Bagman / Le Bagnard / Super Bagman (Valadon Automation, 1982)
 
@@ -606,7 +645,8 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 ## Caveats
 
 - MAME 0.285, emulation only, not real hardware.
-- The Space Panic recordings are of real inputs in MAME; the trigger has not been tried on a cabinet. The recordings and scripts are not in this repo.
+- The Space Panic and operator screen recordings are of real inputs in MAME; neither has been tried on a cabinet. Their recordings and scripts are not in this repo.
+- The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -646,6 +686,8 @@ Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
 
+For the Universal operator screen, no search for earlier reports has been made and Universal's manuals have not been checked.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -664,6 +706,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
 
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
+- Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
 ## Related
