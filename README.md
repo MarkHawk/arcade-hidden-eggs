@@ -45,6 +45,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Journey (Bally Midway)](#journey-bally-midway-1983) | 1983 | Staff page with digitised faces | Previously known (arcade-history, StrategyWiki, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Discs of Tron (Bally Midway)](#discs-of-tron-bally-midway-1983) | 1983 | "BFC DINNERMAN" on the logo page | Previously known (Arcade Museum forum thread "Hidden messages in roms") | earlier | – | real inputs in MAME |
+| [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
@@ -710,6 +711,32 @@ The small "(C) 1983 BALLY MIDWAY" in the border of the logo page becomes "(A) BF
 
 *`dotron` in MAME, from a recording of real inputs; nothing poked. Control: Fire + Left with no Start shows the usual copyright line. Also run on `dotrona` and `dotrone`. In MAME only, not tried on a real board.*
 
+## Q*bert's Qubes (Mylstar, 1983)
+
+**Previously known (jrok, Arcade Museum forum):**
+
+In the ROM since 1983; first trigger found in the sources checked: earlier.
+
+A score ending in 5980 with the initials NAB gives 3 free credits, and 3 more if the score enters the second table too. jrok posted this in the thread "Hidden Stuff". What this repo adds: **the third letter is never really checked**, so any letter works after N and A.
+
+**Steps**
+
+1. Finish a game with a score whose **last four digits are 5980**, high enough to be asked for initials. On a fresh machine 5980 itself is enough (read from the code; the recordings used 165,980).
+2. Enter **N**, then **A**, then any third letter. The joystick picks a letter and a Start button enters it.
+3. The credits go up as the last letter goes in: 3 for each score table the game enters you in. On a fresh machine that is two tables, so 6. No message appears.
+
+**In the code** (`qbertqub`, the only set): `$BD77` calls `$BE92` once the initials are stored. It compares eight bytes of the new table entry with the eight at `$BE8A`, which stand for 5980, a blank and N, A, B. A match adds 3 to the credits (the word at `$7F9`). The test after the comparison asks whether the count ran out, not whether the last byte matched, and the last byte is the third letter.
+
+| Score | Initials | Credits before | Credits after |
+|---|---|---|---|
+| 165,980 | N A B | 0 | 6 |
+| 165,980 | N A A | 0 | 6 |
+| 165,980 | N B B (control) | 0 | 0 |
+
+<img src="docs/img/qubes-credits-pair.gif" width="720" alt="Q*bert's Qubes initials entry and score table twice: with the initials NAB on the left the count reads CREDITS 6, with NBB on the right it reads CREDITS 0">
+
+*`qbertqub` in MAME, from recordings of real inputs played by script; nothing poked. Left: N, A, B gives 6 credits. Right, the control: the same game and score with N, B, B gives none. In MAME only, not tried on a real board.*
+
 ## Ben Bero Beh (Taito, 1984)
 
 **Previously known (TCRF, arcade-history):**
@@ -1046,12 +1073,13 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 ## Also seen, not counted
 
-Found in the same Bally Midway games, and run in MAME with real inputs. None is counted as an egg.
+The Domino Man and Rampage items were found in the same Bally Midway games. All were run in MAME with real inputs. None is counted as an egg.
 
 - **Domino Man, four-step code** (`domino`, `dominoa`): an operator page. It opens the bookkeeping report without the test switch.
 - **Rampage, revision 2, play record** (`rampage2`): a developer or operator page. It counts finished games by time played and racks reached. All three players hold Jump as the title page ends. Revision 3 does not have it.
 - **Rampage, staff page** (`rampage`, `rampage2`): the game tells you to press Punch for directions, and this page is one of those that follow.
 - **Rampage, "MICHELLE"** (`rampage`, `rampage2`): the name is on the tilt screen, and shows only while the cabinet's tilt switch is held closed.
+- **Stern play counters** (Rescue, Minefield, Tazz-Mania, Armored Car): two four-digit counters, a statistics page. They show if buttons are held as an attract page is drawn: Button 1 in Rescue and Minefield, Up + Buttons 1 and 2 in Tazz-Mania, Right + Buttons 1 and 2 in Armored Car.
 
 ## Candidates
 
@@ -1073,6 +1101,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from [saved settings memory](#saved-settings-memory), which holds the factory settings.
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
 - The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
+- Q*bert's Qubes and the Stern counters have not been tried on a real board. Their recordings and scripts are not in this repo.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -1097,6 +1126,7 @@ Published, and not claimed here:
   the Atari Compendium, StrategyWiki, Lost in Translation, Gaming Hell, the shmups wiki and the Arcade Museum forum.
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
+- Q*bert's Qubes' free credits were posted by jrok in the Arcade Museum forum thread "Hidden Stuff". This repo adds the third-letter detail.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
