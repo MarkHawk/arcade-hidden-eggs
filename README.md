@@ -46,12 +46,15 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
 | [Inferno (Williams)](#inferno-williams-1984) | 1984 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
 | [Lady Master of Kung Fu / Nunchackun (Kaneko / Taito)](#lady-master-of-kung-fu--nunchackun-kaneko--taito-1985) | 1985 | Credit wipe | ★ New egg (not found in the sources checked) (limited search) | 2026 | 41 | real inputs in MAME |
 | [The Fairyland Story (Taito)](#the-fairyland-story-taito-1985) | 1985 | Staff roll | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Typhoon Gal (Taito)](#typhoon-gal-taito-1985) | 1985 | Special names | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Turbo Tag (Bally Midway)](#turbo-tag-prototype-bally-midway-1985) | 1985 (unreleased prototype) | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | – | real inputs in MAME |
 | [Halley's Comet (Taito America)](#halleys-comet-taito-america-1986) | 1986 | Staff list | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [KiKi KaiKai / Knight Boy (Taito)](#kiki-kaikai--knight-boy-taito-1986) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
@@ -59,7 +62,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Joust 2 (Williams)](#joust-2-williams-1986) | 1986 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings and for the operator screen.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen and for Turbo Tag, which was never released.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -695,6 +698,60 @@ Player 1's Button 1 with player 2's Button 2 works too (tested on the `gyrodine`
 
 *`gyrodine` in MAME, from recordings of real inputs; nothing poked. Controls: with nothing held the title shows the score table; with Button 1 alone the game ends with GAME OVER.*
 
+## Demolition Derby (Bally Midway, 1984)
+
+**★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search):**
+
+In the ROM since 1984; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The credits text was already known from the ROM, thanks to The Cutting Room Floor. What this repo adds is how to bring it up in the game.
+
+Four pages of credits appear, each with a small digitised picture of a woman, then a larger picture:
+
+1. Artists: Sharon Perry, Brian Colin. Additional support: Marty Broeske, Susan Lohse.
+2. Sounds: Bob Libbe, Neil Falconer.
+3. Hardware and mechanical support: John Kubic, Silvija Vitrungs, John Boydston, Vito Caporosso.
+4. Software and game designer: Jeffry L Nauman.
+
+On `demoderbc` the artists are Sharon Perry, Steve Ulstad and Brian F Colin. Each page stays for 2.7 seconds and nothing holds it longer. The attract pages then carry on by themselves.
+
+**Steps**, with no credits. The page that matters is the title with two cars crashing. The game looks at the controls once, as that title disappears, so hold until it has gone.
+
+| | `demoderb` | `demoderm` | `demoderbc` (four-player table) |
+|---|---|---|---|
+| Start on | the first title after switch-on or after a game | the same | the **sixth** title: the one after the page "WHEN YOUR CARS DAMAGE GAUGE BECOMES ALL BLACK" |
+| Step 1: hold until the title goes, then let go | P1 throttle in **reverse** + P2 throttle **forward** | the same | the same |
+| Step 2: on the next crash title, hold until it goes | P1 throttle **forward** + **1P Start** | P1 throttle **forward** + **2P Start** | P1 throttle **forward** only |
+| Shortest time from switch-on | about 45 to 63 seconds | about 45 to 53 seconds | about 4 minutes 50 seconds |
+
+In MAME, Button 1 is forward and Button 2 is reverse. A demo derby runs between the two titles and cannot be skipped. If step 2 fails, start again from step 1. A credit cancels everything.
+
+**In the ROM.** Step 1 is tested at `$5449` (`demoderb`), `$546D` (`demoderm`) and `$516B` (`demoderbc`), and step 2 at `$5460`, `$5484` and `$5141`. `$E400` remembers that step 1 was done.
+
+<img src="docs/img/demoderb-credits.gif" width="360" alt="Demolition Derby title page, a demo derby, the title again, then four pages of staff credits with a small picture of a woman and a larger picture at the end">
+
+*`demoderb` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same inputs with 2P Start in place of 1P Start show no credits. Also run on `demoderm`, where the control has 1P Start in place of 2P Start, and on `demoderbc`, where it has one input missing. In MAME only, not tried on a real board.*
+
+## Crater Raider (Bally Midway, 1984)
+
+**★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search):**
+
+In the ROM since 1984; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The credits text was already known from the ROM, thanks to The Cutting Room Floor. What this repo adds is how to bring it up in the game.
+
+The page reads "PROGRAMMED BY: TOM DIDOMENICO", "GRAPHICS BY: SHARON PERRY", "SOUNDS BY: MIKE BARTLOW". It stays for about 4 seconds, then the title returns.
+
+**Steps**, with no credits: wait for the attract page headed "FIRST BONUS TANK". While it is up, hold **Down + fire + shield + 1P Start + 2P Start** until the page changes.
+
+The controls are read once in each attract loop, as that page ends: about 72 seconds after switch-on, then about every 67 seconds. Holding for the last second or two is enough. In MAME, fire is Button 1 and shield is Button 2. The set is `crater`, the only one in MAME.
+
+**In the ROM.** The five controls are tested one after another at `$2770` to `$2788`. The first one that is up skips the page.
+
+<img src="docs/img/crater-staff.gif" width="360" alt="Crater Raider attract pages ending with FIRST BONUS TANK, then the staff page naming Tom Didomenico, Sharon Perry and Mike Bartlow">
+
+*`crater` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same hold without the shield button shows no staff page. In MAME only, not tried on a real board.*
+
 ## SEX-name replies (Taito, 1984–86)
 
 **Previously known (TCRF notes most Taito games replace SEX in the score table):**
@@ -850,6 +907,28 @@ Every remaining credit is wiped, along with any part-paid coins.
 
 *`ladymstr` in MAME, from a recording of real inputs; nothing poked: four coins, then the chord with Start; the count goes from 4 to 0. Control: holding Up only takes it from 4 to 3. Also run on `ladymstra` and `nunchaku`.*
 
+## Turbo Tag (prototype) (Bally Midway, 1985)
+
+**★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search):**
+
+In the ROM since 1985; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The credits text was already known from the ROM, thanks to The Cutting Room Floor. What this repo adds is how to bring it up in the game.
+
+Turbo Tag is an unreleased prototype. The title page carries a 1985 copyright.
+
+The page reads: programming by Steve Meyer, graphics by Scott Morrison, sounds by Novak, design by Shannon Donnelly, Sam Palahnuk and Steve Radosh, support Robert Patton. It stays for about 4 seconds, then the demo carries on.
+
+**Steps**, with no credits and the gear shift in forward: on the title page, hold all five buttons, **both triggers + both thumb buttons + the centre button**, until the page goes.
+
+The thumb buttons are also 1P Start and 2P Start. The controls are read once, as the title page ends: about 10 seconds after switch-on, then about every 2 minutes 20 seconds. The set is `turbotag`, the only one in MAME.
+
+**In the ROM.** The check is at `$710D` to `$7124`: no credits, all five buttons down, and the gear shift not in reverse.
+
+<img src="docs/img/turbotag-staff.gif" width="360" alt="Turbo Tag title page, then a page of staff credits from Steve Meyer to Robert Patton, then the demo">
+
+*`turbotag` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same hold without the centre button shows no staff page. In MAME only, not tried on a real board.*
+
 ## Halley's Comet (Taito America, 1986)
 
 **Previously known (TCRF):**
@@ -935,6 +1014,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
 - Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from [saved settings memory](#saved-settings-memory), which holds the factory settings.
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
+- The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -983,6 +1063,8 @@ For [Williams' hidden screens](#williams-hidden-screens), published steps are cr
 
 Not found in the sources checked (limited search): the steps for Splat!, Inferno and Blaster, and the same steps working in Joust 2. Joust's two-step red label version was not found described in them, but its branch can be read in revision 1 of the published Joust source. Sources checked: `history.dat` (mame-extra 0.250), the MAME 0.279 cheat files, the comments in MAME's Williams driver, Williams' published source for Joust, Robotron, Stargate, Sinistar and Defender, and short web searches on 19 and 24 December 2026. Those of 24 December were mostly result summaries. TCRF pages were not opened.
 
+Not found in the sources checked (limited search): the steps for Demolition Derby, Crater Raider and Turbo Tag. The credits text of all three was already known from the ROM, thanks to The Cutting Room Floor. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1003,6 +1085,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Williams' hidden screens: follow the steps in [each section](#williams-hidden-screens).
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
 - The Pit: switch on and hold 1P Start, with no coin.
+- Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
