@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–87 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–87 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -13,6 +13,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
+- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. A short web search (24 December 2026) was the check.
 - **Trigger found in the code; manuals not checked:** an operator screen, not an egg. A short web search (23 December 2026) found no earlier report.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
@@ -29,6 +30,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; manuals not checked | – | – | real inputs in MAME |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
+| [The Pit (Zilec)](#the-pit-zilec-1982) | 1982 | Hidden free game at switch-on (a bug) | ★ New find: hidden free game (start-up bug, player-triggered) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
@@ -326,6 +328,40 @@ It needs Up and Left closed in the same frame, so an 8-way stick, or a 4-way sti
 <img src="docs/img/zookeep-credit.gif" width="360" alt="Zoo Keeper attract demo with COPYRIGHT 1982, TAITO AMERICA, PROGRAMMED BY JOHN P. MORGAN written over the zoo">
 
 *`zookeep` in MAME; inputs set by script, nothing poked. Control: a run without the chord shows no text. The same code is in `zookeep2` and `zookeep3`.*
+
+## The Pit (Zilec, 1982)
+
+**★ New find: hidden free game (start-up bug, player-triggered) (limited search):**
+
+In the ROM since 1982; first trigger found in the sources checked: 2026.
+
+Limited search: a short web search on 24 December 2026. See [the sources checked](#prior-art-and-sources-checked).
+
+This is a bug, not a planted secret. The free game goes through the ordinary Start routine, with no special case or flag.
+
+**Steps:** switch on, and press or hold **1P Start** or **2P Start** within the window, with no coin. A free game begins. 2P Start gives a two-player game: in `thepit` it was recorded up to player 2's turn; in the other five sets only the two-player mode was confirmed.
+
+| Sets | Window after switch-on, in MAME |
+|---|---|
+| `thepit`, `thepitj`, `thepitu2`, `thepitu3`, `thehole` | about 1.98 seconds |
+| `thepitm` | about 0.91 seconds |
+| `thepitu1` | none: it reads the price at frame 3 |
+
+The window edges were measured with 1P Start. `thepitu1` looks like a different version of the code; the code does not show which came first.
+
+**Cause.** The game takes the price off the credits before it has read the price from the DIP switches. Zero minus zero passes.
+
+**Real boards.** This was shown in MAME, where the price byte starts at zero. The game never clears that byte, so a real board needs it to power up as exactly zero. Interpretation: it may work often on some boards and never on others. Reports from owners are welcome.
+
+**What does not work.** A reset from the demo does not give a free game, because the price is still in memory. The watchdog tests were poked. With the Diagnostic Tests switch on, Start leads to the test loop instead of a game.
+
+<img src="docs/img/thepit-free-game.gif" width="720" alt="The Pit, two runs side by side with no coin: on the left, with Start held from power-on, a game begins and PLAYER 1 is shown; on the right, with Start pressed at frame 300, no game begins and the demo shows CREDITS 0">
+
+*Left: `thepit` with Start held from power-on, no coin. Right: the same presses with Start at frame 300: no game. Both in MAME, from recordings of real inputs; nothing poked.*
+
+<img src="docs/img/thepit-free-game.png" width="720" alt="Still at frame 1000: on the left a game in progress for PLAYER 1; on the right GAME OVER and CREDITS 0">
+
+*Frame 1000 of the same two runs. Left: the free game in progress. Right: the control, still showing CREDITS 0.*
 
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
@@ -648,6 +684,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Space Panic and operator screen recordings are of real inputs in MAME; neither has been tried on a cabinet. Their recordings and scripts are not in this repo.
 - For the operator screen, the search for earlier reports was a short web search only, and Universal's manuals have not been checked.
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
+- The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -687,6 +724,8 @@ Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
 
+Not found in the sources checked (limited search): The Pit's free game at switch-on. Sources checked: a short web search (24 December 2026).
+
 For the Universal operator screen, a short web search (23 December 2026) found no earlier report. Universal's manuals have not been checked.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
@@ -707,6 +746,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
 
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
+- The Pit: switch on and hold 1P Start, with no coin.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
