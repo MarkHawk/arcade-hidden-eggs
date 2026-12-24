@@ -386,7 +386,7 @@ The screen reads "THIS IS JOUST.", "DESIGNED BY WILLIAMS ELECTRONICS INC." and a
 
 **Steps**, during a game. Each player has a left and a right joystick.
 
-1. **P1 left stick Up + P1 right stick Down + 2P Start**, for a second or more.
+1. **P1 left stick Up + P1 right stick Down + 2P Start**, for about 5 seconds. The code waits about 3 seconds before it looks: in MAME, one 2-second hold did nothing and a 5-second hold worked.
 2. **2P Start + P2 left stick Right + P2 right stick Up**, for about a second.
 3. **P1 left and right sticks Up + P2 left and right sticks Down**.
 
