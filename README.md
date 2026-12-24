@@ -756,9 +756,9 @@ With a credit in, a button code writes the maker's name on the screen: "©DECO" 
 
 1. Put a coin in. The screen says PUSH START BUTTON.
 2. Hold **Up + Button 1**.
-3. Still holding them, press **1P Start + 2P Start** together.
+3. Still holding them, press **1P Start + 2P Start**, both in the same frame.
 
-The two Starts must go down in the same frame (1/57 of a second). If one is early, a game just starts. The credit is not used. On the title page the words stay until the page changes; on the score table that follows they were still there 1,000 frames (17 seconds) later.
+A frame is about 1/57 of a second here (57.44 frames a second in MAME), so this is very hard to do by hand. It was done here with recorded inputs, timed by script. If the two Starts are not in the same frame, an ordinary game starts and the credit is spent. When the code works, the credit is not used. On the title page the words stay until the page changes; on the score table that follows they were still there 1,000 frames (17 seconds) later.
 
 The code is read all the time the game waits for a Start, at `$0FDE` to `$0FE9`. This is a DECO Cassette System game, loaded from tape, so the addresses are in memory after loading. The set is `clapapa`. The other set, `clapapa2`, has neither the check nor the text.
 
@@ -1119,7 +1119,7 @@ The page names Tsutomu Fuzisawa (game design), Satoru Kinjo (software design), T
 | **1P Start + 2P Start + Button 2 + Down + Left**, all in the same frame | 16.6 to 17.1 |
 | **Button 1** | within 2.1 seconds of the last press |
 
-The demo starts 10.8 seconds after switch-on and comes round every 3 minutes 44 seconds. A frame is 1/60 of a second, so the two chords are very hard to do by hand. Any other press while a window is open cancels the try.
+The demo starts 10.8 seconds after switch-on and comes round every 3 minutes 44 seconds. All five controls of a chord must go down in the same frame. A frame is 1/60 of a second (60 frames a second in MAME), so this is very hard to do by hand. It was done here with recorded inputs, timed by script. Any other press while a window is open cancels the try.
 
 **In the ROM.** The steps are in a table at `$0DF9`, read by the code at `$0D7D`. The set is `xxmissio`, the only one in MAME.
 
