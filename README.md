@@ -22,7 +22,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 |---|---|---|---|---|---|---|
 | [Space Invaders (Taito)](#space-invaders-taito-1978) | 1978 | "TAITO COP" under the scores | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
 | [Fire One (Exidy)](#fire-one-exidy-1979) | 1979 | TMI production credits | ★ New egg (credits text known only from the ROM, listed on the Atari Compendium as possible credits) (limited search) | 2026 | 47 | real inputs, one input written by script |
-| [Fire One (Exidy)](#greetings) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 | ROM table only; not replayed |
+| [Fire One (Exidy)](#greetings) | 1979 | DBR, TZM, SKO, SKT greetings | ★ New trigger (messages listed on the Atari Compendium, no Button 2 hold) (limited search) | 2026 | 47 | real inputs, paddle positions written by script |
 | [Fire One (Exidy)](#joke-initials) | 1979 | Joke initials (DOG, CAT, COW…) | Previously known (Atari Compendium) | earlier | – | DOG: real inputs, one input written by script; others: ROM table only |
 | [Straight Flush (Taito)](#straight-flush-taito-1979) | 1979 | Hidden TAITO logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 47 | real inputs, one input written by script |
 | [Space Invaders Part II / Deluxe (Taito)](#space-invaders-part-ii--deluxe-taito-1979) | 1979 | "TAITO CORP." under the scores | Previously known (TCRF, Atari Compendium) | earlier | – | real inputs in MAME |
@@ -89,7 +89,7 @@ address and leaves the message path. That bit is the **Button 2** level, kept by
 | Initials | Routine | What it shows | Button 2 |
 |---|---|---|---|
 | DBR | `$3083` | HI DAVE / I HOPE / YOU ARE WELL | needed |
-| TZM | `$30B4` | HI TED / THE FORCE / IS WITH US! | needed |
+| TZM | `$30B4` | HI TED / THE FORCE / IS WITH US! / VERSION OF 4 OCT 79 | needed |
 | SKO | `$30EA` | HI SUSAN / HAVE A NICE DAY | needed |
 | SKT | `$3113` | HI SUBODH | needed |
 | TMI | `$31B4` | FIRE ONE! credits: Technical Magic, Ted Michon, David Rolfe, Susan Ogg, JJ Mallory, "VERSION OF 4 OCT 79" | needed |
@@ -117,8 +117,8 @@ frame 6751. The paddle positions that select T, M and I were encoded into the re
 written at frames 7256, 7355 and 7454. The table check at frame 8383 read `$827E` as `$40` with Button 2 held and the first
 credits line was read at frame 8384; with Button 2 released the same entry read `$827E` as `$00` and the board went back to
 attract by frame 9751. A first DOG attempt stored DAG, because the sharp move from D to O crossed the paddle-wrap clamp at
-`$082C-$0843`; passing through M fixed it, and it showed WOOF WOOF with Button 2 released. The other entries were read from
-the ROM table; they were not each replayed.
+`$082C-$0843`; passing through M fixed it, and it showed WOOF WOOF with Button 2 released. The four
+[greetings](#greetings) were replayed in the same way.
 
 ### Greetings
 
@@ -126,7 +126,9 @@ the ROM table; they were not each replayed.
 
 In the ROM since 1979; first trigger found in the sources checked: 2026.
 
-Follow the TMI steps above with DBR, TZM, SKO or SKT instead. The other entries were read from the ROM table; they were not each replayed.
+Follow the TMI steps above with DBR, TZM, SKO or SKT instead. Button 2 must be held through the check, as for TMI.
+
+All four were replayed in MAME, and each showed its message. In a control of each, the same recording with the Button 2 press taken out by script, only the table of top players appeared. As with TMI, the coin, Start and buttons were recorded and the paddle positions that select the letters were written into the recording by script. Playback pokes nothing. Not yet done by hand.
 
 ### Joke initials
 
@@ -942,7 +944,8 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   poked, as a control only.
 - The Super Speed Race Junior colour PROM has no known good dump in MAME, so the colours in the picture may differ from a
   real board's.
-- The other thirteen Fire One initials are accounted for by the ROM table; only TMI, DOG and the Button 2 control were replayed.
+- Fire One: TMI, the four greetings and DOG were replayed, with a Button 2 control for TMI and for each greeting. The other nine joke initials
+  are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
 - "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito and Bagman eggs it rests on a limited
