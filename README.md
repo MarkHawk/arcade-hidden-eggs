@@ -6,6 +6,8 @@ Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games
 |---|---|
 | <img src="docs/img/bagman-valadon.gif" width="360" alt="Bagman showing the hidden Valadon ownership screen"> | <img src="docs/img/ssrj-staff-roll.gif" width="360" alt="Super Speed Race Junior showing the hidden development staff roll"> |
 
+*Left: `bagman` in MAME, from a recording of real inputs; nothing poked. Right: Super Speed Race Junior in MAME, from a recording of legitimate inputs assembled by script; playback pokes nothing. Steps and controls are in each game's section.*
+
 ## Eggs table
 
 This repo holds hidden features outside normal gameplay that are triggered by a player's actions: credits, greetings, jokes and ownership screens, whether or not they were put there to deal with copying. A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. The anti-piracy research stays in arcade-bootleg-traps; player-triggered ownership screens are documented in both repos. ROM text, a dat-file address or a driver comment is context, not an egg.
@@ -14,7 +16,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
 - **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. A short web search (24 December 2026) was the check.
-- **Trigger found in the code; manuals not checked:** an operator screen, not an egg. A short web search (23 December 2026) found no earlier report.
+- **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
 |---|---|---|---|---|---|---|
@@ -27,13 +29,13 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Hi-Lo Double-Up Joker Poker (Kramer)](#draw-poker-hi-lo--hi-lo-double-up-joker-poker-m-kramer-1980) | 1980 | "M. KRAMER INC. 9-24-80" notice (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/kramer-draw-poker.md)) | ★ New trigger (the court opinion and Atari Compendium describe the notice after an abnormal button sequence; buttons and hand not published) | 2026 | 46 | real inputs in MAME |
 | [Space Panic (Universal)](#space-panic-universal-1980) | 1980 | Second "UNIVERSAL" line (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 46 | real inputs in MAME |
 | [Space Dungeon (Taito America)](#space-dungeon-taito-america-1981) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
-| [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; manuals not checked | – | – | real inputs in MAME |
+| [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; one manual checked (Mr. Do's Castle: no mention), the others not | – | – | real inputs in MAME |
 | [Stargate (Williams)](#stargate-williams-1981) | 1981 | Ownership screen | Previously known (Sean Riddle, 1997) | earlier | – | real inputs in MAME |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
 | [The Pit (Zilec)](#the-pit-zilec-1982) | 1982 | Hidden free game at switch-on (a bug) | ★ New find: hidden free game (start-up bug, player-triggered) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Robotron: 2084 (Williams)](#robotron-2084-williams-1982) | 1982 | Ownership screen | Previously known (Sean Riddle, 1997) | earlier | – | real inputs in MAME |
-| [Joust (Williams)](#joust-williams-1982) | 1982 | Ownership screen | Previously known (Glen, nowhereman999, 2020; Joust source code) | earlier | – | real inputs in MAME |
+| [Joust (Williams)](#joust-williams-1982) | 1982 | Ownership screen | Previously known (Glen, nowhereman999, 2020; Joust source code) | earlier | – | real inputs in MAME; red label (`joustr`) needs only steps 1 and 2 |
 | [Splat! (Williams)](#splat-williams-1982) | 1982 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Bubbles (Williams)](#bubbles-williams-1982) | 1982 | Ownership screen | Previously known (Dan Gibson, November 2026) | earlier | – | real inputs in MAME |
 | [Sinistar (Williams)](#sinistar-williams-1982) | 1982 | Team names, or "Williams Electronics" | Previously known (Jeff Vavasour; Williams Arcade Classics CD) | earlier | – | real inputs in MAME |
@@ -55,7 +57,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 | [Joust 2 (Williams)](#joust-2-williams-1986) | 1986 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
-| [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
+| [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings and for the operator screen.
 
@@ -257,13 +259,13 @@ In the ROM since 1981; first trigger found in the sources checked: earlier.
 
 ## Universal's operator statistics screen (1981–87)
 
-**Trigger found in the code; manuals not checked**
+**Trigger found in the code; one manual checked (Mr. Do's Castle), the others not**
 
 In the ROM since 1981 (Snap Jack, the earliest of the twelve games).
 
 This is an operator screen reached by a secret code, not a developer egg. It shows running hours, time in play, the number of games, and counts of games by play time and by score. The soccer games add income and extra-time figures. No person or company is named on it.
 
-No DIP or service switch was found to open it. Universal's manuals have not been checked, so the codes may be printed there. A short web search (23 December 2026) found no earlier report.
+No DIP or service switch was found to open it. One manual has been checked: the [Mr. Do's Castle manual](https://archive.org/details/arcademanual_MrDosCastle_2), read as scanned text on 24 December 2026 and incomplete in places. It describes a self-test started by holding a player button at power-on, and mentions no statistics screen or code. The other games' manuals have not been checked, so the codes may be printed there. A short web search (23 December 2026) found no earlier report.
 
 **Steps:** enter the game's code during the attract demo. There is no time limit between steps. Return the stick to the centre and release a tapped button after each step.
 
@@ -294,17 +296,39 @@ The released Mr. Do! sets and the current `docastle` and `docastle2` do not have
 
 ## Williams' hidden screens
 
-Dan Gibson's Bubbles find led to this sweep of Williams' games. Ten of them have a hidden screen that the controls bring up. None was found in Defender, Mystic Marathon, Turkey Shoot or Lotto Fun. Nine show Williams' name; Narc's is a design team credit. Why Williams put them there is covered in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/williams-ownership-screens.md).
+[Dan Gibson's Bubbles find](https://www.youtube.com/watch?v=a0bOGybxpFY) led to this sweep of Williams' games. Ten of them have a hidden screen that the controls bring up. None was found in Defender, Mystic Marathon, Turkey Shoot or Lotto Fun. Nine show Williams' name; Narc's is a design team credit. Why Williams put them there is covered in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/williams-ownership-screens.md).
 
-Three of the ten are new eggs, with steps not found in the sources checked. Blaster is a new trigger: the code had been reported, but no steps were found. Six were already published. All were run in MAME with control inputs only, starting from saved settings memory, with nothing poked. None has been tried on a cabinet.
+Three of the ten are new eggs, with steps not found in the sources checked. Blaster is a new trigger: the code had been reported, but no steps were found. Six were already published. All were run in MAME with control inputs only, starting from [saved settings memory](#saved-settings-memory), with nothing poked. None has been tried on a cabinet.
+
+**Red label Joust needs only two of the three steps.** This repo ran it in MAME. The branch that causes it can be read in revision 1 of the [published Joust source](https://github.com/historicalsource/joust). See [Joust](#joust-williams-1982).
 
 **How to enter the steps.** Hold the listed controls together and nothing else, then move to the next step in one movement. P1 and P2 are the player 1 and player 2 controls. Joust, Joust 2, Splat! and Inferno need two sets of controls held at once, as Narc does, so two people will probably be needed on a real cabinet. Reports from owners are welcome.
+
+### Saved settings memory
+
+These games keep their settings in battery-backed memory, which MAME saves as a file called `nvram`. On a first start that memory is empty. The game writes its factory settings and stops on a page such as "FACTORY SETTINGS RESTORED". In Joust 2 a replay of the recorded inputs from empty memory stayed on that page, and no game began. So each game was started once to get past it.
+
+**How it was made** (MAME 0.285). Joust 2 is the example; use the set name for the others.
+
+1. Make an empty folder, with an empty `nv` and an empty `cfg` folder in it.
+2. Start the game once, press nothing, and let it stop by itself after 20 emulated seconds:
+
+   ```
+   mame joust2 -rompath <your ROM folder> -nvram_directory nv -cfg_directory cfg -video none -sound none -skip_gameinfo -nothrottle -seconds_to_run 20
+   ```
+
+3. MAME writes `nv/joust2/nvram`. Keep a copy of `nv`.
+4. Start the game again with a copy of that `nv` folder. It now goes on to its attract pages, and the steps can be entered. Use a fresh copy each time, so that every run starts the same.
+
+**Which settings differ from the factory ones: none.** The file is what the game itself wrote on that first start. No operator menu was opened and nothing was edited.
+
+**Checked on 24 December 2026.** The first start was repeated from empty memory for one set of each of the ten games. Every file was byte for byte the same as the one used for the recordings. The Joust 2 recording was then replayed from its new file, and THIS IS JOUST 2 appeared.
 
 ### Stargate (Williams, 1981)
 
 **Previously known (Sean Riddle, 1997):**
 
-Sean Riddle's "Williams Easter Eggs" page gives these steps. They are also in `history.dat`, on arcade-history and in Williams' published source code.
+Sean Riddle's ["Williams Easter Eggs" page](https://seanriddle.com/egg) gives these steps. They are also in `history.dat`, on arcade-history and in Williams' published source code.
 
 **Steps**, during a game:
 
@@ -322,7 +346,7 @@ The screen reads "THIS IS STARGATE", "DESIGNED EXCLUSIVELY FOR WILLIAMS ELECTRON
 
 **Previously known (Sean Riddle, 1997):**
 
-Sean Riddle's page gives these steps, as do Digital Press and Williams' published source code.
+[Sean Riddle's page](https://seanriddle.com/egg) gives these steps, as do Digital Press and Williams' published source code.
 
 **Steps**, during a game. It does not work from game over, where 1P Start begins a new game. "Move" and "Fire" are the two joysticks.
 
@@ -340,7 +364,7 @@ The screen reads "THIS IS ROBOTRON: 2084", with the same credit to Jarvis and De
 
 **Previously known (Glen, nowhereman999, 2020; Joust source code):**
 
-Glen (nowhereman999) quoted all three checks, with the controls in comments, in "Joust on a CoCo 3?" (22 November 2020). The routine is in Williams' published Joust source code.
+Glen (nowhereman999) quoted all three checks, with the controls in comments, in ["Joust on a CoCo 3?"](https://nowhereman999.wordpress.com/2020/11/22/joust-on-a-coco-3/) (22 November 2020). The routine is in Williams' [published Joust source code](https://github.com/historicalsource/joust).
 
 **Steps**, during a game:
 
@@ -350,7 +374,7 @@ Glen (nowhereman999) quoted all three checks, with the controls in comments, in 
 
 The screen reads "THIS IS JOUST.", "DESIGNED BY WILLIAMS ELECTRONICS INC." and a 1982 copyright. It stays while step 3 is held. Let go and the game reboots. Sets: `joust` (green label) and `jousty` (yellow label) need all three steps.
 
-**Red label.** What this repo adds, not found in the sources checked: `joustr` needs only steps 1 and 2, then let go. The screen shows briefly and the game reboots. Holding step 3 shows nothing. The published source has both forms of the branch, the red label one in revision 1. Interpretation: a slip, corrected in revision 2.
+**Red label.** `joustr` needs only steps 1 and 2, then let go. What this repo adds is the run in MAME: the branch itself can be read in the published source. The screen shows briefly and the game reboots. Holding step 3 shows nothing. The source has both forms of the branch, the red label one in revision 1. Interpretation: a slip, corrected in revision 2.
 
 <img src="docs/img/joust-ownership.gif" width="360" alt="Joust game, the three held combinations, then THIS IS JOUST with a Williams 1982 copyright, then the reboot">
 
@@ -376,7 +400,7 @@ The screen reads "THIS IS SPLAT.", "DESIGNED BY WILLIAMS ELECTRONICS INC." and a
 
 **Previously known (Dan Gibson, November 2026):**
 
-Dan Gibson gave these steps in the description of a YouTube video on 23 November 2026, and Arcade Punks published them on 28 November. They match what the code wants.
+Dan Gibson gave these steps in the description of [a YouTube video](https://www.youtube.com/watch?v=a0bOGybxpFY) on 23 November 2026, and [Arcade Punks](https://www.arcadepunks.com/williams-bubbles-hides-a-secret-licence-screen-found-after-43-years/) published them on 28 November. They match what the code wants.
 
 **Steps**, during a game. Hold each for at least a second.
 
@@ -395,7 +419,7 @@ The screen reads "THIS IS BUBBLES", "DESIGNED BY WILLIAMS ELECTRONICS INC." and 
 
 **Previously known (Jeff Vavasour; Williams Arcade Classics CD):**
 
-Tyler Schoenke's Sinistar page says Jeff Vavasour put the steps together, Ken Bloch posted them to Usenet, and they are on the Williams Arcade Classics CD as `RETSAE.GGE`.
+[Tyler Schoenke's Sinistar page](http://www.schoenke.com/tyler/sinistar/tricks_n_rumors.html) says Jeff Vavasour put the steps together, Ken Bloch posted them to Usenet, and they are on the Williams Arcade Classics CD as `RETSAE.GGE`.
 
 **Steps**, with one coin a credit:
 
@@ -422,7 +446,7 @@ The names screen is a crossword of the team around "WILLIAMS ELECTRONICS". It wa
 
 **★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search):**
 
-Arcade Punks quotes SynaMax as saying that Blaster has the same easter egg code. No combination is given there.
+[Arcade Punks](https://www.arcadepunks.com/williams-bubbles-hides-a-secret-licence-screen-found-after-43-years/) quotes SynaMax as saying that Blaster has the same easter egg code. No combination is given there.
 
 **Steps**, in flight. Button 1 is fire. All are player 1's controls, plus the two Start buttons.
 
@@ -459,7 +483,7 @@ The screen reads "THIS IS INFERNO", "DESIGNED BY WILLIAMS ELECTRONICS INC.", a 1
 
 **★ New egg (not found in the sources checked) (limited search):**
 
-Joust 2 uses the same three steps as [Joust](#joust-williams-1982), whose steps Glen (nowhereman999) published in 2020. What is new is that they also work in Joust 2.
+Joust 2 uses the same three steps as [Joust](#joust-williams-1982), whose steps [Glen (nowhereman999) published in 2020](https://nowhereman999.wordpress.com/2020/11/22/joust-on-a-coco-3/). What is new is that they also work in Joust 2.
 
 **Steps**, during a game. The Start buttons are also Joust 2's Transform buttons.
 
@@ -551,13 +575,26 @@ This is a bug, not a planted secret. The free game goes through the ordinary Sta
 
 **Steps:** switch on, and press or hold **1P Start** or **2P Start** within the window, with no coin. A free game begins. 2P Start gives a two-player game: in `thepit` it was recorded up to player 2's turn; in the other five sets only the two-player mode was confirmed.
 
-| Sets | Window after switch-on, in MAME |
-|---|---|
-| `thepit`, `thepitj`, `thepitu2`, `thepitu3`, `thehole` | about 1.98 seconds |
-| `thepitm` | about 0.91 seconds |
-| `thepitu1` | none: it reads the price at frame 3 |
+| Sets | Last frame on which Start can go down, in MAME | Window after switch-on |
+|---|---|---|
+| `thepit`, `thepitj`, `thepitu2`, `thepitu3`, `thehole` | frame 120 (121 fails) | about 1.98 seconds |
+| `thepitm` | frame 55 (56 fails) | about 0.91 seconds |
+| `thepitu1` | none: it reads the price at frame 3 | none |
 
-The window edges were measured with 1P Start. `thepitu1` looks like a different version of the code; the code does not show which came first.
+Frame 1 is the first frame after switch-on, and the game runs at 60.606 frames a second. The window edges were measured with 1P Start.
+
+**A short press is enough.** Start does not have to be held until the window ends. Pressed at frame 1, it needs three frames in the first five sets and one in `thepitm`. Pressed later, two frames were enough: tried at frame 60 in the first five sets and at frame 40 in `thepitm`.
+
+**DIP switches do not move the window.** Each other setting was tried, one at a time, with the rest at factory settings. The last frame that works stayed the same every time.
+
+- `thepit`: Coinage (all three other settings, Free Play among them), Game Speed, Time Limit, Flip Screen, Cabinet, Lives and Diagnostic Tests.
+- `thepitm`: Coinage (all three), Game Speed, Time Limit, Flip Screen and Cabinet, which are all it has.
+- `thepitu2`: 3 Coins/2 Credits, Free Play and Diagnostic Tests only.
+- `thepitj`, `thepitu3` and `thehole` were run at factory settings only.
+
+On Free Play every game is free, so a later press starts one too.
+
+`thepitu1` looks like a different version of the code; the code does not show which came first.
 
 **Cause.** The game takes the price off the credits before it has read the price from the DIP switches. Zero minus zero passes.
 
@@ -892,9 +929,9 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 
 - MAME 0.285, emulation only, not real hardware.
 - The Space Panic and operator screen recordings are of real inputs in MAME; neither has been tried on a cabinet. Their recordings and scripts are not in this repo.
-- For the operator screen, the search for earlier reports was a short web search only, and Universal's manuals have not been checked.
+- For the operator screen, the search for earlier reports was a short web search and one manual, Mr. Do's Castle, read as scanned text that is incomplete in places. The other games' manuals have not been checked.
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
-- Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from saved settings memory.
+- Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from [saved settings memory](#saved-settings-memory), which holds the factory settings.
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -937,11 +974,11 @@ Not found in the sources checked (limited search): Space Panic's hidden second l
 
 Not found in the sources checked (limited search): The Pit's free game at switch-on. Sources checked: a short web search (24 December 2026).
 
-For the Universal operator screen, a short web search (23 December 2026) found no earlier report. Universal's manuals have not been checked.
+For the Universal operator screen, a short web search (23 December 2026) found no earlier report. The [Mr. Do's Castle manual](https://archive.org/details/arcademanual_MrDosCastle_2) (scanned text, read 24 December 2026, incomplete in places) mentions no statistics screen or code. The other games' manuals have not been checked.
 
 For [Williams' hidden screens](#williams-hidden-screens), published steps are credited in each section: Glen (nowhereman999), Sean Riddle, Dan Gibson, Jeff Vavasour (as told on Tyler Schoenke's page) and TCRF.
 
-Not found in the sources checked (limited search): the steps for Splat!, Inferno and Blaster, the same steps working in Joust 2, and Joust's two-step red label version. Sources checked: `history.dat` (mame-extra 0.250), the MAME 0.279 cheat files, the comments in MAME's Williams driver, Williams' published source for Joust, Robotron, Stargate, Sinistar and Defender, and short web searches on 19 and 24 December 2026. Those of 24 December were mostly result summaries. TCRF pages were not opened.
+Not found in the sources checked (limited search): the steps for Splat!, Inferno and Blaster, and the same steps working in Joust 2. Joust's two-step red label version was not found described in them, but its branch can be read in revision 1 of the published Joust source. Sources checked: `history.dat` (mame-extra 0.250), the MAME 0.279 cheat files, the comments in MAME's Williams driver, Williams' published source for Joust, Robotron, Stargate, Sinistar and Defender, and short web searches on 19 and 24 December 2026. Those of 24 December were mostly result summaries. TCRF pages were not opened.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
