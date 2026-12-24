@@ -39,9 +39,12 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Splat! (Williams)](#splat-williams-1982) | 1982 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Bubbles (Williams)](#bubbles-williams-1982) | 1982 | Ownership screen | Previously known (Dan Gibson, November 2026) | earlier | – | real inputs in MAME |
 | [Sinistar (Williams)](#sinistar-williams-1982) | 1982 | Team names, or "Williams Electronics" | Previously known (Jeff Vavasour; Williams Arcade Classics CD) | earlier | – | real inputs in MAME |
+| [Domino Man (Bally Midway)](#domino-man-bally-midway-1982) | 1982 | Staff page | Previously known (Atari Compendium, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search) | 2026 | 43 | real inputs in MAME |
+| [Journey (Bally Midway)](#journey-bally-midway-1983) | 1983 | Staff page with digitised faces | Previously known (arcade-history, StrategyWiki, The Cutting Room Floor) | earlier | – | real inputs in MAME |
+| [Discs of Tron (Bally Midway)](#discs-of-tron-bally-midway-1983) | 1983 | "BFC DINNERMAN" on the logo page | Previously known (Arcade Museum forum thread "Hidden messages in roms") | earlier | – | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
@@ -615,6 +618,20 @@ On Free Play every game is free, so a later press starts one too.
 
 *Frame 1000 of the same two runs. Left: the free game in progress. Right: the control, still showing CREDITS 0.*
 
+## Domino Man (Bally Midway, 1982)
+
+**Previously known (Atari Compendium, The Cutting Room Floor):**
+
+In the ROM since 1982; first trigger found in the sources checked: earlier.
+
+A staff page names Scott Morrison (artist), Richard Ditton and Steve Meyer (programmers) and Elaine Ditton (sounds).
+
+**Steps**, with no credits: hold **1P Start + 2P Start** as the title page ends. The Starts are read once, about 17 seconds after switch-on in MAME (`$35BF` in `domino`, `$35D7` in `dominoa`).
+
+<img src="docs/img/domino-staff.gif" width="360" alt="Domino Man title page, then a blue page naming Scott Morrison, Richard Ditton, Steve Meyer and Elaine Ditton">
+
+*`domino` in MAME, from a recording of real inputs; nothing poked. Control: 1P Start alone shows no staff page. Also run on `dominoa`. In MAME only, not tried on a real board.*
+
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
 **Previously known (cmonkey, UKVAC, 2016):**
@@ -660,6 +677,38 @@ Interpretation: the picture looks like a toilet roll, which fits the initials.
 <img src="docs/img/changela-shid.gif" width="360" alt="Change Lanes high-score table with a small brown picture drawn over the name in seventh place">
 
 *`changela` in MAME, from a recording of real digital inputs; nothing poked. To reach the score, Controls was set to joystick and both collision switches were off; the check reads none of them. Control: entering S, H, D in three letters shows no picture.*
+
+## Journey (Bally Midway, 1983)
+
+**Previously known (arcade-history, StrategyWiki, The Cutting Room Floor):**
+
+In the ROM since 1983; first trigger found in the sources checked: earlier.
+
+A staff page with digitised faces names Richard Ditton, Elaine Ditton, Scott Morrison, Steve Meyer, Cary Mednick, Robert Ploussard and Ashok Charles.
+
+**Steps**, with no credits: wait for the title page with the big face, hold **1P Start + 2P Start** for just over a second, and let go.
+
+**The exact rule, measured here.** The game looks once a frame for the 120 frames (4 seconds) of the title page, and counts the frames with both Starts down. The total must be 30 to 44, which is 1.0 to 1.5 seconds. Totals of 28, 29, 45 and 46 fail; 30, 31, 43 and 44 work. Both Starts must be up when the staff page appears, or it closes at once. Otherwise it stays for 20 seconds. The count is at `$0E76` to `$0E85`, and the test at `$0EA7` to `$0EAC`.
+
+The usual instructions also include Fire and Left. The code does not read them: it keeps only the two Start bits (`$0E78`, `$0E7A`), and holds with and without Fire and Left gave the same results.
+
+<img src="docs/img/journey-staff.gif" width="360" alt="Journey title page with a big face, then a staff page with small digitised faces beside seven names">
+
+*`journey` in MAME, from a recording of real inputs with both Starts down for 36 frames; nothing poked. Control: 1P Start alone shows no staff page. In MAME only, not tried on a real board.*
+
+## Discs of Tron (Bally Midway, 1983)
+
+**Previously known (Arcade Museum forum thread "Hidden messages in roms"):**
+
+In the ROM since 1983; first trigger found in the sources checked: earlier.
+
+The small "(C) 1983 BALLY MIDWAY" in the border of the logo page becomes "(A) BFC DINNERMAN".
+
+**Steps:** have **Fire + Left + either Start** down before the logo page is drawn, about 4 to 5 seconds after switch-on. The published steps use both Starts; one is enough. The check is at `$9BCF` in `dotron`, `$9B8F` in `dotrona` and `$9B9E` in `dotrone`. The prototype `dotronep` does not have it.
+
+<img src="docs/img/dotron-dinnerman.gif" width="360" alt="Discs of Tron logo page with (A) BFC DINNERMAN in the border in place of the copyright line">
+
+*`dotron` in MAME, from a recording of real inputs; nothing poked. Control: Fire + Left with no Start shows the usual copyright line. Also run on `dotrona` and `dotrone`. In MAME only, not tried on a real board.*
 
 ## Ben Bero Beh (Taito, 1984)
 
@@ -730,7 +779,7 @@ In MAME, Button 1 is forward and Button 2 is reverse. A demo derby runs between 
 
 <img src="docs/img/demoderb-credits.gif" width="360" alt="Demolition Derby title page, a demo derby, the title again, then four pages of staff credits with a small picture of a woman and a larger picture at the end">
 
-*`demoderb` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same inputs with 2P Start in place of 1P Start show no credits. Also run on `demoderm`, where the control has 1P Start in place of 2P Start, and on `demoderbc`, where it has one input missing. In MAME only, not tried on a real board.*
+*`demoderb` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same inputs with 2P Start in place of 1P Start show no credits. Also run on `demoderm`, where the control has 1P Start in place of 2P Start, and on `demoderbc`, where the control leaves out Player 2 in step 1. In MAME only, not tried on a real board.*
 
 ## Crater Raider (Bally Midway, 1984)
 
