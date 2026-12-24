@@ -39,7 +39,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Sinistar (Williams)](#sinistar-williams-1982) | 1982 | Team names, or "Williams Electronics" | Previously known (Jeff Vavasour; Williams Arcade Classics CD) | earlier | – | real inputs in MAME |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
-| [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
+| [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
@@ -296,7 +296,7 @@ The released Mr. Do! sets and the current `docastle` and `docastle2` do not have
 
 Dan Gibson's Bubbles find led to this sweep of Williams' games. Ten of them have a hidden screen that the controls bring up. None was found in Defender, Mystic Marathon, Turkey Shoot or Lotto Fun. Nine show Williams' name; Narc's is a design team credit. Why Williams put them there is covered in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/williams-ownership-screens.md).
 
-Four of the ten have steps not found in the sources checked. Six were already published. All were run in MAME with control inputs only, starting from saved settings memory, with nothing poked. None has been tried on a cabinet.
+Three of the ten are new eggs, with steps not found in the sources checked. Blaster is a new trigger: the code had been reported, but no steps were found. Six were already published. All were run in MAME with control inputs only, starting from saved settings memory, with nothing poked. None has been tried on a cabinet.
 
 **How to enter the steps.** Hold the listed controls together and nothing else, then move to the next step in one movement. P1 and P2 are the player 1 and player 2 controls. Joust, Joust 2, Splat! and Inferno need two sets of controls held at once, as Narc does, so two people will probably be needed on a real cabinet. Reports from owners are welcome.
 
@@ -420,7 +420,7 @@ The names screen is a crossword of the team around "WILLIAMS ELECTRONICS". It wa
 
 ### Blaster (Williams, 1983)
 
-**★ New egg (not found in the sources checked) (limited search):**
+**★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search):**
 
 Arcade Punks quotes SynaMax as saying that Blaster has the same easter egg code. No combination is given there.
 
