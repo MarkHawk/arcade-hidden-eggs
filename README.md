@@ -453,7 +453,7 @@ The names screen is a crossword of the team around "WILLIAMS ELECTRONICS". It wa
 1. **1P Start + Button 1 + Button 2**.
 2. **2P Start + Button 2**.
 3. **1P Start + Button 1**.
-4. **2P Start + Button 1 + Button 2**. Hold for about 13 seconds, until the screen appears (9 to 14 seconds in MAME runs).
+4. **2P Start + Button 1 + Button 2**. This takes about 9 to 15 seconds in MAME runs; hold until the screen appears.
 5. Keep **2P Start** held.
 
 The screen reads "THIS IS BLASTER", "DESIGNED EXCLUSIVELY FOR WILLIAMS ELECTRONICS INC.", "BY EUGENE P. JARVIS AND LAWRENCE E. DEMAR" and a 1983 copyright. The `blastero` set has no "designed" or "by" lines. Let go of 2P Start and the game returns to the title page. Run on `blaster`, `blastero` and `blasterkit`. Losing a ship during the long hold cancels it, so start early in a wave.
