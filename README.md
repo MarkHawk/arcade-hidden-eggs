@@ -46,6 +46,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Journey (Bally Midway)](#journey-bally-midway-1983) | 1983 | Staff page with digitised faces | Previously known (arcade-history, StrategyWiki, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Discs of Tron (Bally Midway)](#discs-of-tron-bally-midway-1983) | 1983 | "BFC DINNERMAN" on the logo page | Previously known (Arcade Museum forum thread "Hidden messages in roms") | earlier | – | real inputs in MAME |
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script |
+| [Rootin' Tootin' / La-Pa-Pa (Data East)](#rootin-tootin--la-pa-pa-data-east-1983) | 1983 | "DATA EAST CORPORATION" line | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
@@ -64,7 +65,11 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 | [Joust 2 (Williams)](#joust-2-williams-1986) | 1986 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
+| [XX Mission (UPL)](#xx-mission-upl-1986) | 1986 | Staff page | ★ New egg (credits known from the ROM and a MAME cheat, no button method published) (limited search) | 2026 | 40 | real inputs in MAME |
+| [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
+| [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
+| [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen and for Turbo Tag, which was never released.
 
@@ -737,6 +742,30 @@ A score ending in 5980 with the initials NAB gives 3 free credits, and 3 more if
 
 *`qbertqub` in MAME, from recordings of real inputs played by script; nothing poked. Left: N, A, B gives 6 credits. Right, the control: the same game and score with N, B, B gives none. In MAME only, not tried on a real board.*
 
+## Rootin' Tootin' / La-Pa-Pa (Data East, 1983)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the program since 1983; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+With a credit in, a button code writes the maker's name on the screen: "©DECO" at the top and "DATA EAST CORPORATION" in the middle.
+
+**Steps:**
+
+1. Put a coin in. The screen says PUSH START BUTTON.
+2. Hold **Up + Button 1**.
+3. Still holding them, press **1P Start + 2P Start** together.
+
+The two Starts must go down in the same frame (1/57 of a second). If one is early, a game just starts. The credit is not used. On the title page the words stay until the page changes; on the score table that follows they were still there 1,000 frames (17 seconds) later.
+
+The code is read all the time the game waits for a Start, at `$0FDE` to `$0FE9`. This is a DECO Cassette System game, loaded from tape, so the addresses are in memory after loading. The set is `clapapa`. The other set, `clapapa2`, has neither the check nor the text.
+
+<img src="docs/img/clapapa-owner.gif" width="360" alt="Rootin' Tootin' title page with one credit, then (C)DECO at the top and DATA EAST CORPORATION under the title">
+
+*`clapapa` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same presses without Button 1 show nothing. In MAME only, not tried on a real board.*
+
 ## Ben Bero Beh (Taito, 1984)
 
 **Previously known (TCRF, arcade-history):**
@@ -1071,6 +1100,74 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 *Top left: zero-score warp. Top right: SPEED chord. Below: 10,000 bonus. `slapfigh` in MAME, from recordings made by a script that reads memory to steer and presses only the controls; nothing poked. The warp was also run on the other five sets and both chords on `alcon`.*
 
+## XX Mission (UPL, 1986)
+
+**★ New egg (credits known from the ROM and a MAME cheat, no button method published) (limited search):**
+
+In the ROM since 1986; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The credits were already known from the ROM and from a MAME cheat. What this repo adds is how to open the page with the game's own buttons.
+
+The page names Tsutomu Fuzisawa (game design), Satoru Kinjo (software design), Tsutomu Fuzisawa and Akemi Tsunoda (character design), Tsutomu Fuzisawa and Kiyoshi Yokoyama (sound) and Takashi Hayashi (data), and is dated 1986. 8. 28. It stays for 60 seconds, with music.
+
+**Steps**, with no credits, in the first of the four attract demos (the logo stays over the moving landscape):
+
+| Press | Seconds into the demo |
+|---|---|
+| **Button 1** | 1.6 to 2.1 |
+| **1P Start + 2P Start + Button 1 + Up + Left**, all in the same frame | 8.0 to 8.5 |
+| **1P Start + 2P Start + Button 2 + Down + Left**, all in the same frame | 16.6 to 17.1 |
+| **Button 1** | within 2.1 seconds of the last press |
+
+The demo starts 10.8 seconds after switch-on and comes round every 3 minutes 44 seconds. A frame is 1/60 of a second, so the two chords are very hard to do by hand. Any other press while a window is open cancels the try.
+
+**In the ROM.** The steps are in a table at `$0DF9`, read by the code at `$0D7D`. The set is `xxmissio`, the only one in MAME.
+
+<img src="docs/img/xxmissio-staff.gif" width="360" alt="XX Mission title, then its first demo, then a page of staff credits from Tsutomu Fuzisawa to Takashi Hayashi">
+
+*`xxmissio` in MAME, from a recording of scripted real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Controls: one frame too early, one frame too late, one of the five presses a frame late, the second demo, and the last press left out all show no page. In MAME only, not tried on a real board.*
+
+## Mutant Night (UPL, 1987)
+
+**Previously known (Kani Kani Club):**
+
+In the ROM since 1987; first trigger found in the sources checked: earlier. Published by [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) (in Japanese).
+
+**Steps**, in the demo with no credits: press **1P Start**. Then hold **1P Start** and press **Button 1, Button 2, Button 1, Button 2**. The staff roll from the ending plays, with music, for about 48 seconds. The code is at `$05CD` in `mnight`.
+
+<img src="docs/img/mnight-staff.gif" width="360" alt="Mutant Night demo, then the MUTANT NIGHT MAKING STAFF roll">
+
+*`mnight` in MAME, from a recording of real inputs; nothing poked. Control: the last press left out shows no roll. Also run on `mnightj`. In MAME only, not tried on a real board.*
+
+## Ninja-Kid II (UPL, 1987)
+
+**Previously known (Kani Kani Club):**
+
+In the ROM since 1987; first trigger found in the sources checked: earlier. Published by [Kani Kani Club](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm) (in Japanese).
+
+**Steps**, in the attract mode with no credits: hold **Button 1** and press **1P Start** twice, then hold **Button 2** and press **2P Start** twice. A CREATE STAFF page with bouncing balls stays for about 57 seconds.
+
+What this repo adds is the exact rule, at `$1F81` in `ninjakd2`. The first 1P Start counts whatever else is held. For the other three presses the named button must be held and nothing else. All of it must fit in 20 seconds.
+
+<img src="docs/img/ninjakd2-staff.gif" width="360" alt="Ninja-Kid II attract mode, then the CREATE STAFF page with coloured balls bouncing over it">
+
+*`ninjakd2` in MAME, from a recording of real inputs; nothing poked. Control: Button 1 not held shows no page. Also run on `ninjakd2a`, `ninjakd2b`, `ninjakd2c`, `jt104` and `rdaction`. In MAME only, not tried on a real board.*
+
+## Atomic Robo-Kid (UPL, 1988)
+
+**Previously known (arcade-history, The Cutting Room Floor):**
+
+In the ROM since 1988; first trigger found in the sources checked: earlier.
+
+- **Programmer's message.** With no credits, press **1P Start** while the demo's TIME shows 99. Then hold **2P Start** and press **Button 1 and Button 2 in turn**, ten presses in all, the tenth while TIME shows 90. The message begins "MY NAME IS TOSHIO ARAI" and goes on to a postal address, which is left out here.
+- **COMMAND ENTRY.** With a credit in, hold **Button 1** and press **1P Start**. A page opens for the seven-character codes that the game gives out from its fifth act on.
+
+The message code is at `$0582` in `robokid` and the way in to COMMAND ENTRY at `$0AD3`.
+
+<img src="docs/img/robokid-message.gif" width="360" alt="Atomic Robo-Kid demo fading out, then a message being typed: MY NAME IS TOSHIO ARAI. I AM A PROGRAMER OF THIS GAME. I WANT TO HEAR FROM YOU.">
+
+*`robokid` in MAME, from a recording of real inputs; nothing poked. The GIF stops before the address. Controls: 2P Start not held shows no message, and Button 1 not held opens no page. Both also run on `robokidj`, `robokidj2` and `robokidj3`. In MAME only, not tried on a real board.*
+
 ## Also seen, not counted
 
 The Domino Man and Rampage items were found in the same Bally Midway games. All were run in MAME with real inputs. None is counted as an egg.
@@ -1102,6 +1199,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
 - The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
 - Q*bert's Qubes and the Stern counters have not been tried on a real board. Their recordings and scripts are not in this repo.
+- The UPL and Data East entries have not been tried on a real board. Their recordings and scripts are not in this repo. XX Mission's was not done by hand: every press was timed by script.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -1115,7 +1213,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman and Bally Midway eggs it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL and Data East eggs it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -1127,6 +1225,8 @@ Published, and not claimed here:
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
 - Q*bert's Qubes' free credits were posted by jrok in the Arcade Museum forum thread "Hidden Stuff". This repo adds the third-letter detail.
+- Mutant Night's and Ninja-Kid II's steps are on Kani Kani Club ([Mutant Night](https://kani.no.coocan.jp/others/others.htm),
+  [Ninja-Kid II](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm)); Atomic Robo-Kid's are on arcade-history and The Cutting Room Floor.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -1155,6 +1255,8 @@ Not found in the sources checked (limited search): the steps for Splat!, Inferno
 
 Not found in the sources checked (limited search): the steps for Demolition Derby, Crater Raider and Turbo Tag. The credits text of all three was already known from the ROM, thanks to The Cutting Room Floor. The search was made in December 2026.
 
+Not found in the sources checked (limited search): a button method for XX Mission's staff page, and Rootin' Tootin's hidden line. XX Mission's credits were already known from the ROM and from a MAME cheat. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1176,6 +1278,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
 - The Pit: switch on and hold 1P Start, with no coin.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
+- XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II and Atomic Robo-Kid: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
