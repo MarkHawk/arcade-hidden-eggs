@@ -1044,6 +1044,15 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 *Top left: zero-score warp. Top right: SPEED chord. Below: 10,000 bonus. `slapfigh` in MAME, from recordings made by a script that reads memory to steer and presses only the controls; nothing poked. The warp was also run on the other five sets and both chords on `alcon`.*
 
+## Also seen, not counted
+
+Found in the same Bally Midway games, and run in MAME with real inputs. None is counted as an egg.
+
+- **Domino Man, four-step code** (`domino`, `dominoa`): an operator page. It opens the bookkeeping report without the test switch.
+- **Rampage, revision 2, play record** (`rampage2`): a developer or operator page. It counts finished games by time played and racks reached. All three players hold Jump as the title page ends. Revision 3 does not have it.
+- **Rampage, staff page** (`rampage`, `rampage2`): the game tells you to press Punch for directions, and this page is one of those that follow.
+- **Rampage, "MICHELLE"** (`rampage`, `rampage2`): the name is on the tilt screen, and shows only while the cabinet's tilt switch is held closed.
+
 ## Candidates
 
 Not in the table above. Each was seen only with a memory write ("poked"), so none is a proven egg. Real-hardware information is welcome.
