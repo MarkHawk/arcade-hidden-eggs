@@ -1319,7 +1319,7 @@ The small text is usually one of the game's stock lines. With the buttons held i
 
 Our translation: "Namco, who wouldn't even give me a spec sheet, though I knew nothing about baseball: I love you!"
 
-The game looks at the controls once, as that text begins, about 4 seconds after the newspaper starts to appear. The text stays for about 6 seconds once typed. The check is at `$D3EF` on ROM page `$3FE` in `ws`. It needs Button 3, a normal game button here: it calls time out between pitches, and Button 2 then opens the list of pinch hitters or relief pitchers. A [Japanese page about the game](https://jimagame.xyz/2019/08/14/) says the arcade version added this C button for substitutions. Not tried on a real board.
+The game looks at the controls once, as that text begins, about 4 seconds after the newspaper starts to appear. The text stays for about 6 seconds once typed. The check is at `$D3EF` on ROM page `$3FE` in `ws`. It needs Button 3, a normal game button here: it calls time out between pitches, and Button 2 then opens the list of pinch hitters or relief pitchers. A [Japanese page about the game](https://jimagame.xyz/2019/08/14/%e3%83%97%e3%83%ad%e9%87%8e%e7%90%83%e3%83%af%e3%83%bc%e3%83%ab%e3%83%89%e3%82%b9%e3%82%bf%e3%82%b8%e3%82%a2%e3%83%a0%ef%bc%88%e3%82%a2%e3%83%bc%e3%82%b1%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0/) says the arcade version added this C button for substitutions. Not tried on a real board.
 
 <img src="docs/img/ws-newspaper.gif" width="360" alt="World Stadium's last out, the two captains in front of photographers, then a Japanese sports newspaper with the 0-0 score, and three short columns of text appearing to the left of the photo">
 
