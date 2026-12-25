@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game, and one hidden message that needs no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, and two hidden messages that need no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -15,7 +15,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
-- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. A short web search (24 December 2026) was the check.
+- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. Short web searches in December 2026 were the check.
 - **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
@@ -41,6 +41,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Bubbles (Williams)](#bubbles-williams-1982) | 1982 | Ownership screen | Previously known (Dan Gibson, November 2026) | earlier | – | real inputs in MAME |
 | [Sinistar (Williams)](#sinistar-williams-1982) | 1982 | Team names, or "Williams Electronics" | Previously known (Jeff Vavasour; Williams Arcade Classics CD) | earlier | – | real inputs in MAME |
 | [Domino Man (Bally Midway)](#domino-man-bally-midway-1982) | 1982 | Staff page | Previously known (Atari Compendium, The Cutting Room Floor) | earlier | – | real inputs in MAME |
+| [Zzyzzyxx / Brix (Cinematronics)](#zzyzzyxx--brix-cinematronics-1982) | 1982 | "MIKE K WAS HERE" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
 | [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search) | 2026 | 43 | real inputs in MAME |
@@ -48,6 +49,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Discs of Tron (Bally Midway)](#discs-of-tron-bally-midway-1983) | 1983 | "BFC DINNERMAN" on the logo page | Previously known (Arcade Museum forum thread "Hidden messages in roms") | earlier | – | real inputs in MAME |
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script |
 | [Rootin' Tootin' / La-Pa-Pa (Data East)](#rootin-tootin--la-pa-pa-data-east-1983) | 1983 | "DATA EAST CORPORATION" line | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
+| [Dragon's Lair (Cinematronics)](#dragons-lair-cinematronics-1983) | 1983 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME in three revisions; the others by the code |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
@@ -55,6 +57,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
+| [Space Ace (Cinematronics)](#space-ace-cinematronics-1984) | 1984 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME set the flag in three sets; the saved lives by the code |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
@@ -71,16 +74,20 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "PRG.BY KNIGHT" face (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | GAME STUDIO logo (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "©1986 namco" screen (needs the cabinet's test switch) | Previously known (Japanese Wikipedia) | earlier | – | real inputs in MAME |
+| [Danger Zone (Cinematronics)](#danger-zone-cinematronics-1986) | 1986 | "PROGRAM BY ROBERT LONEY" | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME, trackball written by script |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
 | [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME |
+| [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search) | 2026 | 38 | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script |
+| [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME |
+| [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for Snake Pit, which has no trigger, and for Turbo Tag, which was never released.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for Snake Pit and Pig Out, which have no trigger, and for Turbo Tag, which was never released.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -647,6 +654,31 @@ A staff page names Scott Morrison (artist), Richard Ditton and Steve Meyer (prog
 
 *`domino` in MAME, from a recording of real inputs; nothing poked. Control: 1P Start alone shows no staff page. Also run on `dominoa`. In MAME only, not tried on a real board.*
 
+## Zzyzzyxx / Brix (Cinematronics, 1982)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1982; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+On the title page, the line "ADVANCED MICROCOMPUTER" changes to **"MIKE K WAS HERE"**.
+
+**Steps**, with no credits:
+
+1. As the ZZYZZYXX logo flies in, hold **1P Start + 2P Start + Down + Button 1**. From switch-on is fine.
+2. Keep holding until the Cinematronics badge appears.
+
+The game looks at the controls once each time it draws the title page, just after the last X of the logo lands. In MAME that is one frame, about 5.8 seconds after switch-on, so all four must already be down. Miss it and the next chance comes about 100 seconds later. The first, second and third title pages were all tried, and all work.
+
+**In the code.** `$0FF7` (`$0FCC` in `brix`) adds the three control bytes together. A total of 6 swaps the line. It works in all three sets: `zzyzzyxx`, `zzyzzyxx2` and `brix`.
+
+**Who is Mike K?** The game's own TOP TEN page starts with the initials MJK in first place. The History of How We Play [lists MJK as programmer Mike Knauer](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/). Interpretation: MIKE K is probably him.
+
+<img src="docs/img/zzyzzyxx-mike.gif" width="360" alt="Zzyzzyxx title page: the logo flies in, then MIKE K WAS HERE appears under the Cinematronics badge where ADVANCED MICROCOMPUTER normally stands">
+
+*`zzyzzyxx` in MAME, from a recording of real inputs; nothing poked. Also run on `zzyzzyxx2` and `brix`. Controls: with any one of the four inputs missing, the normal line shows. In MAME only, not tried on a real board.*
+
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
 **Previously known (cmonkey, UKVAC, 2016):**
@@ -775,6 +807,24 @@ The code is read all the time the game waits for a Start, at `$0FDE` to `$0FE9`.
 
 *`clapapa` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same presses without Button 1 show nothing. In MAME only, not tried on a real board.*
 
+## Dragon's Lair (Cinematronics, 1983)
+
+**Previously known (Dragon's Lair Project):**
+
+In the ROM since 1983; first trigger found in the sources checked: earlier. Listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp).
+
+**Steps**, with a credit in: during the attract scene hold **Up + Left + Sword** and press **Start**. The game then never takes a life. It is the same effect as the operator's own unlimited setting.
+
+**What this repo adds** is which revisions have it.
+
+| Sets | Endless lives |
+|---|---|
+| `dlaira`, `dlairb`, `dlairc` (revisions A to C) | yes, seen in MAME: no life lost in 13 or more scenes, where the controls lose all five |
+| `dlaird`, `dlaire`, `dlairf`, `dlair` (revisions D to F2) | yes, by the code only: they do not start here without the disc |
+| the two betas, the European and the Italian sets | no: the check is not in the code |
+
+*In MAME, from recordings of real inputs; nothing poked. Controls: no inputs, and each of the three left out in turn. MAME has no disc picture here, so there is no image. Not tried on a real board.*
+
 ## Ben Bero Beh (Taito, 1984)
 
 **Previously known (TCRF, arcade-history):**
@@ -897,6 +947,18 @@ All 48 letters are used, with none left over. The word spaces are ours.
 The ROM does not say who wrote the sentence. `snakepit` also holds the text "BY LEE ACTOR", which nothing in the game was found to show; `snakepita` does not have it.
 
 Interpretation: 48 letters in order are no accident, so the sentence was put there on purpose.
+
+## Space Ace (Cinematronics, 1984)
+
+**Previously known (Dragon's Lair Project):**
+
+In the ROM since 1984; first trigger found in the sources checked: earlier. Listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp).
+
+**Steps**, with a credit in: during the attract scene hold **Down + Left + the button** and press **Start**. The game then never takes a life, as in [Dragon's Lair](#dragons-lair-cinematronics-1983).
+
+**What this repo adds** is which sets have it. In `spaceace`, `spaceacea` and `spaceacea2` the inputs set the flag in MAME, and it stayed clear in the controls. That the flag saves lives is read from the code, because the game stalls in MAME before a life is lost. `spaceaceeuro` has the same check, by the code only.
+
+*In MAME, from recordings of real inputs; nothing poked. MAME has no disc picture here, so there is no image. Not tried on a real board.*
 
 ## SEX-name replies (Taito, 1984–86)
 
@@ -1195,6 +1257,20 @@ The face and the logo each stay for 16 frames, about a quarter of a second, and 
 
 *`roishtar` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale: the face and the logo are held here far longer than the game shows them. Control: without Left on the right stick, the namco screen does not open. In MAME only, not tried on a real board.*
 
+## Danger Zone (Cinematronics, 1986)
+
+**Previously known (The Cutting Room Floor):**
+
+In the ROM since 1986; first trigger found in the sources checked: earlier.
+
+**Steps:** hold **1P Start + 2P Start** from the end of wave 3 into wave 4. "PROGRAM BY ROBERT LONEY" shows in the sky for about a second.
+
+**What this repo adds:** it works in both sets, `dangerz` and `dangerz0`.
+
+<img src="docs/img/dangerz-loney.gif" width="360" alt="Danger Zone between waves: a blue sky with clouds and the words PROGRAM BY ROBERT LONEY">
+
+*`dangerz` in MAME, from a recording: the game was played by a script, with real button inputs and trackball values written into the recording; nothing poked. Also run on `dangerz0`. Controls: only one Start held shows nothing. In MAME only, not tried on a real board.*
+
 ## Mutant Night (UPL, 1987)
 
 **Previously known (Kani Kani Club):**
@@ -1265,6 +1341,51 @@ A big picture built from letter Qs reads "©NAMCO LTD. 1987" with the game's nam
 
 *`quester` in MAME, from recordings of real inputs with a power cycle between them; nothing poked. The GIF is made of stills and its timing is not to scale. Control: Button 1 not held shows no picture. Also run on `questers`. In MAME only, not tried on a real board.*
 
+## Quarterback (Leland, 1987)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1987; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+One particular answer to the game's sign-in questions **sets the credits to nine**. Credits are playing time in this game, so nine of them buy a long match.
+
+**Steps**, for one player. Move the box with the joystick and choose with the action button:
+
+1. Insert a coin and press **1P Start**.
+2. Initials: **M F H**
+3. Month: **NOVEMBER**
+4. Day: **26**
+5. Year: **85**
+6. Team colour: **purple**, one step to the right of where the box starts
+7. City: **MINNESOTA**
+8. Choose **START GAME**.
+
+The helmet on the right should read MFH, NOV 26, 1985, MINNESOTA. A coin is needed first, unless the cabinet is on free play: without one the questions never open.
+
+**Nine, not nine more.** The credits change as the match starts.
+
+| Coins inserted | Credits left, ordinary entry | Credits left, with the code |
+|---|---|---|
+| 1 | 0 | 9 |
+| 3 | 2 | 9 |
+| 12 | 11 | 9 (two are lost) |
+
+**What they buy.** At kick-off each credit left becomes 100 on the counter at the foot of the play-choosing page. 100 lasts about two and a half minutes. Left alone after kick-off, the match with the code ran for 26 minutes 31 seconds, and the control with two credits for 8 minutes 50 seconds. The football clock is the same either way: 15:00 a quarter. With free play on, the code works too.
+
+**In the ROM.** The nine letters and numbers are compared with a list at `$4222`, in the code from `$3B92`. Every one matters: with any one of the nine changed, nothing happens. Only `quarterb` (revision 5) has the working code. `quarterba` (revision 2) does not have it. In `quarterbc` (revision 1, cocktail) it looks in the wrong place and cannot work.
+
+The ROM does not say whose entry this is. Interpretation: the initials MFH match a name in the game's own software credits.
+
+<img src="docs/img/quarterback-credits.gif" width="360" alt="Quarterback's sign-in questions filled in as MFH, NOV 26, 1985, MINNESOTA on a purple helmet, then the kick-off and the play page with 0989 on its counter">
+
+*`quarterb` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. In MAME only, not tried on a real board.*
+
+<img src="docs/img/quarterback-credits.png" width="720" alt="The play page twice: on the left the counter reads 0989, on the right 0289">
+
+*The same moment in two runs, three coins each. Left: MFH, nine credits, counter at 0989. Right: the control, MFG instead of MFH, two credits, counter at 0289.*
+
 ## Atomic Robo-Kid (UPL, 1988)
 
 **Previously known (arcade-history, The Cutting Room Floor):**
@@ -1325,6 +1446,64 @@ The game looks at the controls once, as that text begins, about 4 seconds after 
 
 *`ws` in MAME, from a recording of a whole game played by script with real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Also run on `ws89` and `ws90`. Control: the same game without Player 2's hold prints an ordinary line. In MAME only, not tried on a real board.*
 
+## All American Football (Leland, 1989)
+
+**★ New find: free play at switch-on (start-up bug, player-triggered) (limited search):**
+
+In the ROM since 1989; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+This looks like a slip in the program, not a planted secret (interpretation). Nothing in the code marks it out as special.
+
+**Steps:** hold any player's **action button** and switch the machine on. Let go once the picture appears. The page says FREE PLAY instead of INSERT COINS, and **1P Start** begins a match with no coin.
+
+**The window is under half a second.** The button must be down at some moment between about 0.06 and 0.47 seconds after switch-on, so hold it before the power goes on.
+
+| Button down | What the game loads, in MAME |
+|---|---|
+| at any time in frames 4 to 31 | no price at all: free play |
+| only from frame 32, 33 or 34 | part of the settings: a price of 3 coins and a garbled serial number |
+| only from frame 35 or later | its normal settings |
+
+The game runs at 65.96 frames a second.
+
+**Cause.** The start-up code already watches for a button while it waits to read its settings chip. A press sends it on to the next page too early. The settings stay at zero, and a price of zero is free play. The chip itself is not changed, so the next ordinary switch-on is back to normal.
+
+**Other ways in.** All four action buttons do it. So does a coin, or the service credit switch, in the same half second. The Start buttons and the joysticks do nothing.
+
+**Revisions.** Only revision E, `aafb`. Revisions C and D (`aafbc`, `aafbd2p`) keep their price with the same inputs. Revision B does not run properly in MAME.
+
+<img src="docs/img/aafb-free-play.gif" width="360" alt="All American Football's staff page with FREE PLAY in the corner, then the team page and a match under way">
+
+*`aafb` in MAME, from a recording of real inputs, no coin; nothing poked. The GIF is made of stills and its timing is not to scale. In MAME only, not tried on a real board.*
+
+<img src="docs/img/aafb-free-play.png" width="720" alt="Two stills: on the left the staff page says FREE PLAY with a garbled serial number, on the right the controls page says INSERT COINS with serial number 12345678E">
+
+*Left: the action button held at switch-on. Right: the control, nothing held, still asking for coins. The same bug garbles the serial number on the left.*
+
+## Pig Out (Leland, 1990)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+Places 11 to 42 of the high-score table the game starts with spell this:
+
+**THIS LITTLE PIGGY WENT TO MARKET SO THIS LITTLE PIGGY WENT WEE WEE WEE ALL THE WAY HOME AND THAT IS THE END OF MY STORY**
+
+**How to read it:** start at place 11, THI, and read down each column to place 42, ORY. All 94 letters are used. The word spaces are ours.
+
+<img src="docs/img/pigout-message.gif" width="720" alt="Pig Out's CALORIE GALLERY high-score page with the initials from place 11 to place 42 lighting up one word at a time, while THIS LITTLE PIGGY WENT TO MARKET and the rest of the rhyme is written out beside it">
+
+*`pigout` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+**Where to see it:** switch on and wait. In MAME the page, called THE CALORIE GALLERY!, is complete about 11 seconds after switch-on and stays for about 8 seconds. A new high score pushes the lines down and breaks the rhyme.
+
+**In the ROM:** the table is at `$08EC` in `pigout` and `$08C8` in `pigouta`, seven bytes a line, and is the same in both. Places 1 to 10 and 43 to 48 hold ordinary sets of initials.
+
 ## Also seen, not counted
 
 The Domino Man and Rampage items were found in the same Bally Midway games. All were run in MAME with real inputs. None is counted as an egg.
@@ -1359,6 +1538,8 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - Q*bert's Qubes and the Stern counters have not been tried on a real board. Their recordings and scripts are not in this repo.
 - The UPL and Data East entries have not been tried on a real board. Their recordings and scripts are not in this repo. XX Mission's was not done by hand: every press was timed by script.
 - The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
+- The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
+- Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -1372,7 +1553,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East and Namco eggs it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics and Leland eggs it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -1388,6 +1569,7 @@ Published, and not claimed here:
   [Ninja-Kid II](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm)); Atomic Robo-Kid's are on arcade-history and The Cutting Room Floor.
 - Quester's steps are on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) and The Cutting Room Floor; the steps for The Return of Ishtar's namco screen are on
   [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB).
+- The endless lives in Dragon's Lair and Space Ace are listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp); Danger Zone's credit is on The Cutting Room Floor. This repo adds which sets have them.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -1422,6 +1604,8 @@ Not found in the sources checked (limited search): a button method for XX Missio
 
 Not found in the sources checked (limited search): a button method for World Stadium's credit, its newspaper message, the face and the logo in The Return of Ishtar, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
 
+Not found in the sources checked (limited search): Zzyzzyxx's MIKE K WAS HERE, Quarterback's nine credits, All American Football's free play at switch-on, and the rhyme in Pig Out's initials. The History of How We Play names Zzyzzyxx's MJK, but not the hidden line. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1444,6 +1628,8 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - The Pit: switch on and hold 1P Start, with no coin.
 - Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
+- Zzyzzyxx, Dragon's Lair, Space Ace, Danger Zone, Quarterback and All American Football: follow the steps in each section.
+- Pig Out: switch on, press nothing, and wait about 11 seconds for THE CALORIE GALLERY!
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
