@@ -73,6 +73,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "©1986 namco" screen (needs the cabinet's test switch) | Previously known (Japanese Wikipedia) | earlier | – | real inputs in MAME |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
+| [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
 | [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
@@ -1220,6 +1221,32 @@ What this repo adds is the exact rule, at `$1F81` in `ninjakd2`. The first 1P St
 
 *`ninjakd2` in MAME, from a recording of real inputs; nothing poked. Control: Button 1 not held shows no page. Also run on `ninjakd2a`, `ninjakd2b`, `ninjakd2c`, `jt104` and `rdaction`. In MAME only, not tried on a real board.*
 
+## Shadow Land / Youkai Douchuuki (Namco, 1987)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1987; first trigger found in the sources checked: 2026. Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+**This needs the cabinet's test switch and its service button.** It cannot be done from the player controls alone.
+
+The test mode hides a page of big red letters, each built from small letter Qs. It reads "©namco", and further down "©1987 NAMCO".
+
+**Steps:**
+
+1. Turn the **test switch on** and wait for the GAME OPTIONS page.
+2. With Player 1's stick, set COIN1 to **9 coins 9 credits**. Leave COIN2 at **1 coin 1 credit**. Up and Down pick a line, Left and Right change it.
+3. Press the **service button** for the SWITCH TEST page. Press **Button 1 + 1P Start** together, then let go.
+4. Press the service button three times, past the sound test and the grid, back to GAME OPTIONS. Change COIN1 to **8 coins 9 credits**.
+5. Press the service button for the SWITCH TEST page, and press **Button 1 + 1P Start** together again.
+
+The page opens at once and stays. **Player 1's stick scrolls it** in all four directions, and it wraps round. "©1987 NAMCO" is below the part shown first, so hold Down. Afterwards, put the coin settings back.
+
+Later System 1 games still have this page, but there the test program has switched its layer off and the screen stays black.
+
+<img src="docs/img/shadowld-namco.gif" width="360" alt="Shadow Land's title page, then GAME OPTIONS with COIN1 at 9 coins 9 credits, the switch test, GAME OPTIONS with 8 coins, the switch test again, then big red letters made of small Qs scrolling: (C)namco and (C)1987 NAMCO">
+
+*`shadowld` in MAME, from a recording of real inputs; nothing poked. The first pages in the GIF are stills; the scrolling is close to the real speed. Also run on `youkaidk1` and `youkaidk2`. Control, on all three: with COIN1 left at 9 coins in step 4, the page does not open. In MAME only, not tried on a real board.*
+
 ## Quester (Namco, 1987)
 
 **Previously known (The Cutting Room Floor, Kani Kani Club):**
@@ -1307,7 +1334,6 @@ The Domino Man and Rampage items were found in the same Bally Midway games. All 
 - **Rampage, staff page** (`rampage`, `rampage2`): the game tells you to press Punch for directions, and this page is one of those that follow.
 - **Rampage, "MICHELLE"** (`rampage`, `rampage2`): the name is on the tilt screen, and shows only while the cabinet's tilt switch is held closed.
 - **Stern play counters** (Rescue, Minefield, Tazz-Mania, Armored Car): two four-digit counters, a statistics page. They show if buttons are held as an attract page is drawn: Button 1 in Rescue and Minefield, Up + Buttons 1 and 2 in Tazz-Mania, Right + Buttons 1 and 2 in Armored Car.
-- **Namco System 1 test program, "©1987 NAMCO" page** (`shadowld`, `youkaidk1`, `youkaidk2`): a hidden page behind coin settings and a button press in the switch test, seen in Shadow Land / Youkai Douchuuki. Later System 1 games still have it, but there the program has switched its layer off and the screen stays black. Prior art not checked.
 
 ## Candidates
 
@@ -1394,7 +1420,7 @@ Not found in the sources checked (limited search): the steps for Demolition Derb
 
 Not found in the sources checked (limited search): a button method for XX Mission's staff page, and Rootin' Tootin's hidden line. XX Mission's credits were already known from the ROM and from a MAME cheat. The search was made in December 2026.
 
-Not found in the sources checked (limited search): a button method for World Stadium's credit, its newspaper message, and the face and the logo in The Return of Ishtar. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
+Not found in the sources checked (limited search): a button method for World Stadium's credit, its newspaper message, the face and the logo in The Return of Ishtar, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
@@ -1418,7 +1444,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - The Pit: switch on and hold 1P Start, with no coin.
 - Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
-- XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Quester and World Stadium: follow the steps in each section.
+- XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 
