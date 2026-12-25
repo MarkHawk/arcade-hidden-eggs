@@ -68,10 +68,16 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 | [Joust 2 (Williams)](#joust-2-williams-1986) | 1986 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [XX Mission (UPL)](#xx-mission-upl-1986) | 1986 | Staff page | ★ New egg (credits known from the ROM and a MAME cheat, no button method published) (limited search) | 2026 | 40 | real inputs in MAME |
+| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "PRG.BY KNIGHT" face (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
+| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | GAME STUDIO logo (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
+| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "©1986 namco" screen (needs the cabinet's test switch) | Previously known (Japanese Wikipedia) | earlier | – | real inputs in MAME |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
+| [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
+| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search) | 2026 | 38 | real inputs in MAME |
+| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for Snake Pit, which has no trigger, and for Turbo Tag, which was never released.
 
@@ -1161,6 +1167,33 @@ The demo starts 10.8 seconds after switch-on and comes round every 3 minutes 44 
 
 *`xxmissio` in MAME, from a recording of scripted real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Controls: one frame too early, one frame too late, one of the five presses a frame late, the second demo, and the last press left out all show no page. In MAME only, not tried on a real board.*
 
+## The Return of Ishtar (Namco, 1986)
+
+**The face and the logo: ★ New egg (not found in the sources checked) (limited search):**
+
+**The "©1986 namco" screen: Previously known (Japanese Wikipedia):**
+
+In the ROM since 1986; first trigger found in the sources checked: 2026 for the face and the logo, earlier for the namco screen.
+
+**This needs the cabinet's test switch and its service button.** It cannot be done from the player controls alone.
+
+The test mode hides three pictures built from letter As. The first, a big "©1986 namco", and its steps are on [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB). What this repo adds is that two more open from it: a face signed "PRG.BY KNIGHT", and a logo with the words GAME STUDIO. Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+**Steps:**
+
+1. Turn the **test switch on** and wait about 8 seconds for the page that begins RAM OK.
+2. Tap the left stick **Up** until SOUND says 10, and the right stick **Up** until FM.SOUND says 2.
+3. Hold the left stick **Up + Right** and the right stick **Up + Left**. The numbers go to 11 and 3. Still holding, press the **service button**. The "©1986 namco" screen appears, and stays.
+4. For the face, hold **Button 1** and turn the **test switch off**. For the logo, hold **Button 2** instead.
+
+The face and the logo each stay for 16 frames, about a quarter of a second, and then the game restarts. To see the other one, start again from step 1. If SOUND and FM.SOUND already say 11 and 3 before the sticks are held, they move on to 12 and 4 and the ordinary grid page opens.
+
+**In the ROM.** The test is at `$8E3B`. The picture routine at `$9155` picks from a table of exactly three. The set is `roishtar`, the only one in MAME.
+
+<img src="docs/img/roishtar-service.gif" width="360" alt="The Return of Ishtar's test page with SOUND 10 and FM.SOUND 2, then a big (C)1986 namco, then PRG.BY KNIGHT over a smiling face, then a square logo with the words GAME STUDIO">
+
+*`roishtar` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale: the face and the logo are held here far longer than the game shows them. Control: without Left on the right stick, the namco screen does not open. In MAME only, not tried on a real board.*
+
 ## Mutant Night (UPL, 1987)
 
 **Previously known (Kani Kani Club):**
@@ -1187,6 +1220,24 @@ What this repo adds is the exact rule, at `$1F81` in `ninjakd2`. The first 1P St
 
 *`ninjakd2` in MAME, from a recording of real inputs; nothing poked. Control: Button 1 not held shows no page. Also run on `ninjakd2a`, `ninjakd2b`, `ninjakd2c`, `jt104` and `rdaction`. In MAME only, not tried on a real board.*
 
+## Quester (Namco, 1987)
+
+**Previously known (The Cutting Room Floor, Kani Kani Club):**
+
+In the ROM since 1987; first trigger found in the sources checked: earlier. Published by [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) (in Japanese) and The Cutting Room Floor.
+
+**Steps**, which need the cabinet's test mode, its DIP switches and its power switch:
+
+1. In the test mode's GAME OPTIONS, set COIN 1 to **7 coins 9 credits** and COIN 2 to **9 coins 2 credits**.
+2. Switch the power off. Set DIP switches **2, 6, 7 and 8 on** and all the others off.
+3. Switch on. While the NOTICE page is up, hold **Button 1 + 2P Start** until it ends, about 10 seconds.
+
+A big picture built from letter Qs reads "©NAMCO LTD. 1987" with the game's name in Japanese. It stays for about 30 seconds. The code is on ROM page `$3FD`, from `$BE2A`.
+
+<img src="docs/img/quester-copyright.gif" width="360" alt="Quester's NOTICE page, then (C)NAMCO LTD. 1987 and Japanese letters, all built from small letter Qs">
+
+*`quester` in MAME, from recordings of real inputs with a power cycle between them; nothing poked. The GIF is made of stills and its timing is not to scale. Control: Button 1 not held shows no picture. Also run on `questers`. In MAME only, not tried on a real board.*
+
 ## Atomic Robo-Kid (UPL, 1988)
 
 **Previously known (arcade-history, The Cutting Room Floor):**
@@ -1202,6 +1253,51 @@ The message code is at `$0582` in `robokid` and the way in to COMMAND ENTRY at `
 
 *`robokid` in MAME, from a recording of real inputs; nothing poked. The GIF stops before the address. Controls: 2P Start not held shows no message, and Button 1 not held opens no page. Both also run on `robokidj`, `robokidj2` and `robokidj3`. In MAME only, not tried on a real board.*
 
+## Pro Yakyuu World Stadium (Namco, 1988)
+
+**The credit: ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search):**
+
+**The newspaper: ★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1988; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The words of the credit were already known from the ROM. What this repo adds is how to open it with the game's own buttons, and the newspaper message.
+
+Both need two people, or at least both players' controls. Both work in all three versions: `ws`, `ws89` and `ws90`.
+
+### "PROGRAMMED BY JUN AMANAI"
+
+**Steps**, with a credit in, on the page that says PUSH 1P OR 2P BUTTON:
+
+1. Player 1 holds **Up + Button 1 + Button 2**, with no other direction, all the way through.
+2. Player 2 presses **Right** once, **Up** 8 times, **Left** 4 times and **Down** 4 times.
+
+A tune starts at once. The words appear at the top of the screen about 6 seconds later and stay for about 7. No two presses need to fall in the same frame, and the code sets no time limit between them. If Player 2 goes wrong, the count starts again, and Player 1 can keep holding. The check starts at `$88EE` on ROM page `$3FC` in `ws`.
+
+<img src="docs/img/ws-credit.gif" width="360" alt="World Stadium demo, then the title page with one credit, then PROGRAMMED BY JUN AMANAI at the top of the title page">
+
+*`ws` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. The presses were scripted at the pace of a person, unevenly timed; also run that way on `ws89` and `ws90`. Controls: one Down short, Player 1 without Up, Player 1 without Button 1, and no credit all show nothing. In MAME only, not tried on a real board.*
+
+### The newspaper message
+
+**Steps:**
+
+1. Play a two-player game to its end. The recorded nine innings took four credits. If the credits run out there is no newspaper.
+2. When the last out is made, or as the newspaper starts to appear, Player 1 holds **Left + Buttons 1, 2 and 3** and Player 2 holds **Up + Buttons 1, 2 and 3**, with nothing else held.
+3. Keep holding until the small text to the left of the photo has been typed.
+
+The small text is usually one of the game's stock lines. With the buttons held it reads:
+
+> やきゅうをしらないぼくに しようしょすらくれなかったナムコ だいすきだ!
+
+Our translation: "Namco, who wouldn't even give me a spec sheet, though I knew nothing about baseball: I love you!"
+
+The game looks at the controls once, as that text begins, about 4 seconds after the newspaper starts to appear. The text stays for about 6 seconds once typed. The check is at `$D3EF` on ROM page `$3FE` in `ws`. It needs Button 3, which the game does not otherwise appear to use. MAME gives it a key; whether every cabinet has it wired was not checked.
+
+<img src="docs/img/ws-newspaper.gif" width="360" alt="World Stadium's last out, the two captains in front of photographers, then a Japanese sports newspaper with the 0-0 score, and three short columns of text appearing to the left of the photo">
+
+*`ws` in MAME, from a recording of a whole game played by script with real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Also run on `ws89` and `ws90`. Control: the same game without Player 2's hold prints an ordinary line. In MAME only, not tried on a real board.*
+
 ## Also seen, not counted
 
 The Domino Man and Rampage items were found in the same Bally Midway games. All were run in MAME with real inputs. None is counted as an egg.
@@ -1211,6 +1307,7 @@ The Domino Man and Rampage items were found in the same Bally Midway games. All 
 - **Rampage, staff page** (`rampage`, `rampage2`): the game tells you to press Punch for directions, and this page is one of those that follow.
 - **Rampage, "MICHELLE"** (`rampage`, `rampage2`): the name is on the tilt screen, and shows only while the cabinet's tilt switch is held closed.
 - **Stern play counters** (Rescue, Minefield, Tazz-Mania, Armored Car): two four-digit counters, a statistics page. They show if buttons are held as an attract page is drawn: Button 1 in Rescue and Minefield, Up + Buttons 1 and 2 in Tazz-Mania, Right + Buttons 1 and 2 in Armored Car.
+- **Namco System 1 test program, "©1987 NAMCO" page** (`shadowld`, `youkaidk1`, `youkaidk2`): a hidden page behind coin settings and a button press in the switch test, seen in Shadow Land / Youkai Douchuuki. Later System 1 games still have it, but there the program has switched its layer off and the screen stays black. Prior art not checked.
 
 ## Candidates
 
@@ -1235,6 +1332,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
 - Q*bert's Qubes and the Stern counters have not been tried on a real board. Their recordings and scripts are not in this repo.
 - The UPL and Data East entries have not been tried on a real board. Their recordings and scripts are not in this repo. XX Mission's was not done by hand: every press was timed by script.
+- The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -1248,7 +1346,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL and Data East eggs it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East and Namco eggs it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -1262,6 +1360,8 @@ Published, and not claimed here:
 - Q*bert's Qubes' free credits were posted by jrok in the Arcade Museum forum thread "Hidden Stuff". This repo adds the third-letter detail.
 - Mutant Night's and Ninja-Kid II's steps are on Kani Kani Club ([Mutant Night](https://kani.no.coocan.jp/others/others.htm),
   [Ninja-Kid II](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm)); Atomic Robo-Kid's are on arcade-history and The Cutting Room Floor.
+- Quester's steps are on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) and The Cutting Room Floor; the steps for The Return of Ishtar's namco screen are on
+  [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB).
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -1294,6 +1394,8 @@ Not found in the sources checked (limited search): the steps for Demolition Derb
 
 Not found in the sources checked (limited search): a button method for XX Mission's staff page, and Rootin' Tootin's hidden line. XX Mission's credits were already known from the ROM and from a MAME cheat. The search was made in December 2026.
 
+Not found in the sources checked (limited search): a button method for World Stadium's credit, its newspaper message, and the face and the logo in The Return of Ishtar. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1316,7 +1418,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - The Pit: switch on and hold 1P Start, with no coin.
 - Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
-- XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II and Atomic Robo-Kid: follow the steps in each section.
+- XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
 

@@ -29,3 +29,6 @@ MAME 0.285, ROMs from 0.277 sets. Set names are MAME short names; keep clone zip
 | Rootin' Tootin' / La-Pa-Pa (Data East, 1983) | ★ `clapapa` (needs `decocass`); not in `clapapa2` | [Rootin' Tootin'](README.md#rootin-tootin--la-pa-pa-data-east-1983) |
 | XX Mission (UPL, 1986) | `xxmissio` | [XX Mission](README.md#xx-mission-upl-1986) |
 | Mutant Night, Ninja-Kid II (UPL, 1987), Atomic Robo-Kid (UPL, 1988) | `mnight`, `mnightj`; `ninjakd2`, `ninjakd2a`, `ninjakd2b`, `ninjakd2c`, `jt104`, `rdaction`; `robokid`, `robokidj`, `robokidj2`, `robokidj3` | [Mutant Night](README.md#mutant-night-upl-1987), [Ninja-Kid II](README.md#ninja-kid-ii-upl-1987), [Atomic Robo-Kid](README.md#atomic-robo-kid-upl-1988) |
+| The Return of Ishtar (Namco, 1986), Quester (Namco, 1987) | `roishtar`; `quester`, `questers` | [The Return of Ishtar](README.md#the-return-of-ishtar-namco-1986), [Quester](README.md#quester-namco-1987) |
+| Pro Yakyuu World Stadium (Namco, 1988) | `ws`, `ws89`, `ws90` | [World Stadium](README.md#pro-yakyuu-world-stadium-namco-1988) |
+| Namco System 1 test program page (Shadow Land / Youkai Douchuuki, 1987) | `shadowld`, `youkaidk1`, `youkaidk2` | [Also seen, not counted](README.md#also-seen-not-counted) |
