@@ -23,7 +23,7 @@ MAME 0.285, ROMs from 0.277 sets. Set names are MAME short names; keep clone zip
 | Change Lanes (1983), Ben Bero Beh, Field Day (1984) | `changela`; `benberob`; `fieldday`, `undoukai` | [Change Lanes](README.md#change-lanes-taito-america-1983) |
 | Gyrodine / Buzzard (Crux, 1984) | `gyrodine`, `gyrodinet`, `buzzard` | [Gyrodine / Buzzard](README.md#gyrodine--buzzard-crux-1984) |
 | Demolition Derby, Crater Raider (Bally Midway, 1984), Turbo Tag (prototype, 1985) | `demoderb`, `demoderm`, `demoderbc`; `crater`; `turbotag` | [Demolition Derby](README.md#demolition-derby-bally-midway-1984), [Crater Raider](README.md#crater-raider-bally-midway-1984), [Turbo Tag](README.md#turbo-tag-prototype-bally-midway-1985) |
-| Snake Pit (Bally/Sente, 1984) | `snakepit`, `snakepita` | [Snake Pit](README.md#snake-pit-ballysente-1984) |
+| Snake Pit (Bally Sente, 1984) | `snakepit`, `snakepita` | [Snake Pit](README.md#snake-pit-bally-sente-1984) |
 | Fairyland Story, Typhoon Gal, Lady Master, N.Y. Captor (1985) | `flstory`, `flstoryo`; `onna34ro`; `ladymstr`, `ladymstra`, `nunchaku`; `nycaptor` | [The Fairyland Story](README.md#the-fairyland-story-taito-1985) |
 | Halley's Comet, KiKi KaiKai, Land Sea Air Squad, Slap Fight (1986) | `halleysc`, `halleysc87`, `halleyscj`, `halleyscja`, `halleyscjp`; `kikikai`, `knightb`; `lsasquad`, `storming`; `slapfigh`, `slapfigha`, `slapfighb1`, `slapfighb2`, `slapfighb3`, `alcon` | [Halley's Comet](README.md#halleys-comet-taito-america-1986) |
 | Rootin' Tootin' / La-Pa-Pa (Data East, 1983) | ★ `clapapa` (needs `decocass`); not in `clapapa2` | [Rootin' Tootin'](README.md#rootin-tootin--la-pa-pa-data-east-1983) |

@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game, and one hidden sentence that needs no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game, and one hidden message that needs no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -15,7 +15,8 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
-- **★ New find (what it is) (limited search):** not an egg, and not counted as one. There are two: The Pit's player-triggered start-up bug, and Snake Pit's hidden sentence, which has no trigger. Short web searches (24 and 25 December 2026) were the check.
+- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. A short web search (24 December 2026) was the check.
+- **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
@@ -53,7 +54,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Inferno (Williams)](#inferno-williams-1984) | 1984 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
-| [Snake Pit (Bally/Sente)](#snake-pit-ballysente-1984) | 1984 | Hidden sentence in the default high-score initials (no trigger) | ★ New find: a hidden sentence, no trigger (limited search) | – | – | shown by itself in MAME, no inputs |
+| [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
@@ -858,11 +859,11 @@ The controls are read once in each attract loop, as that page ends: about 72 sec
 
 *`crater` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same hold without the shield button shows no staff page. In MAME only, not tried on a real board.*
 
-## Snake Pit (Bally/Sente, 1984)
+## Snake Pit (Bally Sente, 1984)
 
-**★ New find (limited search): a hidden sentence, no trigger**
+**★ New hidden message (no trigger) (limited search):**
 
-This is not counted as an egg: the player does nothing to bring it up. It has been on the ordinary HIGH SCORES page all along.
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg. This one has been on the ordinary HIGH SCORES page all along.
 
 Limited search: see [the sources checked](#prior-art-and-sources-checked). The History of How We Play [listed the 16 sets of initials first](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/), in 2023, and said they may be pseudonyms. It does not mention a sentence.
 
