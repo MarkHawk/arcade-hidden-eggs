@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–88 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So is one start-up bug that gives a free game, and one hidden sentence that needs no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -15,7 +15,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps were already published.
-- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. A short web search (24 December 2026) was the check.
+- **★ New find (what it is) (limited search):** not an egg, and not counted as one. There are two: The Pit's player-triggered start-up bug, and Snake Pit's hidden sentence, which has no trigger. Short web searches (24 and 25 December 2026) were the check.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
 | Game | Released | Egg | Egg status | Trigger found | Years since release | Evidence |
@@ -53,6 +53,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Inferno (Williams)](#inferno-williams-1984) | 1984 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Snake Pit (Bally/Sente)](#snake-pit-ballysente-1984) | 1984 | Hidden sentence in the default high-score initials (no trigger) | ★ New find: a hidden sentence, no trigger (limited search) | – | – | shown by itself in MAME, no inputs |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
@@ -71,7 +72,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen and for Turbo Tag, which was never released.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for Snake Pit, which has no trigger, and for Turbo Tag, which was never released.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -857,6 +858,38 @@ The controls are read once in each attract loop, as that page ends: about 72 sec
 
 *`crater` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same hold without the shield button shows no staff page. In MAME only, not tried on a real board.*
 
+## Snake Pit (Bally/Sente, 1984)
+
+**★ New find (limited search): a hidden sentence, no trigger**
+
+This is not counted as an egg: the player does nothing to bring it up. It has been on the ordinary HIGH SCORES page all along.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The History of How We Play [listed the 16 sets of initials first](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/), in 2023, and said they may be pseudonyms. It does not mention a sentence.
+
+The 16 sets of initials the game starts with spell this:
+
+**PLEASE HELP ME IM A PRISONER IN A VIDEO GAME DESIGN COMPANY**
+
+**How to read it:**
+
+1. Take the third letter of every line, from the bottom of the table to the top: `PLEASEHELPMEIMAP`
+2. Then the second letters, bottom to top: `RISONERINAVIDEOG`
+3. Then the first letters, bottom to top: `AMEDESIGNCOMPANY`
+
+All 48 letters are used, with none left over. The word spaces are ours.
+
+<img src="docs/img/snakepit-message.gif" width="720" alt="Snake Pit's HIGH SCORES page with its three columns of initials lighting up one letter at a time from bottom to top, third letters first, while the sentence PLEASE HELP ME IM A PRISONER IN A VIDEO GAME DESIGN COMPANY is written out beside the table">
+
+*`snakepit` in MAME, its own HIGH SCORES page; nothing pressed, nothing poked. The colours, the arrow and the words at the sides were added by us. The game does not highlight anything.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 20 seconds after switch-on and stays for about 10 seconds, with all 16 lines on screen at once. A new high score pushes a line out and breaks the sentence.
+
+**In the ROM:** the table is at `$B48A` in program bank 2, eight bytes a line, and is the same in both sets, `snakepit` and `snakepita`. The third line is AEM; the 2023 article prints ARM. The scores beside the initials fall in even steps, and no pattern was found in them.
+
+The ROM does not say who wrote the sentence. `snakepit` also holds the text "BY LEE ACTOR", which nothing in the game was found to show; `snakepita` does not have it.
+
+Interpretation: 48 letters in order are no accident, so the sentence was put there on purpose.
+
 ## SEX-name replies (Taito, 1984–86)
 
 **Previously known (TCRF notes most Taito games replace SEX in the score table):**
@@ -1197,6 +1230,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
 - Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from [saved settings memory](#saved-settings-memory), which holds the factory settings.
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
+- Snake Pit's sentence was read from the ROM of both sets and seen on the page of `snakepit` in MAME. It has not been checked on a real board.
 - The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
 - Q*bert's Qubes and the Stern counters have not been tried on a real board. Their recordings and scripts are not in this repo.
 - The UPL and Data East entries have not been tried on a real board. Their recordings and scripts are not in this repo. XX Mission's was not done by hand: every press was timed by script.
@@ -1247,6 +1281,8 @@ Not found in the sources checked (limited search): Space Panic's hidden second l
 
 Not found in the sources checked (limited search): The Pit's free game at switch-on. Sources checked: a short web search (24 December 2026).
 
+Not found in the sources checked (limited search): the sentence in Snake Pit's initials. The initials themselves were listed by The History of How We Play in ["Arcade Authorship: High Score Table Credits"](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/) (2023), which says they may be pseudonyms. The search was made in December 2026.
+
 For the Universal operator screen, a short web search (23 December 2026) found no earlier report. The [Mr. Do's Castle manual](https://archive.org/details/arcademanual_MrDosCastle_2) (scanned text, read 24 December 2026, incomplete in places) mentions no statistics screen or code. The other games' manuals have not been checked.
 
 For [Williams' hidden screens](#williams-hidden-screens), published steps are credited in each section: Glen (nowhereman999), Sean Riddle, Dan Gibson, Jeff Vavasour (as told on Tyler Schoenke's page) and TCRF.
@@ -1277,6 +1313,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Williams' hidden screens: follow the steps in [each section](#williams-hidden-screens).
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
 - The Pit: switch on and hold 1P Start, with no coin.
+- Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II and Atomic Robo-Kid: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
