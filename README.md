@@ -45,7 +45,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Zzyzzyxx / Brix (Cinematronics)](#zzyzzyxx--brix-cinematronics-1982) | 1982 | "MIKE K WAS HERE" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME |
-| [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | ★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search) | 2026 | 43 | real inputs in MAME |
+| [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | Previously known (SynaMax, May 2026) | earlier | – | real inputs in MAME |
 | [Journey (Bally Midway)](#journey-bally-midway-1983) | 1983 | Staff page with digitised faces | Previously known (arcade-history, StrategyWiki, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Discs of Tron (Bally Midway)](#discs-of-tron-bally-midway-1983) | 1983 | "BFC DINNERMAN" on the logo page | Previously known (Arcade Museum forum thread "Hidden messages in roms") | earlier | – | real inputs in MAME |
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script |
@@ -55,7 +55,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
 | [Inferno (Williams)](#inferno-williams-1984) | 1984 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME |
-| [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
+| [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | Previously known (mills5, October 2026) | earlier | – | real inputs in MAME |
 | [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 | The Three Stooges (Mylstar) | 1984 | JOE DERITA, JOE BESSER, SHEMP HOWARD, EMIL SITKA AND THANK YOU TED HEALY, SAM LEE, in the default high-score initials | Previously known ([TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheThreeStooges)): a hidden message, no trigger. New here: the two sets, `3stooges` and `3stoogesa`, have the names in different orders | – | – | shown by itself in MAME, no inputs |
@@ -74,8 +74,8 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Slap Fight / Alcon (Toaplan / Taito)](#slap-fight--alcon-toaplan--taito-1986) | 1986 | Zero-score power-up and warp, SPEED chord, 10,000 bonus | Previously known (Lost in Translation, arcade-history, shmups wiki) | earlier | – | real inputs in MAME |
 | [Joust 2 (Williams)](#joust-2-williams-1986) | 1986 | Ownership screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [XX Mission (UPL)](#xx-mission-upl-1986) | 1986 | Staff page | ★ New egg (credits known from the ROM and a MAME cheat, no button method published) (limited search) | 2026 | 40 | real inputs in MAME |
-| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "PRG.BY KNIGHT" face (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
-| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | GAME STUDIO logo (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
+| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "PRG.BY KNIGHT" face (needs the cabinet's test switch) | Previously known (Wayder, June 2026) | earlier | – | real inputs in MAME |
+| [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | GAME STUDIO logo (needs the cabinet's test switch) | Previously known (Wayder, June 2026) | earlier | – | real inputs in MAME |
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "©1986 namco" screen (needs the cabinet's test switch) | Previously known (Japanese Wikipedia) | earlier | – | real inputs in MAME |
 | [Danger Zone (Cinematronics)](#danger-zone-cinematronics-1986) | 1986 | "PROGRAM BY ROBERT LONEY" | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME, trackball written by script |
 | [Clay Pigeon (Exidy)](#clay-pigeon-exidy-1986) | 1986 | Rival makers' names censored as swear words | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME, gun positions written by script |
@@ -86,7 +86,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
-| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search) | 2026 | 38 | real inputs in MAME |
+| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script |
 | [Cyberball (Atari Games)](#cyberball-atari-games-1988) | 1988 | 15 surnames spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME |
@@ -333,7 +333,7 @@ The released Mr. Do! sets and the current `docastle` and `docastle2` do not have
 
 [Dan Gibson's Bubbles find](https://www.youtube.com/watch?v=a0bOGybxpFY) led to this sweep of Williams' games. Ten of them have a hidden screen that the controls bring up. None was found in Defender, Mystic Marathon, Turkey Shoot or Lotto Fun. Nine show Williams' name; Narc's is a design team credit. Why Williams put them there is covered in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/williams-ownership-screens.md).
 
-Three of the ten are new eggs, with steps not found in the sources checked. Blaster is a new trigger: the code had been reported, but no steps were found. Six were already published. All were run in MAME with control inputs only, starting from [saved settings memory](#saved-settings-memory), with nothing poked. None has been tried on a cabinet.
+Three of the ten are new eggs, with steps not found in the sources checked. Seven were already published. All were run in MAME with control inputs only, starting from [saved settings memory](#saved-settings-memory), with nothing poked. None has been tried on a cabinet.
 
 **Red label Joust needs only two of the three steps.** This repo ran it in MAME. The branch that causes it can be read in revision 1 of the [published Joust source](https://github.com/historicalsource/joust). See [Joust](#joust-williams-1982).
 
@@ -479,9 +479,11 @@ The names screen is a crossword of the team around "WILLIAMS ELECTRONICS". It wa
 
 ### Blaster (Williams, 1983)
 
-**★ New trigger (SynaMax reported in November 2026, via Arcade Punks, that Blaster has the egg code; no steps given) (limited search):**
+**Previously known (SynaMax, May 2026):**
 
-[Arcade Punks](https://www.arcadepunks.com/williams-bubbles-hides-a-secret-licence-screen-found-after-43-years/) quotes SynaMax as saying that Blaster has the same easter egg code. No combination is given there.
+SynaMax posted the same four steps on 2 May 2026, in [an Arcade Museum forum thread](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
+
+What this repo adds: which sets have the screen, the 1983 text on it, and what cancels it.
 
 **Steps**, in flight. Button 1 is fire. All are player 1's controls, plus the two Start buttons.
 
@@ -869,11 +871,13 @@ Player 1's Button 1 with player 2's Button 2 works too (tested on the `gyrodine`
 
 ## Demolition Derby (Bally Midway, 1984)
 
-**★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search):**
+**Previously known (mills5, October 2026):**
 
-In the ROM since 1984; first trigger found in the sources checked: 2026.
+In the ROM since 1984; first trigger found in the sources checked: earlier.
 
-Limited search: see [the sources checked](#prior-art-and-sources-checked). The credits text was already known from the ROM, thanks to The Cutting Room Floor. What this repo adds is how to bring it up in the game.
+mills5 [published the same steps for the main version](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o) on 11 October 2026. The credits text was already known from the ROM, thanks to The Cutting Room Floor.
+
+What this repo adds: the different steps for `demoderm` and `demoderbc`, the exact timing, the code addresses and the controls.
 
 Four pages of credits appear, each with a small digitised picture of a woman, then a larger picture:
 
@@ -1264,15 +1268,17 @@ The demo starts 10.8 seconds after switch-on and comes round every 3 minutes 44 
 
 ## The Return of Ishtar (Namco, 1986)
 
-**The face and the logo: ★ New egg (not found in the sources checked) (limited search):**
+**The face and the logo: Previously known (Wayder, June 2026):**
 
 **The "©1986 namco" screen: Previously known (Japanese Wikipedia):**
 
-In the ROM since 1986; first trigger found in the sources checked: 2026 for the face and the logo, earlier for the namco screen.
+In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 **This needs the cabinet's test switch and its service button.** It cannot be done from the player controls alone.
 
-The test mode hides three pictures built from letter As. The first, a big "©1986 namco", and its steps are on [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB). What this repo adds is that two more open from it: a face signed "PRG.BY KNIGHT", and a logo with the words GAME STUDIO. Limited search: see [the sources checked](#prior-art-and-sources-checked).
+The test mode hides three pictures built from letter As. The first, a big "©1986 namco", and its steps are on [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB). Two more open from it: a face signed "PRG.BY KNIGHT", and a logo with the words GAME STUDIO. Wayder gave the same steps for these two, by ordinary inputs, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
+
+What this repo adds: the code addresses, how long the face and the logo stay in MAME, and the control.
 
 **Steps:**
 
@@ -1477,17 +1483,19 @@ The message code is at `$0582` in `robokid` and the way in to COMMAND ENTRY at `
 
 ## Pro Yakyuu World Stadium (Namco, 1988)
 
-**The credit: ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search):**
+**The credit: ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search):**
 
 **The newspaper: ★ New egg (not found in the sources checked) (limited search):**
 
 In the ROM since 1988; first trigger found in the sources checked: 2026.
 
-Limited search: see [the sources checked](#prior-art-and-sources-checked). The words of the credit were already known from the ROM. What this repo adds is how to open it with the game's own buttons, and the newspaper message.
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The words of the credit were already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. What this repo adds is steps for the credit that work with real inputs in all three versions, and the newspaper message.
 
 Both need two people, or at least both players' controls. Both work in all three versions: `ws`, `ws89` and `ws90`.
 
 ### "PROGRAMMED BY JUN AMANAI"
+
+mills5 [showed the message on screen](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n) on 6 November 2026 and reported that its button combination is broken. The steps below work with real inputs in MAME in all three versions.
 
 **Steps**, with a credit in, on the page that says PUSH 1P OR 2P BUTTON:
 
@@ -1501,6 +1509,8 @@ A tune starts at once. The words appear at the top of the screen about 6 seconds
 *`ws` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. The presses were scripted at the pace of a person, unevenly timed; also run that way on `ws89` and `ws90`. Controls: one Down short, Player 1 without Up, Player 1 without Button 1, and no credit all show nothing. In MAME only, not tried on a real board.*
 
 ### The newspaper message
+
+mills5 [published a different hidden message on the same page](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n) on 6 November 2026, with Player 1 Up and Player 2 Left. The one here has other directions and other words.
 
 **Steps:**
 
@@ -1670,6 +1680,9 @@ Published, and not claimed here:
   the Atari Compendium, StrategyWiki, Lost in Translation, Gaming Hell, the shmups wiki and the Arcade Museum forum.
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
+- mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and published a different message on World Stadium's newspaper page ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)).
+- Wayder gave the steps for the face and the logo in The Return of Ishtar, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
+- SynaMax posted Blaster's four steps on [2 May 2026](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
 - Q*bert's Qubes' free credits were posted by jrok in the Arcade Museum forum thread "Hidden Stuff". This repo adds the third-letter detail.
 - Mutant Night's and Ninja-Kid II's steps are on Kani Kani Club ([Mutant Night](https://kani.no.coocan.jp/others/others.htm),
   [Ninja-Kid II](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm)); Atomic Robo-Kid's are on arcade-history and The Cutting Room Floor.
@@ -1701,15 +1714,15 @@ Not found in the sources checked (limited search): the sentence in Snake Pit's i
 
 For the Universal operator screen, a short web search (23 December 2026) found no earlier report. The [Mr. Do's Castle manual](https://archive.org/details/arcademanual_MrDosCastle_2) (scanned text, read 24 December 2026, incomplete in places) mentions no statistics screen or code. The other games' manuals have not been checked.
 
-For [Williams' hidden screens](#williams-hidden-screens), published steps are credited in each section: Glen (nowhereman999), Sean Riddle, Dan Gibson, Jeff Vavasour (as told on Tyler Schoenke's page) and TCRF.
+For [Williams' hidden screens](#williams-hidden-screens), published steps are credited in each section: Glen (nowhereman999), Sean Riddle, Dan Gibson, SynaMax, Jeff Vavasour (as told on Tyler Schoenke's page) and TCRF.
 
-Not found in the sources checked (limited search): the steps for Splat!, Inferno and Blaster, and the same steps working in Joust 2. Joust's two-step red label version was not found described in them, but its branch can be read in revision 1 of the published Joust source. Sources checked: `history.dat` (mame-extra 0.250), the MAME 0.279 cheat files, the comments in MAME's Williams driver, Williams' published source for Joust, Robotron, Stargate, Sinistar and Defender, and short web searches on 19 and 24 December 2026. Those of 24 December were mostly result summaries. TCRF pages were not opened.
+Not found in the sources checked (limited search): the steps for Splat! and Inferno, and the same steps working in Joust 2. Joust's two-step red label version was not found described in them, but its branch can be read in revision 1 of the published Joust source. Sources checked: `history.dat` (mame-extra 0.250), the MAME 0.279 cheat files, the comments in MAME's Williams driver, Williams' published source for Joust, Robotron, Stargate, Sinistar and Defender, and short web searches on 19 and 24 December 2026. Those of 24 December were mostly result summaries. TCRF pages were not opened.
 
-Not found in the sources checked (limited search): the steps for Demolition Derby, Crater Raider and Turbo Tag. The credits text of all three was already known from the ROM, thanks to The Cutting Room Floor. The search was made in December 2026.
+Not found in the sources checked (limited search): the steps for Crater Raider and Turbo Tag. The credits text of both was already known from the ROM, thanks to The Cutting Room Floor. The search was made in December 2026.
 
 Not found in the sources checked (limited search): a button method for XX Mission's staff page, and Rootin' Tootin's hidden line. XX Mission's credits were already known from the ROM and from a MAME cheat. The search was made in December 2026.
 
-Not found in the sources checked (limited search): a button method for World Stadium's credit, its newspaper message, the face and the logo in The Return of Ishtar, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
+Not found in the sources checked (limited search): working steps for World Stadium's credit, the steps for our newspaper message, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
 
 Not found in the sources checked (limited search): Zzyzzyxx's MIKE K WAS HERE, Quarterback's nine credits, All American Football's free play at switch-on, and the rhyme in Pig Out's initials. The History of How We Play names Zzyzzyxx's MJK, but not the hidden line. The search was made in December 2026.
 
