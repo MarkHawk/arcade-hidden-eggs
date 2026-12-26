@@ -1376,7 +1376,7 @@ The helmet on the right should read MFH, NOV 26, 1985, MINNESOTA. A coin is need
 
 **In the ROM.** The nine letters and numbers are compared with a list at `$4222`, in the code from `$3B92`. Every one matters: with any one of the nine changed, nothing happens. Only `quarterb` (revision 5) has the working code. `quarterba` (revision 2) does not have it. In `quarterbc` (revision 1, cocktail) it looks in the wrong place and cannot work.
 
-The ROM does not say whose entry this is. Interpretation: the initials MFH match a name in the game's own software credits.
+It is not known who MFH is.
 
 <img src="docs/img/quarterback-credits.gif" width="360" alt="Quarterback's sign-in questions filled in as MFH, NOV 26, 1985, MINNESOTA on a purple helmet, then the kick-off and the play page with 0989 on its counter">
 
