@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, and two hidden messages that need no trigger. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, and five hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -14,7 +14,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
-- **Previously known (source):** the steps were already published.
+- **Previously known (source):** the steps, or the hidden message, were already published.
 - **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. Short web searches in December 2026 were the check.
 - **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
@@ -32,6 +32,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Space Dungeon (Taito America)](#space-dungeon-taito-america-1981) | 1981 | Programmer credit | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; one manual checked (Mr. Do's Castle: no mention), the others not | – | – | real inputs in MAME |
 | [Stargate (Williams)](#stargate-williams-1981) | 1981 | Ownership screen | Previously known (Sean Riddle, 1997) | earlier | – | real inputs in MAME |
+| Eliminator (Gremlin) | 1981 | MLH AND MEX AND LBC AND SRH AND THE KID, in the default high-score initials | Previously known ([The History of How We Play](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/), which explains the initials and the ANDs): a hidden message, no trigger | – | – | shown by itself in MAME in two sets, no inputs; the other three by the ROM |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script |
 | [The Pit (Zilec)](#the-pit-zilec-1982) | 1982 | Hidden free game at switch-on (a bug) | ★ New find: hidden free game (start-up bug, player-triggered) (limited search) | 2026 | 44 | real inputs in MAME |
@@ -57,6 +58,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Demolition Derby (Bally Midway)](#demolition-derby-bally-midway-1984) | 1984 | Four pages of staff credits | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Crater Raider (Bally Midway)](#crater-raider-bally-midway-1984) | 1984 | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | 42 | real inputs in MAME |
 | [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
+| The Three Stooges (Mylstar) | 1984 | JOE DERITA, JOE BESSER, SHEMP HOWARD, EMIL SITKA AND THANK YOU TED HEALY, SAM LEE, in the default high-score initials | Previously known ([TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheThreeStooges)): a hidden message, no trigger. New here: the two sets, `3stooges` and `3stoogesa`, have the names in different orders | – | – | shown by itself in MAME, no inputs |
 | [Space Ace (Cinematronics)](#space-ace-cinematronics-1984) | 1984 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME set the flag in three sets; the saved lives by the code |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
@@ -84,10 +86,11 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New egg (text already known from the ROM, The Cutting Room Floor and Japanese Wikipedia; no button method published) (limited search) | 2026 | 38 | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script |
+| [Cyberball (Atari Games)](#cyberball-atari-games-1988) | 1988 | 15 surnames spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for Snake Pit and Pig Out, which have no trigger, and for Turbo Tag, which was never released.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the five hidden messages, which have no trigger, and for Turbo Tag, which was never released.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -1446,6 +1449,34 @@ The game looks at the controls once, as that text begins, about 4 seconds after 
 
 *`ws` in MAME, from a recording of a whole game played by script with real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Also run on `ws89` and `ws90`. Control: the same game without Player 2's hold prints an ordinary line. In MAME only, not tried on a real board.*
 
+## Cyberball (Atari Games, 1988)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+The initials on the team score page the game starts with spell 15 surnames.
+
+**How to read it:** read each column of letters from top to bottom, starting at the left. All 85 letters are used, with none left over. The breaks between names are ours.
+
+| Column of letters | 2-PLAYER TEAMS, left initials | 2-PLAYER TEAMS, right initials | 1-PLAYER TEAMS |
+|---|---|---|---|
+| first | SNYDER, WEST | DIEKNEITE | DROBNY, ROWE |
+| second | FULLER, COOK | MOMODA, LOGG | VILJAMAA |
+| third | CANON, NOBLE | SHORT, ARITA | MCCARTHY |
+
+**Who they are.** Thirteen of the 15 are also on the credits page the game shows next, THE CYBERBALL TEAM. DROBNY, LOGG and MCCARTHY are among its special thanks; the other ten are listed with their jobs. ARITA and VILJAMAA are not on that page.
+
+<img src="docs/img/cyberball-names.gif" width="720" alt="Cyberball's 2-PLAYER TEAMS and 1-PLAYER TEAMS score page with the columns of initials lighting up one surname at a time, from SNYDER to MCCARTHY, while the names are listed beside it">
+
+*`cyberbal` in MAME, the left one of its two monitors; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up on both monitors about 5 seconds after switch-on and stays for about 8 seconds. A new high score pushes the lines down and breaks the names.
+
+**In the ROM:** the three tables start at `$104AE` in `cyberbal`, `$10630` in `cyberbal1` and `$104AA` in `cyberbal2`, eight bytes a line, and hold the same initials in all three. `cyberbal2p`, Cyberball 2072, has a different table. So does the prototype, `cyberbalp`.
+
 ## All American Football (Leland, 1989)
 
 **★ New find: free play at switch-on (start-up bug, player-triggered) (limited search):**
@@ -1540,6 +1571,8 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
 - The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
 - Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME.
+- Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
+- The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
   written into the recording by script. Their recordings and scripts are not in this repo.
@@ -1606,6 +1639,8 @@ Not found in the sources checked (limited search): a button method for World Sta
 
 Not found in the sources checked (limited search): Zzyzzyxx's MIKE K WAS HERE, Quarterback's nine credits, All American Football's free play at switch-on, and the rhyme in Pig Out's initials. The History of How We Play names Zzyzzyxx's MJK, but not the hidden line. The search was made in December 2026.
 
+Not found in the sources checked (limited search): the surnames in Cyberball's initials. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1630,6 +1665,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
 - Zzyzzyxx, Dragon's Lair, Space Ace, Danger Zone, Quarterback and All American Football: follow the steps in each section.
 - Pig Out: switch on, press nothing, and wait about 11 seconds for THE CALORIE GALLERY!
+- Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.

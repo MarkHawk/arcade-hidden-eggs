@@ -34,4 +34,6 @@ MAME 0.285, ROMs from 0.277 sets. Set names are MAME short names; keep clone zip
 | The Return of Ishtar (Namco, 1986), Quester (Namco, 1987) | `roishtar`; `quester`, `questers` | [The Return of Ishtar](README.md#the-return-of-ishtar-namco-1986), [Quester](README.md#quester-namco-1987) |
 | Shadow Land / Youkai Douchuuki (Namco, 1987) | `shadowld`, `youkaidk1`, `youkaidk2` | [Shadow Land](README.md#shadow-land--youkai-douchuuki-namco-1987) |
 | Pro Yakyuu World Stadium (Namco, 1988) | `ws`, `ws89`, `ws90` | [World Stadium](README.md#pro-yakyuu-world-stadium-namco-1988) |
+| Cyberball (Atari Games, 1988) | `cyberbal`, `cyberbal1`, `cyberbal2` (not in `cyberbal2p` or the prototype `cyberbalp`) | [Cyberball](README.md#cyberball-atari-games-1988) |
+| Eliminator (Gremlin, 1981), The Three Stooges (Mylstar, 1984) | `elim2`, `elim2a`, `elim2c`, `elim4`, `elim4p`; `3stooges`, `3stoogesa` | [Eggs table](README.md#eggs-table) |
 | Quarterback (1987), All American Football (1989), Pig Out (1990) (Leland) | `quarterb` (not in `quarterba` or `quarterbc`); `aafb` (not in `aafbc` or `aafbd2p`); `pigout`, `pigouta` | [Quarterback](README.md#quarterback-leland-1987), [All American Football](README.md#all-american-football-leland-1989), [Pig Out](README.md#pig-out-leland-1990) |
