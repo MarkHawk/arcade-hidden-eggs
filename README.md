@@ -1614,6 +1614,8 @@ Places 11 to 42 of the high-score table the game starts with spell this:
 
 **Where to see it:** switch on and wait. In MAME the page, called THE CALORIE GALLERY!, is complete about 11 seconds after switch-on and stays for about 8 seconds. A new high score pushes the lines down and breaks the rhyme.
 
+**On a real machine:** [a photo posted on Instagram](https://www.instagram.com/p/DV2cyG3jcm4/) in March 2026 shows the same table with the rhyme two places lower, pushed down by new scores. The rhyme can be read in it from place 19 to place 44. The post is not known to mention the rhyme.
+
 **In the ROM:** the table is at `$08EC` in `pigout` and `$08C8` in `pigouta`, seven bytes a line, and is the same in both. Places 1 to 10 and 43 to 48 hold ordinary sets of initials.
 
 ## Also seen, not counted
@@ -1651,7 +1653,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The UPL and Data East entries have not been tried on a real board. Their recordings and scripts are not in this repo. XX Mission's was not done by hand: every press was timed by script.
 - The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
 - The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
-- Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME.
+- Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME. A photo of a real machine also shows it (see [Pig Out](#pig-out-leland-1990)); we have not run it on a board.
 - The Clay Pigeon entry has not been tried on a real board. Its recordings and scripts are not in this repo. All eleven makers' names were entered in MAME.
 - The Combat entry has not been tried on a real board. Its recordings and scripts are not in this repo.
 - Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
