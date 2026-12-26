@@ -67,6 +67,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [The Fairyland Story (Taito)](#the-fairyland-story-taito-1985) | 1985 | Staff roll | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Typhoon Gal (Taito)](#typhoon-gal-taito-1985) | 1985 | Special names | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [Turbo Tag (Bally Midway)](#turbo-tag-prototype-bally-midway-1985) | 1985 (unreleased prototype) | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | – | real inputs in MAME |
+| [Combat (Exidy)](#combat-exidy-1985) | 1985 | A name in Morse code | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME, gun positions written by script |
 | [Halley's Comet (Taito America)](#halleys-comet-taito-america-1986) | 1986 | Staff list | Previously known (TCRF) | earlier | – | real inputs in MAME |
 | [KiKi KaiKai / Knight Boy (Taito)](#kiki-kaikai--knight-boy-taito-1986) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME |
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME |
@@ -1141,6 +1142,33 @@ The thumb buttons are also 1P Start and 2P Start. The controls are read once, as
 
 *`turbotag` in MAME, from a recording of real inputs; nothing poked. The GIF is made of stills and its timing is not to scale. Control: the same hold without the centre button shows no staff page. In MAME only, not tried on a real board.*
 
+## Combat (Exidy, 1985)
+
+**Previously known (The Cutting Room Floor):**
+
+In the ROM since 1985; first trigger found in the sources checked: earlier.
+
+Survive a mission without destroying anything you were sent to destroy, and the game beeps in Morse code: **KEN NICHOLSON**.
+
+**Steps:**
+
+1. Start a game and play the first mission. Shoot the enemies so that at least one of your allies gets through.
+2. **Never press Action** (the Start button), so no objective is destroyed.
+3. The game says YOU SURVIVED, COUNTRY NOT LIBERATED. The Morse code starts at once and runs on under the USE ACTION (START) BUTTON page.
+
+What this repo adds:
+
+- **It plays in full once a game.** The second time, it is cut off after about 2 seconds.
+- **Destroying some of the objectives gives a cut-off start of it.** With one of three destroyed, only KEN NI was heard. Destroy them all and another sound plays instead.
+- **Any mission with an objective should do.** That is from the code; two missions were played.
+- **Combat's sister game Catch-22 holds the same Morse code**, but its allies attack by themselves. It was not heard there in any run.
+
+**In the ROM.** The mission's end is at `$82BD`: it counts the objectives still standing and asks for sound `$04`. That sound plays two samples, a short tone and a long one. The set is `combat`; Catch-22 is `catch22`.
+
+<img src="docs/img/combat-morse.png" width="720" alt="Combat's YOU SURVIVED screen with 3 objectives left, the USE ACTION (START) BUTTON page, and the recorded sound wave with KEN NICHOLSON in Morse code under it">
+
+*`combat` in MAME, from a recording of real inputs; nothing poked. The gun was aimed by a script, and its positions were written into the recording. The letters were read from the recorded sound by a script. Control: the same mission with one city bombed. In MAME only, not tried on a real cabinet.*
+
 ## Halley's Comet (Taito America, 1986)
 
 **Previously known (TCRF):**
@@ -1615,6 +1643,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
 - Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME.
 - The Clay Pigeon entry has not been tried on a real board. Its recordings and scripts are not in this repo. All eleven makers' names were entered in MAME.
+- The Combat entry has not been tried on a real board. Its recordings and scripts are not in this repo.
 - Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
@@ -1646,6 +1675,7 @@ Published, and not claimed here:
   [Ninja-Kid II](https://kani.no.coocan.jp/ninjakid2/ninjakid2.htm)); Atomic Robo-Kid's are on arcade-history and The Cutting Room Floor.
 - Quester's steps are on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) and The Cutting Room Floor; the steps for The Return of Ishtar's namco screen are on
   [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB).
+- Combat's Morse code, its text and how to hear it are on The Cutting Room Floor. The page itself was not opened for this repo.
 - The endless lives in Dragon's Lair and Space Ace are listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp); Danger Zone's credit is on The Cutting Room Floor. This repo adds which sets have them.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
@@ -1712,6 +1742,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Zzyzzyxx, Dragon's Lair, Space Ace, Danger Zone, Quarterback and All American Football: follow the steps in each section.
 - Pig Out: switch on, press nothing, and wait about 11 seconds for THE CALORIE GALLERY!
 - Clay Pigeon: follow the steps in its section.
+- Combat: follow the steps in its section, with the sound on.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.

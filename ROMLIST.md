@@ -27,6 +27,7 @@ MAME 0.285, ROMs from 0.277 sets. Set names are MAME short names; keep clone zip
 | Snake Pit (Bally Sente, 1984) | `snakepit`, `snakepita` | [Snake Pit](README.md#snake-pit-bally-sente-1984) |
 | Dragon's Lair (1983), Space Ace (1984), Danger Zone (1986) (Cinematronics) | `dlaira`, `dlairb`, `dlairc`; by the code only: `dlaird`, `dlaire`, `dlairf`, `dlair`; `spaceace`, `spaceacea`, `spaceacea2`; by the code only: `spaceaceeuro`; `dangerz`, `dangerz0` | [Dragon's Lair](README.md#dragons-lair-cinematronics-1983), [Space Ace](README.md#space-ace-cinematronics-1984), [Danger Zone](README.md#danger-zone-cinematronics-1986) |
 | Fairyland Story, Typhoon Gal, Lady Master, N.Y. Captor (1985) | `flstory`, `flstoryo`; `onna34ro`; `ladymstr`, `ladymstra`, `nunchaku`; `nycaptor` | [The Fairyland Story](README.md#the-fairyland-story-taito-1985) |
+| Combat (Exidy, 1985) | `combat`; by the code only: `catch22` | [Combat](README.md#combat-exidy-1985) |
 | Halley's Comet, KiKi KaiKai, Land Sea Air Squad, Slap Fight (1986) | `halleysc`, `halleysc87`, `halleyscj`, `halleyscja`, `halleyscjp`; `kikikai`, `knightb`; `lsasquad`, `storming`; `slapfigh`, `slapfigha`, `slapfighb1`, `slapfighb2`, `slapfighb3`, `alcon` | [Halley's Comet](README.md#halleys-comet-taito-america-1986) |
 | Rootin' Tootin' / La-Pa-Pa (Data East, 1983) | ★ `clapapa` (needs `decocass`); not in `clapapa2` | [Rootin' Tootin'](README.md#rootin-tootin--la-pa-pa-data-east-1983) |
 | XX Mission (UPL, 1986) | `xxmissio` | [XX Mission](README.md#xx-mission-upl-1986) |
