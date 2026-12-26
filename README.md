@@ -77,6 +77,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | GAME STUDIO logo (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME |
 | [The Return of Ishtar (Namco)](#the-return-of-ishtar-namco-1986) | 1986 | "©1986 namco" screen (needs the cabinet's test switch) | Previously known (Japanese Wikipedia) | earlier | – | real inputs in MAME |
 | [Danger Zone (Cinematronics)](#danger-zone-cinematronics-1986) | 1986 | "PROGRAM BY ROBERT LONEY" | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME, trackball written by script |
+| [Clay Pigeon (Exidy)](#clay-pigeon-exidy-1986) | 1986 | Rival makers' names censored as swear words | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME, gun positions written by script |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
@@ -1274,6 +1275,48 @@ In the ROM since 1986; first trigger found in the sources checked: earlier.
 
 *`dangerz` in MAME, from a recording: the game was played by a script, with real button inputs and trackball values written into the recording; nothing poked. Also run on `dangerz0`. Controls: only one Start held shows nothing. In MAME only, not tried on a real board.*
 
+## Clay Pigeon (Exidy, 1986)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1986; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+The best shooter is asked for a full name, which then stands on the title page as TOP GUN. The game censors swear words with cartoon symbols. Its list also holds **eleven rival arcade makers**. Exidy's own name is left alone.
+
+**Steps:** come first, then enter a **rival maker's name** as your full name.
+
+| Name entered | What the title page shows |
+|---|---|
+| SEGA | `$#&@` |
+| ATARI, BALLY, NAMCO, SENTE, TAITO | `!$#&@` |
+| KONAMI, MIDWAY | `%!$#&@` |
+| WILLIAMS | `?*%!$#&@` |
+| UNIVERSAL | `$?*%!$#&@` |
+| CINEMATRONICS | `&*#!$?*%!$#&@` |
+| EXIDY, NINTENDO, STERN | no change |
+
+**In full:**
+
+1. Insert a coin and press **Start**. Shoot the one-player half of the screen, then **SKEET** or **TRAP**.
+2. Finish first in your own list, with at least the top score of both lists. On a freshly reset machine that means beating 40. In the recorded skeet game all 25 clays were hit, and the bonus duck shoot that followed took the score to 99, where it stops.
+3. Shoot your three initials: a letter, then the **SHOOT HERE TO SET** box, each time.
+4. The TOP GUN! screen asks for your full name. Shoot the maker's name the same way. Shoot the SET box alone for a space. The box at the bottom left steps back.
+5. Press **Start** to finish. The title page follows.
+
+The censored name stays there, even with the power off, until another player reaches the TOP GUN! screen or the scores are reset.
+
+**In the ROM.** The makers are in bank 11, `$4581` to `$45B8`, in the middle of the swear word list. They only count as whole words, so ATARIS passes. The symbols are the last ones of a single row of 16, as many as the word has letters. The set is `claypign`, the only one in MAME.
+
+Interpretation: a joke at the competition's expense. None of the names is rude, and they sit together in the list.
+
+<img src="docs/img/claypign-maker-name.gif" width="360" alt="Clay Pigeon's TOP GUN! screen with ATARI entered as the full name, then the title page with !$#&amp;@ under TOP GUN">
+
+*`claypign` in MAME, from a recording of a whole game, coin to title page; nothing poked. The gun was aimed by a script, and its positions were written into the recording. The first and last pictures are held longer than in the game. Control: NINTENDO STERN ATARIS EXIDY, entered the same way, came out unchanged. In MAME only, not tried on a real cabinet.*
+
+Clay Pigeon can also greet a "Beny" from a locked-up board. That is part of a trap, not an egg: see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/exidy-440.md#the-greetings).
+
 ## Mutant Night (UPL, 1987)
 
 **Previously known (Kani Kani Club):**
@@ -1571,6 +1614,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
 - The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
 - Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME.
+- The Clay Pigeon entry has not been tried on a real board. Its recordings and scripts are not in this repo. All eleven makers' names were entered in MAME.
 - Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
@@ -1586,7 +1630,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics and Leland eggs it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland and Clay Pigeon eggs it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -1641,6 +1685,8 @@ Not found in the sources checked (limited search): Zzyzzyxx's MIKE K WAS HERE, Q
 
 Not found in the sources checked (limited search): the surnames in Cyberball's initials. The search was made in December 2026.
 
+Not found in the sources checked (limited search): Clay Pigeon's censored makers' names. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -1665,6 +1711,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
 - Zzyzzyxx, Dragon's Lair, Space Ace, Danger Zone, Quarterback and All American Football: follow the steps in each section.
 - Pig Out: switch on, press nothing, and wait about 11 seconds for THE CALORIE GALLERY!
+- Clay Pigeon: follow the steps in its section.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
