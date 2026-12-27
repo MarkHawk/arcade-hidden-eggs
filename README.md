@@ -1,6 +1,6 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a hidden copyright line, a fault that leaves the title on the screen, and five hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and five hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
@@ -60,7 +60,6 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs |
 | The Three Stooges (Mylstar) | 1984 | JOE DERITA, JOE BESSER, SHEMP HOWARD, EMIL SITKA AND THANK YOU TED HEALY, SAM LEE, in the default high-score initials | Previously known ([TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheThreeStooges)): a hidden message, no trigger. New here: the two sets, `3stooges` and `3stoogesa`, have the names in different orders | – | – | shown by itself in MAME, no inputs |
 | [Space Ace (Cinematronics)](#space-ace-cinematronics-1984) | 1984 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME set the flag in three sets; the saved lives by the code |
-| [Formation Z (Jaleco)](#formation-z-jaleco-1984) | 1984 | "COPYRIGHT BY JALECO LTD. JAPAN", upside down | ★ New find, not an egg: a hidden copyright line on what may be a fault screen (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME, held through a reset |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script |
@@ -88,7 +87,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
 | [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME |
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME |
-| [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME |
+| [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME |
@@ -977,24 +976,6 @@ In the ROM since 1984; first trigger found in the sources checked: earlier. List
 
 *In MAME, from recordings of real inputs; nothing poked. MAME has no disc picture here, so there is no image. Not tried on a real board.*
 
-## Formation Z (Jaleco, 1984)
-
-**★ New find, not an egg (not found in the sources checked) (limited search):**
-
-In the ROM since 1984; first trigger found in the sources checked: 2026.
-
-Limited search: see [the sources checked](#prior-art-and-sources-checked).
-
-**Steps:** hold any **player 2** control while the machine is switched on or reset. The screen shows only "COPYRIGHT BY JALECO LTD. JAPAN", upside down, and the game stops there until it is switched off.
-
-It is upside down in every setting. To read player 2's controls the code at `$B407` writes 1 to `$3000`, and the same bit turns the picture over. The line is then drawn, and the program stops before it reads any DIP switch.
-
-It may not be meant as a hidden line at all. In the Williams version, Aeroboto (`aeroboto`), the same check says "ERROR PLAYER 2 SW ON". Interpretation: this is the page for a stuck player 2 control, and Formation Z has a copyright line where the warning was. From player 2's side of a table cabinet it would read the right way up.
-
-<img src="docs/img/formatz-copyright.png" width="360" alt="A black starry screen with COPYRIGHT BY JALECO LTD. JAPAN upside down in the middle">
-
-*`formatz` in MAME, from a recording of real inputs; nothing poked. A still, as nothing on the page changes. The reset in the recording was made by script, because MAME does not pass on held controls at the very first moment. Control: nothing held starts the game as usual. In MAME only, not tried on a real board.*
-
 ## SEX-name replies (Taito, 1984–86)
 
 **Previously known (TCRF notes most Taito games replace SEX in the score table):**
@@ -1545,7 +1526,7 @@ It is not known who MFH is.
 
 ## Psychic 5 (NMK / Jaleco, 1987)
 
-**Previously known (The Cutting Room Floor):**
+**Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)):**
 
 In the ROM since 1987; first trigger found in the sources checked: earlier.
 
@@ -1776,8 +1757,12 @@ The next items are from Jaleco's games, run in MAME with real inputs. They are t
 
 - **Kick Off, picture viewers** (`kickoff`, `kickoffb`): hold 1P Start at switch-on for a viewer of the moving graphics, or 2P Start for the scenery. Buttons 1 and 2 turn the pages.
 - **Bombs Away, TEST MODE** (`bombsa`): hold 1P Start + 2P Start at switch-on.
-- **Formation Z and Aeroboto, "PASS 201"** (`formatz`, `aeroboto`): hold any player 1 control at reset. It is a test of the protection chip, and is noted in MAME's source.
+- **Formation Z and Aeroboto, "PASS 201"** (`formatz`, `aeroboto`): hold any player 1 control at reset. It is a test of the protection chip, and is noted in MAME's source. A player 2 control instead is part of the same operator test. Williams' [Aeroboto Instruction Manual](https://files.arcadertfm.com/Aeroboto_Instruction_Manual_%2816-3028-101%29_Oct_1984.pdf) (16-3028-101, October 1984, page 8) says that holding the PLAYER-2 switch while turning the power on shows a 201 ERROR message, and the PLAYER-1 switch runs the PASS 201 test. It also says a stuck switch gives a test message and locks up. Formation Z has "COPYRIGHT BY JALECO LTD. JAPAN", upside down, where Aeroboto has its error text.
 - **Iga Ninjyutsuden / Ninja Kazan, LOCATION TEST TABLE** (`iganinju`, `iganinjub`, `kazan`): a page of play statistics, opened by a sequence on the ranking page. It could not be completed in MAME: the code wants a value from an unused part of player 1's port, and MAME returns another. It was seen only with that value forced.
+
+<img src="docs/img/formatz-copyright.png" width="360" alt="A black starry screen with COPYRIGHT BY JALECO LTD. JAPAN upside down in the middle">
+
+*`formatz` in MAME, a player 2 control held through a reset, from a recording of real inputs; nothing poked. The reset in the recording was made by script. Control: nothing held starts the game as usual. Not tried on a real board.*
 
 ## Candidates
 
@@ -1843,7 +1828,7 @@ Published, and not claimed here:
 - Quester's steps are on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm) and The Cutting Room Floor; the steps for The Return of Ishtar's namco screen are on
   [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B7%E3%82%BF%E3%83%BC%E3%81%AE%E5%BE%A9%E6%B4%BB).
 - Combat's Morse code, its text and how to hear it are on The Cutting Room Floor. The page itself was not opened for this repo.
-- City Connection's leftover title is on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm). The staff page in Psychic 5, the swapped names in P-47 and Makai Densetsu, and the TOMMY NAKASATO text in Valtric's ROM are on The Cutting Room Floor. Those pages were not opened for this repo.
+- City Connection's leftover title is on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm). The steps for Psychic 5's staff page are on The Cutting Room Floor and [Arcade History](https://www.arcade-history.com/game/2057/psychic-5). The swapped names in P-47 and Makai Densetsu, and the TOMMY NAKASATO text in Valtric's ROM, are on The Cutting Room Floor. Those pages were not opened for this repo.
 - The endless lives in Dragon's Lair and Space Ace are listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp); Danger Zone's credit is on The Cutting Room Floor. This repo adds which sets have them.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
@@ -1885,7 +1870,7 @@ Not found in the sources checked (limited search): the surnames in Cyberball's i
 
 Not found in the sources checked (limited search): Clay Pigeon's censored makers' names. The search was made in December 2026.
 
-Not found in the sources checked (limited search): P-47's staff page, a trigger for either Valtric message, and Formation Z's copyright line. The search was made in December 2026.
+Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
@@ -1914,7 +1899,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Clay Pigeon: follow the steps in its section.
 - Combat: follow the steps in its section, with the sound on.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
-- Formation Z, City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
+- City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
 - Return of the Invaders: press the six inputs in attract, release, and hold 2P Start over the next screen change.
