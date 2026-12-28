@@ -93,6 +93,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=n0guEA5fJ1A) |
 | [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME | – |
 | [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | – |
+| [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New find: hidden copyright line, not an egg (text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | – |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
@@ -101,6 +102,9 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Staff page | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=PMY_c26P83Y) |
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME; the swapped name read from memory | – |
 | [Legend of Makai / Makai Densetsu (NMK / Jaleco)](#legend-of-makai--makai-densetsu-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
+| [Final Blow (Taito)](#final-blow-taito-1988) | 1988 | Four title-screen messages | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
+| [Kageki (Kaneko / Taito)](#kageki-kaneko--taito-1988) | 1988 | Two cats and a heart on the continue screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
+| [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New find: hidden copyright line, not an egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 
@@ -1689,6 +1693,30 @@ Everyone on both teams becomes a cheerleader. This one shows cartoon nudity: the
 
 Code B has no picture here, because it shows cartoon nudity. It was run in `tbowl` in MAME, from a recording of real inputs; nothing poked. The game ended WILDCATS 0, BULLDOGS 33. Control: the same game with player 4's Button 2 left out shows ordinary players. In MAME only, not tried on a real board.
 
+## Exzisus (Taito, 1987)
+
+**★ New find: hidden copyright line, not an egg (text already listed from the ROM, The Cutting Room Floor) (limited search):**
+
+In the ROM since 1987; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The Cutting Room Floor already lists copyright text in this ROM. The operator's manual has not been found, so it may describe this.
+
+**It needs the Service button, which is inside the cabinet.** A player cannot reach it, so this is not counted as an egg. Interpretation: it was meant for the maker, not for players.
+
+**Steps:**
+
+1. Hold **Service + 1P Start + Player 1 Up**.
+2. Switch the machine on and keep holding.
+3. "© TAITO CORPORATION 1987" appears along the bottom of the NOTICE screen. The rest of the screen fills with 0s behind the notice.
+
+**In the ROM** (CPU A). `$0070` calls the check once at power-on. The check, at `$7EC0`, wants 1P Start and Service (port `$F806`, bits 0 and 2) and Up (port `$F804`, bit 0). `$7ED2` to `$7EF5` collects the line four letters at a time and draws it at `$D2FA`. The letters sit at `$000C` to `$0037`, in the gaps between the processor's restart entries, so a text search does not show them as one line.
+
+**Sets.** It works only in `exzisus`. `exzisusa` and `exzisust` still hold the routine, at `$6A82`, but nothing calls it and the letters are overwritten with spaces. Both were tried and nothing shows.
+
+<img src="docs/img/exzisus-copyright.gif" width="360" alt="Exzisus's NOTICE screen filled with 0s, with © TAITO CORPORATION 1987 along the bottom, then the ordinary title screen">
+
+*`exzisus` in MAME, from a recording of real inputs; nothing poked. The GIF shows the notice with the line, then the ordinary title screen that follows. Control: the same power-on without Up shows the plain notice and no line. In MAME only, not tried on a real board.*
+
 ## Atomic Robo-Kid (UPL, 1988)
 
 **Previously known (arcade-history, The Cutting Room Floor):**
@@ -1841,6 +1869,92 @@ What this repo adds is that it works in both sets, `lomakai` and `makaiden`.
 <img src="docs/img/lomakai-names.gif" width="360" alt="Legend of Makai's score table while AHO is entered in fourth place, then the attract mode, then the table again with TAM in fourth place">
 
 *`lomakai` in MAME, from a recording of real inputs; nothing poked. AHO becomes TAM. Control: AHP is kept. The other words are from the code only. In MAME only, not tried on a real board.*
+
+## Final Blow (Taito, 1988)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1988; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The game's hidden mouse and dog picture was already known. Only the title messages are claimed here.
+
+Four codes on the title screen each bring up a message at the bottom left.
+
+**Steps:** no coin is needed. While the title is showing, make these eight presses, one at a time. 1 and 2 are Player 1's buttons, Right is Player 1's joystick and Start is 1P Start.
+
+| Presses | Message | Colour |
+|---|---|---|
+| 1, 2, 1, 2, 1, 2, Right, Start | FIGHT !! | green |
+| 2, 1, 2, 1, 2, 1, Right, Start | THANK YOU.. | yellow |
+| Start, then 1 seven times | WELCOME | red |
+| 2 seven times, then Start | FINAL BLOW | blue |
+
+Let go of everything between presses. The first DIP switch of bank A must be in its factory position. In the recordings each press is 6 frames on and 6 off.
+
+**In the ROM.** The reader at `$8230` takes a press only after everything has been let go, and keeps the last eight. `$8284` to `$82AE` compares them with four stored codes at `$8360`. `$82B2` jumps to the message: the four routines are at `$82D0`, `$82E8`, `$8300` and `$8318`, and the texts start at `$8330`.
+
+**Sets.** All four messages were run in `finalb`, and the first in `finalbu` and `finalbj` as well. The other three match in the code of those two sets and were not run there.
+
+| FIGHT !! | THANK YOU.. |
+|---|---|
+| <img src="docs/img/finalb-title1.gif" width="360" alt="Final Blow's title screen, then the same screen with FIGHT !! in green at the bottom left"> | <img src="docs/img/finalb-title2.gif" width="360" alt="Final Blow's title screen, then the same screen with THANK YOU.. in yellow at the bottom left"> |
+| **WELCOME** | **FINAL BLOW** |
+| <img src="docs/img/finalb-title3.gif" width="360" alt="Final Blow's title screen, then the same screen with WELCOME in red at the bottom left"> | <img src="docs/img/finalb-title4.gif" width="360" alt="Final Blow's title screen, then the same screen with FINAL BLOW in blue at the bottom left"> |
+
+*`finalb` in MAME, from recordings of real inputs; nothing poked. Controls: each code with its first press left out shows no message. In MAME only, not tried on a real board.*
+
+## Kageki (Kaneko / Taito, 1988)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1988; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+Two cats walk towards each other on the continue screen, and a heart appears when they meet. There is no text.
+
+**Steps:**
+
+1. Start a one-player game and lose it.
+2. On the CONTINUOUS PLAY AVAILABLE countdown, hold **Player 1 Button 1 + Button 2 + 1P Start** together, and nothing else. Two cats appear, one at each side.
+3. Tap **Button 1** and **Button 2** in turn. Each change moves the cats closer.
+4. When they meet, a heart appears above them.
+
+Holding both buttons together after step 2 moves the cats apart again.
+
+**In the ROM** (main CPU). The test is at `$4E7B` in `kageki` and `kagekih`, `$4EBF` in `kagekiu` and `$4E4E` in `kagekij`. In `kageki`, `$4E80` reads the controls at `$E039` and wants exactly `$B0`. `$4E89` to `$4EE8` makes the cats, `$4EEC` to `$4F46` moves them when the button changes, and `$4F66` draws the heart.
+
+**Sets.** Run in all four: `kageki`, `kagekiu`, `kagekij` and `kagekih`.
+
+<img src="docs/img/kageki-cats.gif" width="360" alt="Kageki's continue countdown with a pale cat on the left and an orange cat on the right walking towards each other until they meet and a red heart appears above them">
+
+*`kageki` in MAME, from a recording of real inputs; nothing poked. Control: the same game and timing with Button 2 left out of the hold in step 2 shows no cats. In MAME only, not tried on a real board.*
+
+## Kuri Kinton (Taito, 1988)
+
+**★ New find: hidden copyright line, not an egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1988; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+**It needs the Service button, which is inside the cabinet.** A player cannot reach it, so this is not counted as an egg. Interpretation: it was meant for the maker, not for players.
+
+**Steps:**
+
+1. Play to the scene with the red cave wall and the river, where the right-hand power bar reads WINNY.WINDY. It is scene 27 by the program's own table.
+2. As that scene scrolls in, hold **Service + 2P Start + Player 1 Button 1**. Player 1 Up, Down and Button 2 must not be pressed.
+3. "© TAITO CORPORATION 1988" appears near the top of the screen.
+
+The recording gets to the scene quickly through the power-on stage select: hold Service from power-on until SERVICE SW ERROR, let go, press 1P Start three times, then Service, then 1P Start. The line does not depend on that.
+
+**In the ROM** (main CPU, the same addresses in all four sets). The scene's set-up calls the check at `$3B79`. `$3C9F` to `$3CB0` reads `$8016` for Service and 2P Start, and `$8013` for Button 1. `$3CB5` to `$3CD2` takes `$55` from each stored byte and writes the line to the screen at `$C616`. The stored line is at `$3CD3`. Because of the `$55` it does not show in a text search of the ROM.
+
+**Sets.** Run in `kurikint`, `kurikintj`, `kurikintu` and `kurikintw`. The prototype, `kurikinta`, does not have the routine.
+
+<img src="docs/img/kurikint-taito.gif" width="360" alt="Kuri Kinton's red cave scene with a river, where © TAITO CORPORATION 1988 appears near the top of the screen as the fight with WINNY.WINDY begins">
+
+*`kurikint` in MAME, from a recording of real inputs; nothing poked. The game was played by a script through the normal controls. Control: the same run without the Service button shows no line. In MAME only, not tried on a real board.*
 
 ## All American Football (Leland, 1989)
 
