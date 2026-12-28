@@ -1529,7 +1529,7 @@ Video: [Valtric on YouTube](https://www.youtube.com/watch?v=hUiJ1fZHloY)
 
 Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 
-Limited search: see [the sources checked](#prior-art-and-sources-checked). A screenshot of the table was already online. What this repo adds is the message in it.
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The table is shown to anyone who waits about two minutes, so others will have seen it, but no mention of the words was found.
 
 The last five sets of initials on the high-score page the game starts with spell this:
 
@@ -1905,7 +1905,7 @@ What this repo adds is that it works in both sets, `lomakai` and `makaiden`.
 
 In the ROM since 1988; first trigger found in the sources checked: 2026.
 
-Limited search: see [the sources checked](#prior-art-and-sources-checked). The game's hidden mouse and dog picture was already known. Only the title messages are claimed here.
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The game's hidden mouse and dog picture was already known ([Time Extension, November 2024](https://www.timeextension.com/news/2024/11/taitos-final-blow-brings-some-arcade-boxing-to-the-nintendo-switch-and-ps4-later-this-week)). Only the title messages are claimed here.
 
 Four codes on the title screen each bring up a message at the bottom left.
 
@@ -2348,7 +2348,7 @@ Published, and not claimed here:
 - Combat's Morse code, its text and how to hear it are on The Cutting Room Floor. The page itself was not opened for this repo.
 - City Connection's leftover title is on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm). The steps for Psychic 5's staff page are on The Cutting Room Floor and [Arcade History](https://www.arcade-history.com/game/2057/psychic-5). The swapped names in P-47 and Makai Densetsu, and the TOMMY NAKASATO text in Valtric's ROM, are on The Cutting Room Floor. Those pages were not opened for this repo.
 - The endless lives in Dragon's Lair and Space Ace are listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp); Danger Zone's credit is on The Cutting Room Floor. This repo adds which sets have them.
-- Tecmo Bowl's separate credits code, and copyright text in Exzisus's ROM, are on The Cutting Room Floor. Final Blow's mouse and dog picture was already known. A screenshot of Solomon's Key's score table was already online. None of these is claimed here.
+- Tecmo Bowl's separate credits code, and copyright text in Exzisus's ROM, are on The Cutting Room Floor. Final Blow's mouse and dog picture was already known ([Time Extension, November 2024](https://www.timeextension.com/news/2024/11/taitos-final-blow-brings-some-arcade-boxing-to-the-nintendo-switch-and-ps4-later-this-week)). Solomon's Key's score table is shown to anyone who waits about two minutes, so others will have seen it, but no mention of the words was found. None of the first three is claimed here.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -2391,9 +2391,11 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
-Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials. The search was made in December 2026.
+Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials.
 
-Not found in the sources checked (limited search): Final Blow's four title messages, Kageki's cats, the triggers for the copyright lines in Exzisus and Kuri Kinton, Liquid Kids' two pages, Racing Beat's mirror texts, Double Axle's hidden wall, Arabian Magic's bear, Dino Rex's BYE-BYE TARABAR and Ring Rage's shaking ring. The search was made in December 2026.
+Not found in the sources checked (limited search): Final Blow's four title messages, Kageki's cats, the triggers for the copyright lines in Exzisus and Kuri Kinton, Liquid Kids' two pages, Racing Beat's mirror texts, Double Axle's hidden wall, Arabian Magic's bear, Dino Rex's BYE-BYE TARABAR and Ring Rage's shaking ring.
+
+Sources checked for those 13 games: December 2026, limited web search in English, with some Japanese. Search results included The Cutting Room Floor (summaries only), arcade-history, GameFAQs, MobyGames, StrategyWiki, Wikipedia, Sudden Desu and Time Extension. Kani Kani Club was read in part.
 
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
