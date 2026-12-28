@@ -1,8 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, two hidden copyright lines that need the Service button inside the cabinet, a fault that leaves the title on the screen, and six hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and six hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 46 finds: 35 new eggs, 3 new triggers, 4 new finds that are not eggs, and 4 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 46 finds: 37 new eggs, 3 new triggers, 2 new finds that are not eggs, and 4 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -16,10 +16,10 @@ The rows marked ★ in the [eggs table](#eggs-table) come to 46 finds: 35 new eg
 
 This repo holds hidden features outside normal gameplay that are triggered by a player's actions: credits, greetings, jokes and ownership screens, whether or not they were put there to deal with copying. A trap is code that punishes a copy. An ownership mark is a hidden notice that proves whose code it is. The anti-piracy research stays in arcade-bootleg-traps; player-triggered ownership screens are documented in both repos. ROM text, a dat-file address or a driver comment is context, not an egg.
 
-- **★ New egg (what was known before):** no earlier report of it appearing in play.
+- **★ New egg (what was known before):** no earlier report of it appearing in play. A hidden signature counts even when it needs a switch inside the cabinet; the row says so.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps, or the hidden message, were already published.
-- **★ New find (what it is) (limited search):** not an egg: either a player-triggered start-up bug, or a hidden line that needs the Service button inside the cabinet, which a player cannot reach. Short web searches in December 2026 were the check.
+- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. Short web searches in December 2026 were the check.
 - **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
@@ -95,7 +95,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=n0guEA5fJ1A) |
 | [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME | – |
 | [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | – |
-| [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New find: hidden copyright line, not an egg (text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | – |
+| [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked; text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | – |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
@@ -106,7 +106,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Legend of Makai / Makai Densetsu (NMK / Jaleco)](#legend-of-makai--makai-densetsu-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Final Blow (Taito)](#final-blow-taito-1988) | 1988 | Four title-screen messages | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
 | [Kageki (Kaneko / Taito)](#kageki-kaneko--taito-1988) | 1988 | Two cats and a heart on the continue screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
-| [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New find: hidden copyright line, not an egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | – |
+| [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | – |
@@ -1703,13 +1703,13 @@ Code B has no picture here, because it shows cartoon nudity. It was run in `tbow
 
 ## Exzisus (Taito, 1987)
 
-**★ New find: hidden copyright line, not an egg (text already listed from the ROM, The Cutting Room Floor) (limited search):**
+**★ New egg (not found in the sources checked; text already listed from the ROM, The Cutting Room Floor) (limited search):**
 
 In the ROM since 1987; first trigger found in the sources checked: 2026.
 
 Limited search: see [the sources checked](#prior-art-and-sources-checked). The Cutting Room Floor already lists copyright text in this ROM. The operator's manual has not been found, so it may describe this.
 
-**It needs the Service button, which is inside the cabinet.** A player cannot reach it, so this is not counted as an egg. Interpretation: it was meant for the maker, not for players.
+**It needs the Service button, which is inside the cabinet.** It still counts as an egg: a hidden signature does, even when it needs a cabinet switch, as in [Shadow Land](#shadow-land--youkai-douchuuki-namco-1987). Interpretation: it was meant for the maker, not for players.
 
 **Steps:**
 
@@ -1940,13 +1940,13 @@ Holding both buttons together after step 2 moves the cats apart again.
 
 ## Kuri Kinton (Taito, 1988)
 
-**★ New find: hidden copyright line, not an egg (not found in the sources checked) (limited search):**
+**★ New egg (not found in the sources checked) (limited search):**
 
 In the ROM since 1988; first trigger found in the sources checked: 2026.
 
 Limited search: see [the sources checked](#prior-art-and-sources-checked).
 
-**It needs the Service button, which is inside the cabinet.** A player cannot reach it, so this is not counted as an egg. Interpretation: it was meant for the maker, not for players.
+**It needs the Service button, which is inside the cabinet.** It still counts as an egg: a hidden signature does, even when it needs a cabinet switch, as in [Shadow Land](#shadow-land--youkai-douchuuki-namco-1987). Interpretation: it was meant for the maker, not for players.
 
 **Steps:**
 
