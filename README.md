@@ -53,6 +53,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script | – |
 | [Rootin' Tootin' / La-Pa-Pa (Data East)](#rootin-tootin--la-pa-pa-data-east-1983) | 1983 | "DATA EAST CORPORATION" line | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=j0gnlo25FHI) |
 | [Dragon's Lair (Cinematronics)](#dragons-lair-cinematronics-1983) | 1983 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME in three revisions; the others by the code | – |
+| [Au (Tehkan)](#au-location-test-tehkan-1983) | 1983 (location test) | "PROGRAM&CHARACTER by Michi." | ★ New egg (not found in the sources checked) (limited search) | 2026 | – | real inputs in MAME | – |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=57pYAQ4zJvI) |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=nMBue-K9q5A) |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME | – |
@@ -84,12 +85,14 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Clay Pigeon (Exidy)](#clay-pigeon-exidy-1986) | 1986 | Rival makers' names censored as swear words | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME, gun positions written by script | [watch](https://www.youtube.com/watch?v=37TNUFE7tuU) |
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "YAMAGUCHI,SAKAMOTO / NAKAMURA ,ORIGAMI" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "PROGRAMMED BY TOMMY NAKASATO" | ★ New egg (text already known from the ROM, The Cutting Room Floor; no trigger published) (limited search) | 2026 | 40 | real inputs in MAME, timed by script | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
+| [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=2VZnjjZMa08) |
 | [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=n0guEA5fJ1A) |
 | [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME | – |
+| [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | – |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
@@ -869,6 +872,34 @@ In the ROM since 1983; first trigger found in the sources checked: earlier. List
 
 *In MAME, from recordings of real inputs; nothing poked. Controls: no inputs, and each of the three left out in turn. MAME has no disc picture here, so there is no image. Not tried on a real board.*
 
+## Au (location test) (Tehkan, 1983)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1983; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+The name MICHI in the score table is replaced by a credit:
+
+**PROGRAM&CHARACTER by Michi.**
+
+**Steps:**
+
+1. Finish with a score good enough for the top five. The entries the game starts with are 30,000 each.
+2. On the name page enter **M I C H I**, then **two spaces**, then choose **END**.
+3. When the TOP 5 PLAYERS page comes up, the name reads "PROGRAM&CHARACTER by Michi." in small letters.
+
+The two spaces matter: MICHI without them stays MICHI.
+
+**In the ROM.** The check runs when END is chosen (`$5406`). The name is compared at `$5438`, over all 16 places, with the one stored at `$549C` to `$54AB`. The credit is written from `$547C`. The set is `au`, the only one in MAME, which describes it as a location test.
+
+<img src="docs/img/au-michi.gif" width="360" alt="Au's name page with MICHI entered in first place, then the TOP 5 PLAYERS page, where the name has become PROGRAM&CHARACTER by Michi. in small yellow letters">
+
+*`au` in MAME, from a recording of real inputs; nothing poked. The score was 34,590, first place, with five ships set by DIP switch. The GIF is made of three stills and its timing is not to scale. Controls: BUCHI stays BUCHI, and MICHI without the two spaces stays MICHI. In MAME only, not tried on a real board.*
+
+It is not settled who Michi is.
+
 ## Ben Bero Beh (Taito, 1984)
 
 **Previously known (TCRF, arcade-history):**
@@ -1459,6 +1490,36 @@ The words on the screen match the ROM letter for letter, with the odd spaces aro
 
 Video: [Valtric on YouTube](https://www.youtube.com/watch?v=hUiJ1fZHloY)
 
+## Solomon's Key (Tecmo, 1986)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). A screenshot of the table was already online. What this repo adds is the message in it.
+
+The last five sets of initials on the high-score page the game starts with spell this:
+
+**TEHKAN LTD**
+
+Tehkan is the name Tecmo used before.
+
+**How to read it:** start at place 6 and read across, top to bottom: T.E, H.K, A.N, L.T, D. The word space is ours.
+
+The first five are K.U, M.H, M.T, R.Y and T.F. Interpretation: they look like staff initials.
+
+<img src="docs/img/solomon-tehkan.gif" width="720" alt="Solomon's Key's BEST PLAYERS page with the initials in places 6 to 10 lighting up one letter at a time, while TEHKAN LTD is written out beside it">
+
+*`solomon` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/solomon-tehkan.png" width="360" alt="Solomon's Key's BEST PLAYERS page as the game shows it: ten scores of 50000, with the initials K.U, M.H, M.T, R.Y, T.F, T.E, H.K, A.N, L.T and D">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 2 minutes 5 seconds after switch-on, after the demo games, and stays for about 7 seconds. A new high score pushes the lines down and breaks the name.
+
+**In the ROM:** the table is set up at `$2900` and the initials are stored from `$295C`. The page is the same in both sets, `solomon` and `solomonj`. It has not been checked on a real board.
+
 ## Mutant Night (UPL, 1987)
 
 **Previously known (Kani Kani Club):**
@@ -1591,6 +1652,42 @@ What this repo adds is that the same steps work in both sets, `psychic5` and `ps
 <img src="docs/img/psychic5-staff.gif" width="360" alt="Psychic 5's character page, where Tommy, Linda, Poward, Steve and Richard turn into five staff members with ages and jobs">
 
 *`psychic5` in MAME, from a recording of real inputs; nothing poked. Control: the last press left out shows no staff. In MAME only, not tried on a real board.*
+
+## Tecmo Bowl (Tecmo, 1987)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1987; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). A separate credits code in this game is already on The Cutting Room Floor. It is not the subject of this section.
+
+Two codes turn the players on the FINAL page into cheerleaders. There is no text. Both need all four players' controls. The game looks at them **once**, 64 frames (about one second) after the FINAL page opens. In the recordings they are held from 20 frames before that moment to 20 after.
+
+**Code A:** all four players hold **Right**. The winning team become cheerleaders. After a tie both teams do.
+
+**Code B:**
+
+1. Earlier in the game, a ball carrier must be tackled with the stick exactly **Down**. The recording holds player 1's stick Down through the game.
+2. At the check, hold these and nothing else:
+
+| Player | Hold |
+|---|---|
+| 1 | Button 1 |
+| 2 | Down + Right |
+| 3 | nothing |
+| 4 | Down + Button 1 + Button 2 |
+
+Everyone on both teams becomes a cheerleader. This one shows cartoon nudity: they are drawn undressed, covering up with the pom-poms.
+
+**In the ROM** (second program). Code A is at `$0BE5` and code B at `$0BFB`, with its table of controls at `$0C0F`. The tackle in code B's step 1 sets `$FBBB`.
+
+**Sets.** Both codes were run in `tbowl`, `tbowla` and `tbowlj`. Code matches, not run: the prototype `tbowlp`, where they are at `$09FB` and `$0A0C`, with the table at `$0A20`. The FINAL page was not reached there.
+
+<img src="docs/img/tbowl-code-a.gif" width="720" alt="Tecmo Bowl's two-screen FINAL page, WILDCATS 0 and BULLDOGS 36: the winning team in red turn into cheerleaders who jump with pom-poms, while the losing players fall on their backs">
+
+*Code A: `tbowlj` in MAME, from a recording of real inputs; nothing poked. Control: the same game with player 4 left out shows ordinary players.*
+
+Code B has no picture here, because it shows cartoon nudity. It was run in `tbowl` in MAME, from a recording of real inputs; nothing poked. The game ended WILDCATS 0, BULLDOGS 33. Control: the same game with player 4's Button 2 left out shows ordinary players. In MAME only, not tried on a real board.
 
 ## Atomic Robo-Kid (UPL, 1988)
 
