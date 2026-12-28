@@ -107,6 +107,12 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New find: hidden copyright line, not an egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
+| [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | – |
+| [Racing Beat (Taito)](#racing-beat-taito-1991) | 1991 | Three staff texts in the rear-view mirror | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | – |
+| [Double Axle (Taito)](#double-axle-taito-1991) | 1991 | A brick wall behind the Taito logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | – |
+| [Arabian Magic (Taito)](#arabian-magic-taito-1992) | 1992 | A waving bear after the demo fights | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
+| [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | – |
+| [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the five hidden messages, which have no trigger, and for Turbo Tag, which was never released.
 
@@ -2017,6 +2023,216 @@ Video: [Pig Out on YouTube](https://www.youtube.com/watch?v=4e0cBOgrzMg)
 **On a real machine:** [a photo posted on Instagram](https://www.instagram.com/p/DV2cyG3jcm4/) in March 2026 shows the same table with the rhyme two places lower, pushed down by new scores. The rhyme can be read in it from place 19 to place 44. The post is not known to mention the rhyme.
 
 **In the ROM:** the table is at `$08EC` in `pigout` and `$08C8` in `pigouta`, seven bytes a line, and is the same in both. Places 1 to 10 and 43 to 48 hold ordinary sets of initials.
+
+## Liquid Kids (Taito, 1990)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1990; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The code has the same shape as [Ben Bero Beh's](#ben-bero-beh-taito-1984), which was already published: both Starts held at GAME OVER, and two buttons pressed together exactly twice. That one shows "COPYRIGHT BY KUMAGAYA TSC".
+
+Two hidden pages follow GAME OVER. The first reads:
+
+> COPYRIGHT BY / KUMAGAYA LABO
+
+The second reads:
+
+> SPECIAL THANKS TO / GAMERS ASSOCIATION / AND / HIROSAKI SHUTOKEIKAKU
+
+**Steps.** Both players' Start buttons are needed:
+
+1. Put in two coins and start a two-player game.
+2. Lose with both players and let both CONTINUE counts run out. One shared GAME OVER page comes up for about four seconds.
+3. While it shows, hold **1P Start + 2P Start**.
+4. Still holding them, press player 1's **Button 1 and Button 2 together exactly twice**. Let go of both between the presses. Once or three times does nothing.
+5. When GAME OVER ends, the first page appears.
+6. Within a second and a half of that, hold player 1 **Left + Button 1**. The second page appears.
+
+**In the ROM** (main CPU, the same addresses in all three sets). `$1930` skips the page unless player 2 has joined. `$1970` to `$19AC` counts the presses for 225 frames, and `$19B0` wants exactly 2. `$19F0` to `$1A10` looks for Left and Button 1 for 91 frames. The first page's text is drawn at `$19CA` and `$19E2`, and the second's at `$1A2A`, `$1A46` and `$1A72`.
+
+**Sets.** Run: `liquidk`. Code matches, not run: `liquidku` and `mizubaku`.
+
+<img src="docs/img/liquidk-gameover.gif" width="720" alt="Two runs of Liquid Kids side by side after GAME OVER: on the left COPYRIGHT BY KUMAGAYA LABO, then SPECIAL THANKS TO GAMERS ASSOCIATION AND HIROSAKI SHUTOKEIKAKU; on the right only the Taito logo">
+
+*`liquidk` in MAME, from recordings of real inputs; nothing poked. Left: the two buttons pressed together twice. Right: the control, pressed once, which shows neither page. In MAME only, not tried on a real board.*
+
+## Racing Beat (Taito, 1991)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1991; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+Three staff texts scroll through the rear-view mirror during the demo race.
+
+**Steps:** no coin is needed. Hold one of these from before the demo race starts:
+
+| Text | Hold | Colour |
+|---|---|---|
+| 1 | Gas + Pit In | green |
+| 2 | 1P Start + Gas | yellow |
+| 3 | 1P Start + Gas + Pit In | white |
+
+The game looks at the controls during 81 frames as the demo race is set up, so they must already be held then. In the recordings they are held from about 10 seconds after power-on. The text scrolls from right to left. The whole of texts 2 and 3 takes about 55 seconds.
+
+**The texts**, spelled as in the game. A stroke marks each gap:
+
+1. TEAM RACING BEAT #1 / PROJECT READER / H.SAKOU / DESIGNER / T.FUJITA / T.TOMITA / T.HIROSAWA / KOZO / HARDWARE / M.YAMAGUCHI / CABINET DESIGNER / A.NOMURA / MECHANIC / I.YAMADA
+2. TEAM RACING BEAT #2 / SOFTWAER DESIGNER / T.TSUKANO / H.HASHIMOTO / M.KINOSHITA / T.KOIKE / AND NJK M.OKAMOTO / SOUND PRODUCE & EFFECTS / M.TAKAKI / SOUND COMPOSER / T.KAWAMOTO / AND OTHER PEOPLE
+3. 3GM FZR1000 [call sign left out] / E-AT CIVIC TSUKANO / FC3S RX-7 [call sign left out] / UKEE... SARUS! / MEIFUMADOH KOIKE / R32 SKYLINE TOMITA / ZUNTATA MAR. / TSUKASA DOOL / TAMA CHAN / HP9000 TURBO SRX
+
+Text 3 names two amateur radio call signs. They are personal, so they are left out here and masked in the picture.
+
+Texts 2 and 3 were read on the screen from beginning to end and match the program. The recording of text 1 stops part of the way through, so the rest of text 1, after KOZO, is taken from the program.
+
+**In the ROM** (main CPU):
+
+| What | `racingb` | `racingbj` |
+|---|---|---|
+| Demo race only | `$1F1EA` | `$1F1BE` |
+| Reads 1P Start, Gas and Pit In | `$1F200` | `$1F1D4` |
+| Draws texts 1, 2 and 3 | `$1F634`, `$1F654`, `$1F674` | `$1F608`, `$1F628`, `$1F648` |
+| Text 1 | `$FE78` | `$FE4C` |
+| Text 2 | `$FF6E` | `$FF42` |
+| Text 3 | `$10064` | `$10038` |
+
+**Sets.** Run: `racingb`. Code matches, not run: `racingbj`, with the same routine and texts `$2C` lower.
+
+<img src="docs/img/racingb-staff.gif" width="720" alt="Two runs of Racing Beat's demo race side by side: on the left green text beginning TEAM RACING BEAT #1 scrolls through the rear-view mirror, on the right the mirror is empty">
+
+*Text 1: `racingb` in MAME, from recordings of real inputs; nothing poked. Left: Gas + Pit In. Right: the control, Gas only. The mirror is shown again, enlarged, under each picture.*
+
+| Text 2 | Text 3 |
+|---|---|
+| <img src="docs/img/racingb-text2.gif" width="360" alt="Racing Beat's rear-view mirror, enlarged, with the staff text from TEAM RACING BEAT #2 to AND OTHER PEOPLE scrolling through it, above the same mirror empty"> | <img src="docs/img/racingb-text3.gif" width="360" alt="Racing Beat's rear-view mirror, enlarged, with the text from 3GM FZR1000 to HP9000 TURBO SRX scrolling through it and two call signs under black boxes, above the same mirror empty"> |
+
+*Texts 2 and 3: the mirror only, enlarged, from recordings of real inputs in `racingb`; nothing poked. The black boxes were added by us. Controls, below each: 1P Start only, and 1P Start + Pit In without Gas. The mirror stays empty. In MAME only, not tried on a real board.*
+
+## Double Axle (Taito, 1991)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1991; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+A plain brick wall appears behind the Taito logo. There is no text.
+
+**Steps:**
+
+1. Put in no coin. Leave the gear shift where it rests.
+2. Hold **Start + Nitro** before the page with the blue TAITO logo begins, and keep holding.
+3. As the logo slides in, the wall fades in behind it. It fades out again once the logo has come to rest. Without the buttons the logo has a black background.
+
+**This is not the brick wall in the normal title**, which everybody sees:
+
+| | Hidden wall | Normal title's wall |
+|---|---|---|
+| Page | the TAITO logo page | the title page, which comes after it |
+| Needs | Start + Nitro held | nothing |
+| Looks like | plain dark bricks with nothing painted on them, the big blue logo moving in front | lighter bricks with a pink dinosaur, a POWER! flag and DOUBLE AXLE painted on them, and the copyright lines |
+| What happens | it fades in behind the logo, then out | a monster truck smashes through it and the title drops in |
+
+<img src="docs/img/dblaxle-wall.gif" width="720" alt="Two runs of Double Axle side by side: the blue Taito logo slides in, on the left in front of a brown brick wall and on the right on a black background">
+
+*`dblaxle` in MAME, from recordings of real inputs; nothing poked. Left: Start + Nitro held. Right: the control, Nitro only, with a black background. In MAME only, not tried on a real board.*
+
+<img src="docs/img/dblaxle-wall-and-title.png" width="720" alt="Three pictures: the plain hidden wall behind the Taito logo, the normal title's lighter wall with a painted pink dinosaur, and a monster truck coming through that wall">
+
+*Left: the hidden wall. Middle and right: the normal title's wall, whole and then with the truck coming through it. All three are `dblaxle` in MAME.*
+
+**In the ROM** (main CPU). The game tests the controls once, as the logo page is set up:
+
+| | `dblaxle` | `dblaxleua` | `dblaxleul` | `pwheelsj` |
+|---|---|---|---|---|
+| Test: Start and Nitro down, gear shift at rest | `$AD90` | `$AD90` | `$101E4` | `$10110` |
+| Wall picture data | `$78DA8` | `$78D84` | `$78EC2` | `$78DE2` |
+
+In `dblaxle`, `$ADBA` to `$ADDC` draws the wall. The same picture data is used in one other place, `$C470`. That page was not looked into.
+
+**Sets.** Run: `dblaxle`. Code matches, not run: `dblaxleua`, `dblaxleul` and `pwheelsj`. Not run or read, because ROMs were missing: `dblaxleu`.
+
+## Arabian Magic (Taito, 1992)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1992; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+A bear in a turban fills the screen and waves. The only text is OK.
+
+**Steps:**
+
+1. Put in no coin. Wait for the demo fights in the title sequence.
+2. While a demo fight plays, press player 1's **Button 1 three times**. OK appears at the bottom right.
+3. Wait. When the demo fights end, about a minute later, the bear appears where the score table would normally come.
+
+**In the ROM** (main CPU, the same addresses in all three sets). `$24750` to `$2477A` runs during the demo fights and counts three fresh presses. `$2477E` sets the flag and writes OK. `$24720` looks at the flag when the demo ends, and `$247A8` shows the bear.
+
+**Sets.** Run: `arabianm`. Code matches, not run: `arabianmj` and `arabianmu`.
+
+<img src="docs/img/arabianm-bear.gif" width="720" alt="Two runs of Arabian Magic side by side as the demo fights end: on the left a pink bear in a white turban waves from a green field, on the right THE BEST ARABIANS score table comes up">
+
+*`arabianm` in MAME, from recordings of real inputs; nothing poked. Left: Button 1 pressed three times. Right: the control, pressed twice, which shows no OK and no bear. The GIF begins after the presses, so OK is not in it. In MAME only, not tried on a real board.*
+
+## Dino Rex (Taito, 1992)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1992; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+The words **BYE-BYE TARABAR** appear in the middle of the screen for three seconds.
+
+The code works only against the Ceratosaurus. In a one-player game the fourth opponent is always the Ceratosaurus, so **three wins come first**.
+
+**Steps:**
+
+1. Start a one-player game and win the first three matches.
+2. Let go of everything before the fourth fight starts. Any other input first spoils the code until the next round.
+3. As the fight starts, enter these ten, each pressed alone and let go before the next: **Up, Up, Down, Down, Left, Right, Left, Right, Button 2, Button 1**.
+
+In the recording each press is 5 frames on and 5 off, the player is also a Ceratosaurus, and no continue was used.
+
+**In the ROM** (main CPU, the same addresses in all three sets). The order of opponents is at `$5B60`: 1, 4, 3, 6, 7, 2, 5, where 6 is the Ceratosaurus. `$403F0` sets the reader up as any fight begins, but only the computer's routine for dinosaur 6, at `$42B9C`, runs it. The reader is at `$432E4` to `$434F6`. `$434F8` draws the text for 180 frames, and the text is at `$43558`.
+
+**Sets.** Run: `dinorex`. Code matches, not run: `dinorexj` and `dinorexu`.
+
+<img src="docs/img/dinorex-tarabar.gif" width="720" alt="Two runs of Dino Rex's fourth fight side by side: BYE-BYE TARABAR appears over the fight on the left and not on the right">
+
+*`dinorex` in MAME, from recordings of real inputs; nothing poked. The three matches were played by a script that reads memory to see where the dinosaurs are, and writes none. Left: the whole code. Right: the control, with the last button left out. In MAME only, not tried on a real board.*
+
+It is not known who or what Tarabar is.
+
+## Ring Rage (Taito, 1992)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1992; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+The ring shakes during the wrestling demo. That is all: there is no text and no picture.
+
+**Steps:**
+
+1. Put in no coin. Wait for the wrestling demo.
+2. Press player 1's **Button 1 exactly four times**, with less than a second between presses.
+3. Press nothing for one second (60 frames). The ring shakes for about 20 frames and the wrestlers are jolted out of their holds.
+
+A fifth press cancels it. In a real match the check never runs.
+
+**In the ROM** (main CPU, the same addresses in all three sets). `$715A0` calls the check, in the demo only. `$71A3C` to `$71A66` counts new presses of Button 1, restarts a timer at each, and wants a count of 4 when the timer reaches 60. `$71A6E` to `$71A86` jolts the four wrestlers and sets the shake to 20 frames.
+
+**Sets.** Run: `ringrage`. Code matches, not run: `ringragej` and `ringrageu`.
+
+<img src="docs/img/ringrage-shake.gif" width="720" alt="Two runs of Ring Rage's wrestling demo side by side: on the left the ring jumps and two wrestlers are thrown out of their hold, on the right they stay locked together">
+
+*`ringrage` in MAME, from recordings of real inputs; nothing poked. Left: four presses. Right: the control, three presses, and the ring stays still. In MAME only, not tried on a real board.*
 
 ## Also seen, not counted
 
