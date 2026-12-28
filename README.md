@@ -55,7 +55,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script | – |
 | [Rootin' Tootin' / La-Pa-Pa (Data East)](#rootin-tootin--la-pa-pa-data-east-1983) | 1983 | "DATA EAST CORPORATION" line | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=j0gnlo25FHI) |
 | [Dragon's Lair (Cinematronics)](#dragons-lair-cinematronics-1983) | 1983 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME in three revisions; the others by the code | – |
-| [Au (Tehkan)](#au-location-test-tehkan-1983) | 1983 (location test) | "PROGRAM&CHARACTER by Michi." | ★ New egg (not found in the sources checked) (limited search) | 2026 | – | real inputs in MAME | – |
+| [Au (Tehkan)](#au-location-test-tehkan-1983) | 1983 (location test) | Three special names: "PROGRAM&CHARACTER by Michi.", "BUCHA NO BAKA !" and "COPYRIGHT 1983 TEHKAN LTD." | ★ New egg (not found in the sources checked) (limited search) | 2026 | – | real inputs in MAME | – |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=57pYAQ4zJvI) |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=nMBue-K9q5A) |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME | – |
@@ -892,25 +892,46 @@ In the ROM since 1983; first trigger found in the sources checked: 2026.
 
 Limited search: see [the sources checked](#prior-art-and-sources-checked).
 
-The name MICHI in the score table is replaced by a credit:
+Three names entered in the score table are replaced by something else:
 
-**PROGRAM&CHARACTER by Michi.**
+| Enter | The table shows |
+|---|---|
+| MICHI and two spaces | PROGRAM&CHARACTER by Michi. |
+| BUCHA | BUCHA NO BAKA ! |
+| nothing | COPYRIGHT 1983 TEHKAN LTD. |
 
 **Steps:**
 
 1. Finish with a score good enough for the top five. The entries the game starts with are 30,000 each.
-2. On the name page enter **M I C H I**, then **two spaces**, then choose **END**.
-3. When the TOP 5 PLAYERS page comes up, the name reads "PROGRAM&CHARACTER by Michi." in small letters.
+2. On the name page, do one of these:
+   - enter **M I C H I**, then **two spaces**, then choose **END**
+   - enter **B U C H A**, then choose **END**
+   - choose **END** at once, with no name
+3. When the TOP 5 PLAYERS page comes up, the new text is in place of the name. The first and third are in small yellow letters.
 
-The two spaces matter: MICHI without them stays MICHI.
+The two spaces after MICHI matter: without them it stays MICHI. The blank name was run with the cabinet switch at Upright, as MAME sets it. In the code it depends on that switch (`$8017`).
 
-**In the ROM.** The check runs when END is chosen (`$5406`). The name is compared at `$5438`, over all 16 places, with the one stored at `$549C` to `$54AB`. The credit is written from `$547C`. The set is `au`, the only one in MAME, which describes it as a location test.
+"BUCHA NO BAKA !" means roughly "Bucha is an idiot!" (our translation). The Cutting Room Floor identifies BUCHA as Ryuichi Nisizawa in its notes on another Tehkan-era game. It is not settled who Michi is.
+
+**In the ROM.** The check runs when END is chosen (`$5406`).
+
+| Name | Test | Compared with | New text |
+|---|---|---|---|
+| blank | `$5417` | nothing in the first place | `$546C` |
+| MICHI and two spaces | `$5438` | `$549C` to `$54AB`, all 16 places | `$547C` |
+| BUCHA | `$5456` | `$54AD` to `$54B1`, the second to sixth places | `$548C` |
+
+BUCHA's first letter is not tested, so by the code any first letter followed by UCHA does the same. Only BUCHA was run. The set is `au`, the only one in MAME, which describes it as a location test.
 
 <img src="docs/img/au-michi.gif" width="360" alt="Au's name page with MICHI entered in first place, then the TOP 5 PLAYERS page, where the name has become PROGRAM&CHARACTER by Michi. in small yellow letters">
 
-*`au` in MAME, from a recording of real inputs; nothing poked. The score was 34,590, first place, with five ships set by DIP switch. The GIF is made of three stills and its timing is not to scale. Controls: BUCHI stays BUCHI, and MICHI without the two spaces stays MICHI. In MAME only, not tried on a real board.*
+*MICHI and two spaces: `au` in MAME, from a recording of real inputs; nothing poked. The GIF is made of three stills and its timing is not to scale.*
 
-It is not settled who Michi is.
+| BUCHA | Blank name |
+|---|---|
+| <img src="docs/img/au-bucha.png" width="360" alt="Au's TOP 5 PLAYERS page with BUCHA NO BAKA ! in first place"> | <img src="docs/img/au-blank-name.png" width="360" alt="Au's TOP 5 PLAYERS page with COPYRIGHT 1983 TEHKAN LTD. in small yellow letters in first place"> |
+
+*`au` in MAME, from recordings of real inputs; nothing poked. In all three runs the score was 34,590, first place, with five ships set by DIP switch. Controls: BUCHI stays BUCHI, and MICHI without the two spaces stays MICHI. In MAME only, not tried on a real board.*
 
 ## Ben Bero Beh (Taito, 1984)
 
@@ -2370,7 +2391,7 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
-Not found in the sources checked (limited search): Au's MICHI credit, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials. The search was made in December 2026.
+Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials. The search was made in December 2026.
 
 Not found in the sources checked (limited search): Final Blow's four title messages, Kageki's cats, the triggers for the copyright lines in Exzisus and Kuri Kinton, Liquid Kids' two pages, Racing Beat's mirror texts, Double Axle's hidden wall, Arabian Magic's bear, Dino Rex's BYE-BYE TARABAR and Ring Rage's shaking ring. The search was made in December 2026.
 
