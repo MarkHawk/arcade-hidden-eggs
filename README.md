@@ -1,6 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–90 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and five hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, two hidden copyright lines that need the Service button inside the cabinet, a fault that leaves the title on the screen, and six hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+
+The rows marked ★ in the [eggs table](#eggs-table) come to 46 finds: 35 new eggs, 3 new triggers, 4 new finds that are not eggs, and 4 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -17,7 +19,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps, or the hidden message, were already published.
-- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. Short web searches in December 2026 were the check.
+- **★ New find (what it is) (limited search):** not an egg: either a player-triggered start-up bug, or a hidden line that needs the Service button inside the cabinet, which a player cannot reach. Short web searches in December 2026 were the check.
 - **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
@@ -114,7 +116,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | – |
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the five hidden messages, which have no trigger, and for Turbo Tag, which was never released.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the six hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -2285,6 +2287,10 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Combat entry has not been tried on a real board. Its recordings and scripts are not in this repo.
 - Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
 - The Jaleco and NMK entries have not been tried on a real board. Their recordings and scripts are not in this repo. Every press was timed by script. Valtric's TOMMY NAKASATO needs a one-frame press and was not done by hand.
+- The Tehkan and Tecmo entries, and the Taito entries from 1987 to 1992, have not been tried on a real board. Their recordings and scripts are not in this repo. Every press was timed by script. Where a set is marked "code matches, not run", only its program was compared.
+- Exzisus's and Kuri Kinton's copyright lines need the Service button inside the cabinet. Exzisus's operator's manual has not been found, so it may describe the line.
+- Tecmo Bowl's two codes were not run in the prototype. The end of Racing Beat's text 1 is from the program, not from the screen.
+- Solomon's Key's initials were read from the ROM and seen on the page of both sets in MAME. They have not been checked on a real board.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -2299,7 +2305,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK and Clay Pigeon eggs it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK, Tehkan, Tecmo and Clay Pigeon eggs it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -2321,6 +2327,7 @@ Published, and not claimed here:
 - Combat's Morse code, its text and how to hear it are on The Cutting Room Floor. The page itself was not opened for this repo.
 - City Connection's leftover title is on [Kani Kani Club](https://kani.no.coocan.jp/others/others.htm). The steps for Psychic 5's staff page are on The Cutting Room Floor and [Arcade History](https://www.arcade-history.com/game/2057/psychic-5). The swapped names in P-47 and Makai Densetsu, and the TOMMY NAKASATO text in Valtric's ROM, are on The Cutting Room Floor. Those pages were not opened for this repo.
 - The endless lives in Dragon's Lair and Space Ace are listed by the [Dragon's Lair Project](http://www.dragons-lair-project.com/games/related/eastereggs.asp); Danger Zone's credit is on The Cutting Room Floor. This repo adds which sets have them.
+- Tecmo Bowl's separate credits code, and copyright text in Exzisus's ROM, are on The Cutting Room Floor. Final Blow's mouse and dog picture was already known. A screenshot of Solomon's Key's score table was already online. None of these is claimed here.
 - `history.dat` (the MAME information file) says of Super Speed Race Junior: "Credits are hidden in the game ROM - begin at
   3A64 in the main CPU." The Arcade Database repeats it with the names. No trigger is given.
 - `history.dat` says of Fire One: "Hidden messages can be found in ROM chip f0-1c10.4b" (MAME names the chip `fo-ic10.4b`).
@@ -2363,6 +2370,10 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
+Not found in the sources checked (limited search): Au's MICHI credit, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials. The search was made in December 2026.
+
+Not found in the sources checked (limited search): Final Blow's four title messages, Kageki's cats, the triggers for the copyright lines in Exzisus and Kuri Kinton, Liquid Kids' two pages, Racing Beat's mirror texts, Double Axle's hidden wall, Arabian Magic's bear, Dino Rex's BYE-BYE TARABAR and Ring Rage's shaking ring. The search was made in December 2026.
+
 TCRF was not checked for Fire One or Super Speed Race Junior; the individual source lists above define the scope of the search.
 
 The Atari Compendium lists the ROM text as possible credits, not as a confirmed in-play screen. The page was not re-read; this is a limited search.
@@ -2390,6 +2401,8 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Clay Pigeon: follow the steps in its section.
 - Combat: follow the steps in its section, with the sound on.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
+- Solomon's Key: switch on, press nothing, and wait about 2 minutes 5 seconds for the BEST PLAYERS page.
+- Au, Tecmo Bowl, Exzisus, Final Blow, Kageki, Kuri Kinton, Liquid Kids, Racing Beat, Double Axle, Arabian Magic, Dino Rex and Ring Rage: follow the steps in each section.
 - City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
 - Universal operator screen: enter the code from [the table](#universals-operator-statistics-screen-198187) during the attract demo.
