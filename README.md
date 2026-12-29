@@ -2548,6 +2548,27 @@ The next items are from Jaleco's games, run in MAME with real inputs. They are t
 
 *`formatz` in MAME, a player 2 control held through a reset, from a recording of real inputs; nothing poked. The reset in the recording was made by script. Control: nothing held starts the game as usual. Not tried on a real board.*
 
+**Score tables that read straight down.** In these games the default high-score initials spell words if you simply read down the rows. Anyone could notice them, so they are not counted. All were seen in MAME with no inputs. Word spaces are ours, and prior art was not checked, except where the table says so.
+
+| Game | Message |
+|---|---|
+| Kick and Run | KATO & ISHIZASHI |
+| Roller Jammer | BY...NICHIBUTSU |
+| Tube Panic | CONE.ENCOUNTER.TUBE.PANIC. |
+| Brute Force | I LUV SUSAN |
+| Ufo Robo Dangar | NICHIBUTSU CO. UFO ROBO DANGAR |
+| Future Spy | KAJIHARA KATSUYA NAGATA EIRO MAIDA |
+| A. D. 2083 and Hot Shocker | BRUNO DE GEORGIO |
+| Minefield (The Logicshop bootleg) | J R HIT THE BIG ONE AND GOT TO THE TOP |
+| Rescue (Free Enterprise Games bootleg) | J R WAS A BAD GUY BUT YOU CAN TOP HIM |
+| Pig Newton | WJ BLEWETT and PIG NEWTON. Bill Blewett was already explained by [The History of How We Play](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/) in 2023 |
+| Seicross | YOSUKE KAZUMI ASA |
+| Pro Baseball Skill Tryout | YOU CAN NOW TRY OUT |
+| Slap Fight | BATTEN-YOKA-YOKA-? |
+| Two Tigers | DESIGNED BY ARCADE ENGINEERING INC FTL FLA |
+| Solar Fox | DESIGNED BY ARCADE ENGINEERING |
+| Turbo Tag | TURBO TAG BY, then six sets of initials |
+
 ## Candidates
 
 Not in the table above. Each was seen only with a memory write ("poked"), so none is a proven egg. Real-hardware information is welcome.
