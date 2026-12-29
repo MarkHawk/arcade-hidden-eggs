@@ -55,7 +55,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Q*bert's Qubes (Mylstar)](#qberts-qubes-mylstar-1983) | 1983 | Free credits for a score ending 5980 and the initials NAB | Previously known (jrok, Arcade Museum forum) | earlier | – | real inputs in MAME, played by script | – |
 | [Rootin' Tootin' / La-Pa-Pa (Data East)](#rootin-tootin--la-pa-pa-data-east-1983) | 1983 | "DATA EAST CORPORATION" line | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=j0gnlo25FHI) |
 | [Dragon's Lair (Cinematronics)](#dragons-lair-cinematronics-1983) | 1983 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME in three revisions; the others by the code | – |
-| [Au (Tehkan)](#au-location-test-tehkan-1983) | 1983 (location test) | Three special names: "PROGRAM&CHARACTER by Michi.", "BUCHA NO BAKA !" and "COPYRIGHT 1983 TEHKAN LTD." | ★ New egg (not found in the sources checked) (limited search) | 2026 | – | real inputs in MAME | – |
+| [Au (Tehkan)](#au-location-test-tehkan-1983) | 1983 (location test) | Three special names: "PROGRAM&CHARACTER by Michi.", "BUCHA NO BAKA !" and "COPYRIGHT 1983 TEHKAN LTD." | ★ New egg (not found in the sources checked) (limited search) | 2026 | – | real inputs in MAME | [watch](https://www.youtube.com/watch?v=nqmamq9a-S4) |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "PROGRAMED BY AIM" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=57pYAQ4zJvI) |
 | [Gyrodine / Buzzard (Crux)](#gyrodine--buzzard-crux-1984) | 1984 | "UNLUCKY MATA KITENE!!" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 42 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=nMBue-K9q5A) |
 | [Ben Bero Beh (Taito)](#ben-bero-beh-taito-1984) | 1984 | Kumagaya logo | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME | – |
@@ -87,15 +87,15 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Clay Pigeon (Exidy)](#clay-pigeon-exidy-1986) | 1986 | Rival makers' names censored as swear words | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME, gun positions written by script | [watch](https://www.youtube.com/watch?v=37TNUFE7tuU) |
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "YAMAGUCHI,SAKAMOTO / NAKAMURA ,ORIGAMI" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "PROGRAMMED BY TOMMY NAKASATO" | ★ New egg (text already known from the ROM, The Cutting Room Floor; no trigger published) (limited search) | 2026 | 40 | real inputs in MAME, timed by script | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
-| [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=jrlrZjWwrks) |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=2VZnjjZMa08) |
 | [Quester (Namco)](#quester-namco-1987) | 1987 | Copyright picture at switch-on | Previously known (The Cutting Room Floor, Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Quarterback (Leland)](#quarterback-leland-1987) | 1987 | A player entry that sets nine credits | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=n0guEA5fJ1A) |
 | [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME | – |
-| [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | – |
-| [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked; text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | – |
+| [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=j72Sbq5tiaM) |
+| [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked; text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=QUGOCoc1IVM) |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
@@ -104,16 +104,16 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Staff page | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=PMY_c26P83Y) |
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME; the swapped name read from memory | – |
 | [Legend of Makai / Makai Densetsu (NMK / Jaleco)](#legend-of-makai--makai-densetsu-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
-| [Final Blow (Taito)](#final-blow-taito-1988) | 1988 | Four title-screen messages | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
-| [Kageki (Kaneko / Taito)](#kageki-kaneko--taito-1988) | 1988 | Two cats and a heart on the continue screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | – |
-| [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | – |
+| [Final Blow (Taito)](#final-blow-taito-1988) | 1988 | Four title-screen messages | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=UFjp75nsuL0) |
+| [Kageki (Kaneko / Taito)](#kageki-kaneko--taito-1988) | 1988 | Two cats and a heart on the continue screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=PkddTXLfExs) |
+| [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=mur9IelQEy8) |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
-| [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | – |
-| [Racing Beat (Taito)](#racing-beat-taito-1991) | 1991 | Three staff texts in the rear-view mirror | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | – |
-| [Double Axle (Taito)](#double-axle-taito-1991) | 1991 | A brick wall behind the Taito logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | – |
-| [Arabian Magic (Taito)](#arabian-magic-taito-1992) | 1992 | A waving bear after the demo fights | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
-| [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | – |
+| [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
+| [Racing Beat (Taito)](#racing-beat-taito-1991) | 1991 | Three staff texts in the rear-view mirror | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uXMqaNB65Eo) |
+| [Double Axle (Taito)](#double-axle-taito-1991) | 1991 | A brick wall behind the Taito logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=9dBBZo6ZxLM) |
+| [Arabian Magic (Taito)](#arabian-magic-taito-1992) | 1992 | A waving bear after the demo fights | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=kb7sZiQQgE0) |
+| [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=ajmCdJRLEss) |
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the six hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
@@ -927,6 +927,8 @@ BUCHA's first letter is not tested, so by the code any first letter followed by 
 
 *MICHI and two spaces: `au` in MAME, from a recording of real inputs; nothing poked. The GIF is made of three stills and its timing is not to scale.*
 
+Video: [Au on YouTube](https://www.youtube.com/watch?v=nqmamq9a-S4)
+
 | BUCHA | Blank name |
 |---|---|
 | <img src="docs/img/au-bucha.png" width="360" alt="Au's TOP 5 PLAYERS page with BUCHA NO BAKA ! in first place"> | <img src="docs/img/au-blank-name.png" width="360" alt="Au's TOP 5 PLAYERS page with COPYRIGHT 1983 TEHKAN LTD. in small yellow letters in first place"> |
@@ -1545,6 +1547,8 @@ The first five are K.U, M.H, M.T, R.Y and T.F. Interpretation: they look like st
 
 *`solomon` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Solomon's Key on YouTube](https://www.youtube.com/watch?v=jrlrZjWwrks)
+
 <img src="docs/img/solomon-tehkan.png" width="360" alt="Solomon's Key's BEST PLAYERS page as the game shows it: ten scores of 50000, with the initials K.U, M.H, M.T, R.Y, T.F, T.E, H.K, A.N, L.T and D">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -1720,6 +1724,8 @@ Everyone on both teams becomes a cheerleader. This one shows cartoon nudity: the
 
 *Code A: `tbowlj` in MAME, from a recording of real inputs; nothing poked. Control: the same game with player 4 left out shows ordinary players.*
 
+Video: [Tecmo Bowl on YouTube](https://www.youtube.com/watch?v=j72Sbq5tiaM) (code A only)
+
 Code B has no picture here, because it shows cartoon nudity. It was run in `tbowl` in MAME, from a recording of real inputs; nothing poked. The game ended WILDCATS 0, BULLDOGS 33. Control: the same game with player 4's Button 2 left out shows ordinary players. In MAME only, not tried on a real board.
 
 ## Exzisus (Taito, 1987)
@@ -1745,6 +1751,8 @@ Limited search: see [the sources checked](#prior-art-and-sources-checked). The C
 <img src="docs/img/exzisus-copyright.gif" width="360" alt="Exzisus's NOTICE screen filled with 0s, with © TAITO CORPORATION 1987 along the bottom, then the ordinary title screen">
 
 *`exzisus` in MAME, from a recording of real inputs; nothing poked. The GIF shows the notice with the line, then the ordinary title screen that follows. Control: the same power-on without Up shows the plain notice and no line. In MAME only, not tried on a real board.*
+
+Video: [Exzisus on YouTube](https://www.youtube.com/watch?v=QUGOCoc1IVM) (silent)
 
 ## Atomic Robo-Kid (UPL, 1988)
 
@@ -1932,6 +1940,8 @@ Let go of everything between presses. The first DIP switch of bank A must be in 
 
 *`finalb` in MAME, from recordings of real inputs; nothing poked. Controls: each code with its first press left out shows no message. In MAME only, not tried on a real board.*
 
+Video: [Final Blow on YouTube](https://www.youtube.com/watch?v=UFjp75nsuL0)
+
 ## Kageki (Kaneko / Taito, 1988)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -1959,6 +1969,8 @@ Holding both buttons together after step 2 moves the cats apart again.
 
 *`kageki` in MAME, from a recording of real inputs; nothing poked. Control: the same game and timing with Button 2 left out of the hold in step 2 shows no cats. In MAME only, not tried on a real board.*
 
+Video: [Kageki on YouTube](https://www.youtube.com/watch?v=PkddTXLfExs)
+
 ## Kuri Kinton (Taito, 1988)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -1984,6 +1996,8 @@ The recording gets to the scene quickly through the power-on stage select: hold 
 <img src="docs/img/kurikint-taito.gif" width="360" alt="Kuri Kinton's red cave scene with a river, where © TAITO CORPORATION 1988 appears near the top of the screen as the fight with WINNY.WINDY begins">
 
 *`kurikint` in MAME, from a recording of real inputs; nothing poked. The game was played by a script through the normal controls. Control: the same run without the Service button shows no line. In MAME only, not tried on a real board.*
+
+Video: [Kuri Kinton on YouTube](https://www.youtube.com/watch?v=mur9IelQEy8)
 
 ## All American Football (Leland, 1989)
 
@@ -2080,6 +2094,8 @@ The second reads:
 
 *`liquidk` in MAME, from recordings of real inputs; nothing poked. Left: the two buttons pressed together twice. Right: the control, pressed once, which shows neither page. In MAME only, not tried on a real board.*
 
+Video: [Liquid Kids on YouTube](https://www.youtube.com/watch?v=uCMU9nJhRu8)
+
 ## Racing Beat (Taito, 1991)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -2127,6 +2143,8 @@ Texts 2 and 3 were read on the screen from beginning to end and match the progra
 
 *Text 1: `racingb` in MAME, from recordings of real inputs; nothing poked. Left: Gas + Pit In. Right: the control, Gas only. The mirror is shown again, enlarged, under each picture.*
 
+Video: [Racing Beat on YouTube](https://www.youtube.com/watch?v=uXMqaNB65Eo)
+
 | Text 2 | Text 3 |
 |---|---|
 | <img src="docs/img/racingb-text2.gif" width="360" alt="Racing Beat's rear-view mirror, enlarged, with the staff text from TEAM RACING BEAT #2 to AND OTHER PEOPLE scrolling through it, above the same mirror empty"> | <img src="docs/img/racingb-text3.gif" width="360" alt="Racing Beat's rear-view mirror, enlarged, with the text from 3GM FZR1000 to HP9000 TURBO SRX scrolling through it and two call signs under black boxes, above the same mirror empty"> |
@@ -2161,6 +2179,8 @@ A plain brick wall appears behind the Taito logo. There is no text.
 <img src="docs/img/dblaxle-wall.gif" width="720" alt="Two runs of Double Axle side by side: the blue Taito logo slides in, on the left in front of a brown brick wall and on the right on a black background">
 
 *`dblaxle` in MAME, from recordings of real inputs; nothing poked. Left: Start + Nitro held. Right: the control, Nitro only, with a black background. In MAME only, not tried on a real board.*
+
+Video: [Double Axle on YouTube](https://www.youtube.com/watch?v=9dBBZo6ZxLM)
 
 <img src="docs/img/dblaxle-wall-and-title.png" width="720" alt="Three pictures: the plain hidden wall behind the Taito logo, the normal title's lighter wall with a painted pink dinosaur, and a monster truck coming through that wall">
 
@@ -2201,6 +2221,8 @@ A bear in a turban fills the screen and waves. The only text is OK.
 
 *`arabianm` in MAME, from recordings of real inputs; nothing poked. Left: Button 1 pressed three times. Right: the control, pressed twice, which shows no OK and no bear. The GIF begins after the presses, so OK is not in it. In MAME only, not tried on a real board.*
 
+Video: [Arabian Magic on YouTube](https://www.youtube.com/watch?v=kb7sZiQQgE0)
+
 ## Dino Rex (Taito, 1992)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -2228,6 +2250,8 @@ In the recording each press is 5 frames on and 5 off, the player is also a Cerat
 <img src="docs/img/dinorex-tarabar.gif" width="720" alt="Two runs of Dino Rex's fourth fight side by side: BYE-BYE TARABAR appears over the fight on the left and not on the right">
 
 *`dinorex` in MAME, from recordings of real inputs; nothing poked. The three matches were played by a script that reads memory to see where the dinosaurs are, and writes none. Left: the whole code. Right: the control, with the last button left out. In MAME only, not tried on a real board.*
+
+Video: [Dino Rex on YouTube](https://www.youtube.com/watch?v=ajmCdJRLEss)
 
 It is not known who or what Tarabar is.
 
