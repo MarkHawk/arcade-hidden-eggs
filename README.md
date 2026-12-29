@@ -2,7 +2,7 @@
 
 Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and six hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 46 finds: 37 new eggs, 3 new triggers, 2 new finds that are not eggs, and 4 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 45 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 4 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -99,7 +99,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
-| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
+| [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | Message in the end-of-game newspaper | Previously known (mills5, November 2026) | earlier | – | real inputs in MAME, played by script | – |
 | [Cyberball (Atari Games)](#cyberball-atari-games-1988) | 1988 | 15 surnames spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=yVWokygJUH0) |
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Staff page | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=PMY_c26P83Y) |
 | [P-47 (NMK / Jaleco)](#p-47-nmk--jaleco-1988) | 1988 | Refused initials swapped for staff names | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME; the swapped name read from memory | – |
@@ -1773,11 +1773,11 @@ The message code is at `$0582` in `robokid` and the way in to COMMAND ENTRY at `
 
 **The credit: ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search):**
 
-**The newspaper: ★ New egg (not found in the sources checked) (limited search):**
+**The newspaper: Previously known (mills5, November 2026):**
 
 In the ROM since 1988; first trigger found in the sources checked: 2026.
 
-Limited search: see [the sources checked](#prior-art-and-sources-checked). The words of the credit were already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. What this repo adds is steps for the credit that work with real inputs in all three versions, and the newspaper message.
+Limited search: see [the sources checked](#prior-art-and-sources-checked). The words of the credit were already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. What this repo adds is steps for the credit that work with real inputs in all three versions. For the newspaper message, which mills5 published first, it adds the exact pair of directions, checked in the code of all three versions.
 
 Both need two people, or at least both players' controls. Both work in all three versions: `ws`, `ws89` and `ws90`.
 
@@ -1800,7 +1800,7 @@ Video: [World Stadium on YouTube](https://www.youtube.com/watch?v=tUT7oxKnecw)
 
 ### The newspaper message
 
-mills5 [published a different hidden message on the same page](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n) on 6 November 2026, with Player 1 Up and Player 2 Left. The one here has other directions and other words.
+mills5 [published this message first](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n) on 6 November 2026. His post gives the two players the other way round: Player 1 Up and Player 2 Left. The code in `ws`, `ws89` and `ws90` accepts only the pair below, and our runs in MAME refuse the other one.
 
 **Steps:**
 
@@ -2361,7 +2361,7 @@ Published, and not claimed here:
   the Atari Compendium, StrategyWiki, Lost in Translation, Gaming Hell, the shmups wiki and the Arcade Museum forum.
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
-- mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and published a different message on World Stadium's newspaper page ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)).
+- mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and was first to publish World Stadium's newspaper message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)), with the two players the other way round from the pair this repo gives.
 - Wayder gave the steps for the face and the logo in The Return of Ishtar, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
 - SynaMax posted Blaster's four steps on [2 May 2026](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
 - Q*bert's Qubes' free credits were posted by jrok in the Arcade Museum forum thread "Hidden Stuff". This repo adds the third-letter detail.
@@ -2405,7 +2405,7 @@ Not found in the sources checked (limited search): the steps for Crater Raider a
 
 Not found in the sources checked (limited search): a button method for XX Mission's staff page, and Rootin' Tootin's hidden line. XX Mission's credits were already known from the ROM and from a MAME cheat. The search was made in December 2026.
 
-Not found in the sources checked (limited search): working steps for World Stadium's credit, the steps for our newspaper message, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
+Not found in the sources checked (limited search): working steps for World Stadium's credit, and the "©1987 NAMCO" page in Shadow Land / Youkai Douchuuki. World Stadium's credit text was already known from the ROM, from The Cutting Room Floor and Japanese Wikipedia. The search was made in December 2026.
 
 Not found in the sources checked (limited search): Zzyzzyxx's MIKE K WAS HERE, Quarterback's nine credits, All American Football's free play at switch-on, and the rhyme in Pig Out's initials. The History of How We Play names Zzyzzyxx's MJK, but not the hidden line. The search was made in December 2026.
 
