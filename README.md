@@ -1,8 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 14 hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 15 hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 53 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 12 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 54 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 13 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -94,6 +94,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "PROGRAMMED BY TOMMY NAKASATO" | ★ New egg (text already known from the ROM, The Cutting Room Floor; no trigger published) (limited search) | 2026 | 40 | real inputs in MAME, timed by script | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
 | [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=jrlrZjWwrks) |
 | [Express Raider (Data East)](#express-raider-data-east-1986) | 1986 | SANOMINORU, KITAHARAHA and NOGUCHIMAS spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Break Thru (Data East)](#break-thru-data-east-1986) | 1986 | AKINA, MIHO and ETUKO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=2VZnjjZMa08) |
@@ -124,7 +125,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=ajmCdJRLEss) |
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 14 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 15 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -1114,7 +1115,14 @@ All the rows, in order. Red: `DID`, `ETE`, `MIR`, `OOB`, `LNY`. Blue: `JLN`, `TI
 
 **Where to see it:** switch on and wait. In MAME the page comes up about 9 seconds after switch-on. A new high score pushes the lines down and breaks the message.
 
-**Sets checked:** `demoderb` shows this table. `demoderm` and `demoderbc` have the same blue rows but different red ones, which do not spell this. Seen in MAME only, not on a real board. The ROM was not read.
+**Sets checked:** `demoderb` shows this table. `demoderm` and `demoderbc` have the same blue rows but different red ones, which do not spell DEMOLITION DERBY. Seen in MAME only, not on a real board. The ROM was not read.
+
+**The cocktail version** (`demoderbc`) has words of its own:
+
+- Its red rows are `BDD`, `AEE`, `LMR`, `LOB`, `YSY`. Read down the same way, they give **BALLY, DEMOS, DERBY**.
+- It also has a yellow and a green table, side by side and upside down, for the players on the other side of the cabinet. Two of their lines, read across from yellow to green, spell the designer's name, **JEFFRY NAUMAN**: `JEF` and `FRY`, then `NAU` and `MAN`. The [hidden staff credits](#demolition-derby-bally-midway-1984) give the name as Jeffry L Nauman, software and game designer.
+
+Both `demoderbc` and `demoderm` also hold other first names, which are left out here.
 
 ## Zwackery (Bally Midway, 1984)
 
@@ -1742,6 +1750,36 @@ A [Japanese staff list](https://w.atwiki.jp/gmclw/pages/21.html) links Yukihiko 
 **Where to see it:** switch on and wait. In MAME the page is up about 3 seconds after switch-on, and again at about 42 seconds. A new high score pushes the lines down and breaks the message.
 
 **Sets checked:** all seven show the same table: `exprraid`, `exprraidu`, `exprraidi`, `wexpress` and the bootlegs `wexpressb1`, `wexpressb2` and `wexpressb3`. Seen in MAME only, not on a real board. The ROM was not read.
+
+## Break Thru (Data East, 1986)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). [Hardcore Gaming 101](https://www.hardcoregaming101.net/breakthru/) had already noticed that the initials on this score screen might hint at who made the game, but it gives no names and no message.
+
+The three columns of initials on the high-score page the game starts with spell this:
+
+**AKINA, MIHO, ETUKO**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, then the third. The second letter of place 5 is a space. All 14 letters are used, with none left over.
+
+All the rows, in order: `AME`, `KIT`, `IHU`, `NOK`, `A O`.
+
+AKINA, MIHO and ETUKO are Japanese women's names. Who they were is not known.
+
+<img src="docs/img/brkthru-names.gif" width="720" alt="Break Thru's BEST 5 PLAYERS page with the three columns of initials lighting up one letter at a time, while AKINA, MIHO and ETUKO are written out beside it">
+
+*`brkthru` in MAME, its own BEST 5 PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/brkthru-names.png" width="360" alt="Break Thru's BEST 5 PLAYERS page as the game shows it, with five scores from AME with 15000 to A O with 8000">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 6 seconds after switch-on (9 in `brkthruj` and `forcebrk`). A new high score pushes the lines down and breaks the message.
+
+**Sets checked:** all five show the same table: `brkthru`, `brkthruu`, `brkthruj`, `brkthrut` and the bootleg `forcebrk`. Seen in MAME only, not on a real board. The ROM was not read.
 
 ## Mutant Night (UPL, 1987)
 
@@ -2603,7 +2641,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - Exzisus's and Kuri Kinton's copyright lines need the Service button inside the cabinet. Exzisus's operator's manual has not been found, so it may describe the line.
 - Tecmo Bowl's two codes were not run in the prototype. The end of Racing Beat's text 1 is from the program, not from the screen.
 - Solomon's Key's initials were read from the ROM and seen on the page of both sets in MAME. They have not been checked on a real board.
-- The messages in the score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were read from the screen in MAME, not from the ROM. They have not been checked on a real board. Times are from stills taken every 3 seconds.
+- The messages in the score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank were read from the screen in MAME, not from the ROM. They have not been checked on a real board. Times are from stills taken every 3 seconds.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -2630,6 +2668,7 @@ Published, and not claimed here:
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
 - The rows of three score tables, but not the messages in them: Demolition Derby's by The History of How We Play ([14 May 2023](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/)), Zwackery's by [Arcade History](https://www.arcade-history.com/?n=zwackery-model-385&page=detail&id=3262), which also names Brian Colin and Emil S. Golen as designers, and Wiz Warz's by [Arcade History](https://www.arcade-history.com/?n=wiz-wars&page=detail&id=3462), which names Fred Darmstadt as designer. Screenshots of the tables of Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were already online.
+- Hardcore Gaming 101's [Break Thru page](https://www.hardcoregaming101.net/breakthru/) notes that the initials on the score screen might hint at who made the game. It gives no names and no message.
 - mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and was first to publish World Stadium's newspaper message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)), with the two players the other way round from the pair this repo gives.
 - Wayder gave the steps for the face and the logo in The Return of Ishtar, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
 - SynaMax posted Blaster's four steps on [2 May 2026](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
@@ -2684,7 +2723,7 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
-Not found in the sources checked (limited search): the messages in the default high-score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank. The search was made in December 2026.
+Not found in the sources checked (limited search): the messages in the default high-score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank. The search was made in December 2026.
 
 Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials.
 
@@ -2720,7 +2759,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Combat: follow the steps in its section, with the sound on.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - Solomon's Key: switch on, press nothing, and wait about 2 minutes 5 seconds for the BEST PLAYERS page.
-- Demolition Derby's score table, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank: switch on, press nothing, and wait for the high-score page. The time is in each section.
+- Demolition Derby's score table, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank: switch on, press nothing, and wait for the high-score page. The time is in each section.
 - Au, Tecmo Bowl, Exzisus, Final Blow, Kageki, Kuri Kinton, Liquid Kids, Racing Beat, Double Axle, Arabian Magic, Dino Rex and Ring Rage: follow the steps in each section.
 - City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
