@@ -29,6 +29,7 @@ MAME 0.285, ROMs from 0.277 sets. Set names are MAME short names; keep clone zip
 | Ping-Pong King (Taito America, 1985), Cyber Tank (Coreland, 1988) | `ppking`; `cybertnk` | [Ping-Pong King](README.md#ping-pong-king-taito-america-1985), [Cyber Tank](README.md#cyber-tank-coreland-1988) |
 | Express Raider (Data East, 1986) | `exprraid`, `exprraidu`, `exprraidi`, `wexpress`; bootlegs `wexpressb1`, `wexpressb2`, `wexpressb3` | [Express Raider](README.md#express-raider-data-east-1986) |
 | Break Thru (Data East, 1986) | `brkthru`, `brkthruu`, `brkthruj`, `brkthrut`; bootleg `forcebrk` | [Break Thru](README.md#break-thru-data-east-1986) |
+| Task Force Harrier (UPL, 1989) | `tharrier`, `tharrieru`; bootleg `tharrierb` | [Task Force Harrier](README.md#task-force-harrier-upl-1989) |
 | Demolition Derby's score table (Bally Midway, 1984) | `demoderb` (not in `demoderm` or `demoderbc`) | [Demolition Derby's score table](README.md#demolition-derbys-score-table-bally-midway-1984) |
 | Snake Pit (Bally Sente, 1984) | `snakepit`, `snakepita` | [Snake Pit](README.md#snake-pit-bally-sente-1984) |
 | Dragon's Lair (1983), Space Ace (1984), Danger Zone (1986) (Cinematronics) | `dlaira`, `dlairb`, `dlairc`; by the code only: `dlaird`, `dlaire`, `dlairf`, `dlair`; `spaceace`, `spaceacea`, `spaceacea2`; by the code only: `spaceaceeuro`; `dangerz`, `dangerz0` | [Dragon's Lair](README.md#dragons-lair-cinematronics-1983), [Space Ace](README.md#space-ace-cinematronics-1984), [Danger Zone](README.md#danger-zone-cinematronics-1986) |

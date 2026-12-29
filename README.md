@@ -1,8 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 15 hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 16 hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 54 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 13 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 55 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 14 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -117,6 +117,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Silk Worm (Tecmo)](#silk-worm-tecmo-1988) | 1988 | TECMO, twice, and HARIMOTO.Y spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Cyber Tank (Coreland)](#cyber-tank-coreland-1988) | 1988 | CORELAND TECHNOLO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
+| [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
 | [Racing Beat (Taito)](#racing-beat-taito-1991) | 1991 | Three staff texts in the rear-view mirror | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uXMqaNB65Eo) |
@@ -125,7 +126,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=ajmCdJRLEss) |
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 15 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 16 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
@@ -2319,6 +2320,38 @@ The game runs at 65.96 frames a second.
 
 *Left: the action button held at switch-on. Right: the control, nothing held, still asking for coins. The same bug garbles the serial number on the left.*
 
+## Task Force Harrier (UPL, 1989)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots of this table were already online ([MobyGames](https://www.mobygames.com/game/90340/task-force-harrier/screenshots/arcade/969601/), 21 April 2019). Only the reading is new here.
+
+The five columns of names on the game's own high-score page spell this:
+
+**MASUOSAN, SAZAESAN, NORISUKE, TARACHAN, ANAGOKUN**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, and so on to the fifth. All 40 letters are used, with none left over.
+
+All the rows, in order: `MSNTA`, `AAOAN`, `SZRRA`, `UAIAG`, `OESCO`, `SSUHK`, `AAKAU`, `NNENN`.
+
+The names are characters from Sazae-san, a long-running Japanese family comic and cartoon: Masuo, Sazae, Norisuke, Tara-chan and Anago. The -san, -chan and -kun on the end are Japanese forms of address.
+
+<img src="docs/img/tharrier-names.gif" width="720" alt="Task Force Harrier's high-score page with the five columns of names lighting up one letter at a time, while MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN are written out beside it">
+
+*`tharrier` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/tharrier-names.png" width="360" alt="Task Force Harrier's high-score page as the game shows it, with eight scores from MSNTA with 82400 to NNENN with 8900">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 56 seconds after switch-on. A new high score pushes the lines down and breaks the message.
+
+**Sets checked:** all three show the same table: `tharrier`, `tharrieru` and the bootleg `tharrierb`. Seen in MAME only, not on a real board.
+
+**Not the same thing:** the hidden staff list in this game's ending is separate. It needs a trigger, and mills5 published it in December 2026.
+
 ## Pig Out (Leland, 1990)
 
 **★ New hidden message (no trigger) (limited search):**
@@ -2641,7 +2674,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - Exzisus's and Kuri Kinton's copyright lines need the Service button inside the cabinet. Exzisus's operator's manual has not been found, so it may describe the line.
 - Tecmo Bowl's two codes were not run in the prototype. The end of Racing Beat's text 1 is from the program, not from the screen.
 - Solomon's Key's initials were read from the ROM and seen on the page of both sets in MAME. They have not been checked on a real board.
-- The messages in the score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank were read from the screen in MAME, not from the ROM. They have not been checked on a real board. Times are from stills taken every 3 seconds.
+- The messages in the score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier were read from the screen in MAME, not from the ROM. They have not been checked on a real board. Times are from stills taken every 3 seconds, or every half second for Task Force Harrier.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -2669,6 +2702,7 @@ Published, and not claimed here:
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
 - The rows of three score tables, but not the messages in them: Demolition Derby's by The History of How We Play ([14 May 2023](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/)), Zwackery's by [Arcade History](https://www.arcade-history.com/?n=zwackery-model-385&page=detail&id=3262), which also names Brian Colin and Emil S. Golen as designers, and Wiz Warz's by [Arcade History](https://www.arcade-history.com/?n=wiz-wars&page=detail&id=3462), which names Fred Darmstadt as designer. Screenshots of the tables of Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were already online.
 - Hardcore Gaming 101's [Break Thru page](https://www.hardcoregaming101.net/breakthru/) notes that the initials on the score screen might hint at who made the game. It gives no names and no message.
+- Task Force Harrier's score table, but not the message in it, is in a [MobyGames screenshot](https://www.mobygames.com/game/90340/task-force-harrier/screenshots/arcade/969601/) of 21 April 2019. mills5 published the hidden staff list in the same game's ending in December 2026.
 - mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and was first to publish World Stadium's newspaper message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)), with the two players the other way round from the pair this repo gives.
 - Wayder gave the steps for the face and the logo in The Return of Ishtar, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
 - SynaMax posted Blaster's four steps on [2 May 2026](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
@@ -2723,7 +2757,7 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
-Not found in the sources checked (limited search): the messages in the default high-score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank. The search was made in December 2026.
+Not found in the sources checked (limited search): the messages in the default high-score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier. The search was made in December 2026.
 
 Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials.
 
@@ -2759,7 +2793,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Combat: follow the steps in its section, with the sound on.
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - Solomon's Key: switch on, press nothing, and wait about 2 minutes 5 seconds for the BEST PLAYERS page.
-- Demolition Derby's score table, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm and Cyber Tank: switch on, press nothing, and wait for the high-score page. The time is in each section.
+- Demolition Derby's score table, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier: switch on, press nothing, and wait for the high-score page. The time is in each section.
 - Au, Tecmo Bowl, Exzisus, Final Blow, Kageki, Kuri Kinton, Liquid Kids, Racing Beat, Double Axle, Arabian Magic, Dino Rex and Ring Rage: follow the steps in each section.
 - City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
