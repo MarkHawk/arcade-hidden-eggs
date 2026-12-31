@@ -2813,7 +2813,7 @@ Read the first letters from top to bottom, then the second letters, then the thi
 
 **ZOUMICHAAN, MONKICHIDA, HANATAROOU**
 
-**In memory only, not on the page.** Kani Kani Club found that the list has 50 places. In MAME we saw only places 1 to 10 come up. We read the rest from the game's memory, without changing it. Read the same way, ten places at a time, they spell:
+**Places 11 to 50, read from memory.** Kani Kani Club lists 50 places, and ten more rows described below. In MAME we saw only places 1 to 10 come up. We don't know whether the game ever shows the rest. We read the rest from the game's memory, without changing it. Read the same way, ten places at a time, they spell:
 
 | Places | First letters | Second letters | Third letters |
 |---|---|---|---|
@@ -2821,6 +2821,8 @@ Read the first letters from top to bottom, then the second letters, then the thi
 | 21 to 30 | FLOPPYDISK | ICEMULATOR | TOKYOHOSOU |
 | 31 to 40 | LABORATORY | TECHNOCARD | ADVENTURED |
 | 41 to 50 | WAKAMESOUP | VIDEOGAMES | MAEDAAKIRA |
+
+Kani Kani Club also lists a separate bottom ten: `MIW`, `AKA`, `REK`, `UZA`, `CUM`, `HKE`, `AEC`, `NNH`, `YZA`, `OIN`. Read the same way, it spells MARUCHANYO, IKEZUKENZI, WAKAMECHAN. We took these rows from that page, then found the same ten in the game's memory in MAME, a little after place 50. We have not seen them on the screen. Interpretation: it is close to the message in [Thunder Dragon](#thunder-dragon-nmk--tecmo-1991), by the same maker.
 
 **What it says.** Interpretation: ZOUMICHAAN and HANATAROOU look like nicknames or given names stretched to ten letters, and MONKICHIDA may be "it's Monkichi". The words in memory are a mix: matsutake is a mushroom, nyoronyoro is a word for slithering, Tokyo hosou is "Tokyo broadcasting", and wakame soup is seaweed soup. Maeda Akira is a man's name. We don't know why they were chosen, and LIONELSDEI is not understood.
 
