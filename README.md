@@ -47,6 +47,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Sinistar (Williams)](#sinistar-williams-1982) | 1982 | Team names, or "Williams Electronics" | Previously known (Jeff Vavasour; Williams Arcade Classics CD) | earlier | – | real inputs in MAME | – |
 | [Domino Man (Bally Midway)](#domino-man-bally-midway-1982) | 1982 | Staff page | Previously known (Atari Compendium, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Zzyzzyxx / Brix (Cinematronics)](#zzyzzyxx--brix-cinematronics-1982) | 1982 | "MIKE K WAS HERE" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=eUjrbKqz_YQ) |
+| [Time Pilot, Atari set (Konami / Atari)](#time-pilot-atari-set-konami--atari-1982) | 1982 | ATARI and ARIMA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Track & Field / Hyper Olympic (Konami)](#track--field--hyper-olympic-konami-1983) | 1983 | ©KONAMI 1983 (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/konami-track-and-field.md#konamis-ownership-signature)) | Previously known (cmonkey, UKVAC, 2016) | earlier | – | real inputs in MAME | – |
 | [Change Lanes (Taito America)](#change-lanes-taito-america-1983) | 1983 | Picture over the initials SHID | ★ New egg (not found in the sources checked) (limited search) | 2026 | 43 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=dX088VApuns) |
 | [Blaster (Williams)](#blaster-williams-1983) | 1983 | Ownership screen | Previously known (SynaMax, May 2026) | earlier | – | real inputs in MAME | – |
@@ -95,6 +96,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=jrlrZjWwrks) |
 | [Express Raider (Data East)](#express-raider-data-east-1986) | 1986 | SANOMINORU, KITAHARAHA and NOGUCHIMAS spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Break Thru (Data East)](#break-thru-data-east-1986) | 1986 | AKINA, MIHO and ETUKO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Lode Runner IV (Irem)](#lode-runner-iv-irem-1986) | 1986 | A greeting from Mikami, "I made this game", spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Shadow Land / Youkai Douchuuki (Namco)](#shadow-land--youkai-douchuuki-namco-1987) | 1987 | "©1987 NAMCO" page (needs the cabinet's test switch) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=2VZnjjZMa08) |
@@ -103,6 +105,9 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Psychic 5 (NMK / Jaleco)](#psychic-5-nmk--jaleco-1987) | 1987 | Staff page | Previously known (The Cutting Room Floor, [Arcade History](https://www.arcade-history.com/game/2057/psychic-5)) | earlier | – | real inputs in MAME | – |
 | [Tecmo Bowl (Tecmo)](#tecmo-bowl-tecmo-1987) | 1987 | Players turn into cheerleaders on the FINAL page (two codes) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=j72Sbq5tiaM) |
 | [Exzisus (Taito)](#exzisus-taito-1987) | 1987 | "© TAITO CORPORATION 1987" at power-on (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked; text already listed from the ROM, The Cutting Room Floor) (limited search) | 2026 | 39 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=QUGOCoc1IVM) |
+| [Gondomania (Data East)](#gondomania-data-east-1987) | 1987 | AKINA, MIHO, ETUKO, REIKO, ASAMI and MARIA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Extermination, The Ninja Warriors, The NewZealand Story, Don Doko Don and Liquid Kids (Taito)](#kumagaya-bunsitu-in-five-taito-games-taito-198790) | 1987–90 | KUMAGAYA BUNSITU spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Heavy Barrel and Midnight Resistance (Data East)](#heavy-barrel-and-midnight-resistance-data-east-198789) | 1987–89 | A line with KARASHI and MENTAIKO (spicy cod roe) in it, spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Narc (Williams)](#narc-williams-1988) | 1988 | Design team credit | Previously known (TCRF) | earlier | – | real inputs in MAME; five logic chips missing from the ROM set, replaced with blanks | – |
 | [Atomic Robo-Kid (UPL)](#atomic-robo-kid-upl-1988) | 1988 | Programmer's message; COMMAND ENTRY page | Previously known (arcade-history, The Cutting Room Floor) | earlier | – | real inputs in MAME | – |
 | [Pro Yakyuu World Stadium (Namco)](#pro-yakyuu-world-stadium-namco-1988) | 1988 | "PROGRAMMED BY JUN AMANAI" | ★ New trigger (mills5 showed the message on screen on 6 November 2026 and reported that its button combination is broken) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=tUT7oxKnecw) |
@@ -116,15 +121,21 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=mur9IelQEy8) |
 | [Silk Worm (Tecmo)](#silk-worm-tecmo-1988) | 1988 | TECMO, twice, and HARIMOTO.Y spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Cyber Tank (Coreland)](#cyber-tank-coreland-1988) | 1988 | CORELAND TECHNOLO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [China Gate (Technos Japan)](#china-gate-technos-japan-1988) | 1988 | TULIP, MARCH and GONTA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
+| [Super Burger Time (Data East)](#super-burger-time-data-east-1990) | 1990 | OMAEWASEKA RASIKAKENA TUTIEIKEYO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Racing Beat (Taito)](#racing-beat-taito-1991) | 1991 | Three staff texts in the rear-view mirror | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uXMqaNB65Eo) |
 | [Double Axle (Taito)](#double-axle-taito-1991) | 1991 | A brick wall behind the Taito logo | ★ New egg (not found in the sources checked) (limited search) | 2026 | 35 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=9dBBZo6ZxLM) |
+| [Thunder Dragon (NMK / Tecmo)](#thunder-dragon-nmk--tecmo-1991) | 1991 | MARUCHANDAYO, IKEZUKENCHAN and WAKAMEKATSUO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Hacha Mecha Fighter (NMK)](#hacha-mecha-fighter-nmk-1991) | 1991 | ZOUMICHAAN, MONKICHIDA and HANATAROOU spelled out in the default high-score initials | Previously known ([Kani Kani Club, April 2026](https://kani.no.coocan.jp/hachamechafighter/hachamechafighter.htm)): a hidden message, no trigger. New research: the decoded words | – | – | shown by itself in MAME, no inputs | – |
+| [RoboCop 2 (Data East)](#robocop-2-data-east-1991) | 1991 | NOMURA, ISHIKAW, INOUE.T and MICHIHO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Arabian Magic (Taito)](#arabian-magic-taito-1992) | 1992 | A waving bear after the demo fights | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=kb7sZiQQgE0) |
 | [Dino Rex (Taito)](#dino-rex-taito-1992) | 1992 | "BYE-BYE TARABAR" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=ajmCdJRLEss) |
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
+| [GunNail (NMK / Tecmo)](#gunnail-nmk--tecmo-1993) | 1993 | SANCHAN MORIODA KARASHI and BAIRITSU SYSTEM TOUSAICHUU spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 
 Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 16 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
 
@@ -743,6 +754,40 @@ The game looks at the controls once each time it draws the title page, just afte
 *`zzyzzyxx` in MAME, from a recording of real inputs; nothing poked. Also run on `zzyzzyxx2` and `brix`. Controls: with any one of the four inputs missing, the normal line shows. In MAME only, not tried on a real board.*
 
 Video: [Zzyzzyxx on YouTube](https://www.youtube.com/watch?v=eUjrbKqz_YQ)
+
+## Time Pilot, Atari set (Konami / Atari, 1982)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The initials on the Atari version's SCORE RANKING TABLE spell this:
+
+**ATARI, ARIMA**
+
+**How to read it:** read the first letters from top to bottom, then the last letters. All 10 letters are used. The middle character of every row is a full stop.
+
+All the rows, in order: `A.A`, `T.R`, `A.I`, `R.M`, `I.A`.
+
+ATARI is the company that sold this version, and its name is also printed on the page. Interpretation: ARIMA is a Japanese surname, perhaps someone who worked on the game. Who that was is not known.
+
+The Konami and Centuri versions have other initials, which read straight across: KONAMI, then OOYA, and CENTURI, then ASA. Those are in plain view, so they are not counted.
+
+<img src="docs/img/timeplta-arima.gif" width="720" alt="The Atari version of Time Pilot's SCORE RANKING TABLE with two columns of initials lighting up one letter at a time, while ATARI and ARIMA are written out beside it">
+
+*`timeplta` in MAME, its own SCORE RANKING TABLE; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/timeplta-arima.png" width="360" alt="The Atari version of Time Pilot's title page as the game shows it, with five scores from A.A with 10000 to I.A with 4300">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 9 seconds after switch-on. A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 5 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** `timeplta` only. `timeplt`, `timepltc` and the bootlegs `spaceplt` and `spaceplta` have other initials. Seen in MAME only, not on a real board.
 
 ## Track & Field / Hyper Olympic (Konami, 1983)
 
@@ -1768,7 +1813,7 @@ The three columns of initials on the high-score page the game starts with spell 
 
 All the rows, in order: `AME`, `KIT`, `IHU`, `NOK`, `A O`.
 
-AKINA, MIHO and ETUKO are Japanese women's names. Who they were is not known.
+AKINA, MIHO and ETUKO are Japanese women's names. Who they were is not known. The same five rows are in the table of [Gondomania](#gondomania-data-east-1987), made by the same company a year later, with three more names.
 
 <img src="docs/img/brkthru-names.gif" width="720" alt="Break Thru's BEST 5 PLAYERS page with the three columns of initials lighting up one letter at a time, while AKINA, MIHO and ETUKO are written out beside it">
 
@@ -1781,6 +1826,40 @@ AKINA, MIHO and ETUKO are Japanese women's names. Who they were is not known.
 **Where to see it:** switch on and wait. In MAME the page comes up about 6 seconds after switch-on (9 in `brkthruj` and `forcebrk`). A new high score pushes the lines down and breaks the message.
 
 **Sets checked:** all five show the same table: `brkthru`, `brkthruu`, `brkthruj`, `brkthrut` and the bootleg `forcebrk`. Seen in MAME only, not on a real board. The ROM was not read.
+
+## Lode Runner IV (Irem, 1986)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The initials on the PAIR GAME BEST 20 PLAYERS page spell a greeting in Japanese:
+
+**WATASHI N NAMAE WA MIKAMI TO IIMASU. KONO GAME O TSUKURIMASHITA. YOROSHIK**
+
+**How to read it:** take places 1 to 10 first. Read the first letters from top to bottom, then the second letters, then the third. Then do the same with places 11 to 20. All 60 letters are used. The word spaces and full stops are ours.
+
+All the rows, in order. Places 1 to 10: `WMI`, `AAT`, `TEO`, `AWI`, `SAI`, `HMM`, `IIA`, `NKS`, `NAU`, `AMK`. Places 11 to 20: `OUT`, `NKA`, `OUY`, `GRO`, `AIR`, `MMO`, `EAS`, `OSH`, `THI`, `SIK`.
+
+**What it says.** Our translation: "My name is Mikami. I made this game. Pleased to meet you." Interpretation: YOROSHIK is YOROSHIKU with the last letter cut off, because the table is full. Who Mikami is on this game is not proved.
+
+**Only this table is new here.** The single-player table, BEST 20 PLAYERS, has another message, read the same way. [Kino](https://mycophobia.org/kino_irem/) published that one first, and it is not claimed here.
+
+<img src="docs/img/ldrun4-mikami.gif" width="720" alt="Lode Runner IV's PAIR GAME BEST 20 PLAYERS page with the initials lighting up one letter at a time, while the Japanese greeting from Mikami is written out beside it">
+
+*`ldrun4` in MAME, its own PAIR GAME page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/ldrun4-mikami.png" width="360" alt="Lode Runner IV's PAIR GAME BEST 20 PLAYERS page as the game shows it, with twenty scores from WMI with 89920 to SIK with 18680">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 2 minutes 15 seconds after switch-on, and only for a few seconds. The single-player page comes first. A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 20 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** `ldrun4`, the only one in MAME. Seen in MAME only, not on a real board.
 
 ## Mutant Night (UPL, 1987)
 
@@ -1978,6 +2057,108 @@ Limited search: see [the sources checked](#prior-art-and-sources-checked). The C
 *`exzisus` in MAME, from a recording of real inputs; nothing poked. The GIF shows the notice with the line, then the ordinary title screen that follows. Control: the same power-on without Up shows the plain notice and no line. In MAME only, not tried on a real board.*
 
 Video: [Exzisus on YouTube](https://www.youtube.com/watch?v=QUGOCoc1IVM) (silent)
+
+## Gondomania (Data East, 1987)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The initials under the title spell six names:
+
+**AKINA, MIHO, ETUKO, REIKO, ASAMI, MARIA**
+
+**How to read it:** take places 1 to 5 first. Read the first letters from top to bottom, then the second letters, then the third. Then do the same with places 6 to 10. The second letter of place 5 is a space. All 29 letters are used.
+
+All the rows, in order: `AME`, `KIT`, `IHU`, `NOK`, `A O`, `RAM`, `ESA`, `IAR`, `KMI`, `OIA`.
+
+They are given names, all used for women in Japan. Who they were is not known.
+
+The first three, AKINA, MIHO and ETUKO, are also in the table of [Break Thru](#break-thru-data-east-1986), made by the same company a year earlier. The five rows are the same in both games. Interpretation: the table was carried over and three more names were added.
+
+<img src="docs/img/gondo-names.gif" width="720" alt="Gondomania's title page with the initials of its BEST 10 PLAYERS lighting up one letter at a time, while AKINA, MIHO, ETUKO, REIKO, ASAMI and MARIA are written out beside it">
+
+*`gondo` in MAME, its own title page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/gondo-names.png" width="360" alt="Gondomania's title page as the game shows it, with ten scores from AME with 20000 to OIA with 4000">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 3 seconds after switch-on. A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 10 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all three show the same names: `gondo`, `gondou` and `makyosen`. Seen in MAME only, not on a real board.
+
+## KUMAGAYA BUNSITU in five Taito games (Taito, 1987–90)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+Extermination (1987), The NewZealand Story (1988), Don Doko Don (1989) and Liquid Kids (1990) all start with the same five names on the BEST 5 page. They spell the words below. The Ninja Warriors (1987) has them too, inside a longer list:
+
+**KUMAGAYA BUNSITU**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, then the third. All 15 letters are used. In The Ninja Warriors, read the third letters of places 31 to 47 on the BEST 50 PLAYERS page. They spell KUMAGAYA BUNSHITSU, the same words in another spelling.
+
+All the rows, in order: `KAN`, `UYS`, `MAI`, `ABT`, `GUU`. The scores and rounds can differ between the games.
+
+The Ninja Warriors, places 31 to 47: `B.K`, `A.U`, `S.M`, `S.A`, `UMG`, `VIA`, `ARY`, `ORA`, `PIB`, `CAU`, `DON`, `CNS`, `COH`, `CHI`, `CRT`, `CRS`, `TUU`. We found no message in the other letters, or in the other 33 places.
+
+**What it says.** Our translation: "Kumagaya branch office". BUNSITU and BUNSHITSU are two ways to write the same Japanese word in our letters. Kumagaya is a city north of Tokyo. Interpretation: it is the Taito office where these games were made.
+
+**Not the same thing:** Liquid Kids also has two hidden pages after GAME OVER, one of them COPYRIGHT BY KUMAGAYA LABO. Those need buttons, so they are an egg, with [a section of their own](#liquid-kids-taito-1990). [Ben Bero Beh](#ben-bero-beh-taito-1984) names a KUMAGAYA TSC.
+
+<img src="docs/img/kumagaya-bunsitu.gif" width="720" alt="Don Doko Don's BEST 5 page with the three columns of initials lighting up one letter at a time, while KUMAGAYA BUNSITU is written out beside it">
+
+*`dondokod` in MAME, its own BEST 5 page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/kumagaya-bunsitu.png" width="720" alt="The BEST 5 pages of Extermination, The NewZealand Story, Don Doko Don and Liquid Kids, all with KAN, UYS, MAI, ABT and GUU">
+
+*The page in the first four games with nothing added. Top: `extrmatn` and `tnzsuo`. Bottom: `dondokod` and `liquidk`. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up after about 9 seconds in Extermination (2 minutes 18 seconds in `extrmatnj`), 33 seconds in The NewZealand Story (42 in the Japanese sets, 60 in the prototype), 48 seconds in Don Doko Don (57 in `dondokodj`, 54 in `dondokodu`), 81 seconds in Liquid Kids (90 in `liquidku`), and 99 seconds in The Ninja Warriors (90 in `ninjawu`, 105 in `ninjawj`). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** in the first four games the list in memory has 5 places, and the page shows all of them. In The Ninja Warriors all 50 places scroll past. The memory was only read.
+
+**Sets checked:** all 17 sets of the first four games show the same names: `extrmatn`, `extrmatnj`, `extrmatnu`, `extrmatnur`; `tnzs`, `tnzsj`, `tnzsjo`, `tnzso`, `tnzsoa`, `tnzsop`, `tnzsuo`; `dondokod`, `dondokodj`, `dondokodu`; `liquidk`, `liquidku`, `mizubaku`. The Ninja Warriors: every place was seen on the page of `ninjaw`. `ninjaw1`, `ninjawj` and `ninjawu` show the page too, and have the same list in memory. Seen in MAME only, not on a real board.
+
+## Heavy Barrel and Midnight Resistance (Data East, 1987–89)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+Heavy Barrel (1987) and Midnight Resistance (1989) start with the same ten names on the BEST PLAYERS page. They spell this:
+
+**KAKARASHIMENENTAIKO& BATUTENESU**
+
+**How to read it:** read the second letters from top to bottom, then the third letters, then the first. That order is ours: it is the one that makes words. All 30 characters are used.
+
+All the rows, in order: `BKE`, `AAN`, `TKE`, `UAN`, `TRT`, `EAA`, `NSI`, `EHK`, `SIO`, `UM&`.
+
+**What it says.** Interpretation: KARASHI and MENTAIKO are in it. Karashi mentaiko is spicy cod roe, a speciality of Fukuoka in the south of Japan. The rest is not understood: the extra KA at the start, the extra EN in the middle, and BATUTENESU.
+
+<img src="docs/img/hbarrel-mentaiko.gif" width="720" alt="Heavy Barrel's BEST PLAYERS page with the three columns of initials lighting up one letter at a time, while KAKARASHIM, ENENTAIKO& and BATUTENESU are written out beside it">
+
+*`hbarrel` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/hbarrel-mentaiko.png" width="720" alt="The BEST PLAYERS pages of Heavy Barrel and Midnight Resistance side by side, with the same ten names and scores from BKE with 100000 to UM& with 17800">
+
+*The page in both games with nothing added. Left: `hbarrel`. Right: `midres`. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page is up about 3 seconds after switch-on in Heavy Barrel, and comes up after about 45 seconds in Midnight Resistance. A new high score pushes the lines down and breaks the message.
+
+**The whole table:** in both games the list in the game's memory has 10 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all nine show the same names: `hbarrel`, `hbarrelu`, `hbarrelua`; `midres`, `midres2`, `midresj`, `midresu` and the bootlegs `midresb` and `midresbj`. Seen in MAME only, not on a real board.
 
 ## Atomic Robo-Kid (UPL, 1988)
 
@@ -2284,6 +2465,38 @@ The message stops at TECHNOLO. The maker was Coreland Technology. Places 1 to 8 
 
 **Sets checked:** `cybertnk`, the only set in MAME. Seen in MAME only, not on a real board. The ROM was not read.
 
+## China Gate (Technos Japan, 1988)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The initials on the BEST 5 PLAYERS page spell this:
+
+**TULIP, MARCH, GONTA**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, then the third. All 15 letters are used.
+
+All the rows, in order: `TMG`, `UAO`, `LRN`, `ICT`, `PHA`.
+
+TULIP and MARCH are English words. GONTA is a Japanese nickname, and can also mean a naughty child. Interpretation: all three may be nicknames of the people who made the game. Nothing on the page says so.
+
+<img src="docs/img/chinagat-tulip.gif" width="720" alt="China Gate's BEST 5 PLAYERS page with the three columns of initials lighting up one letter at a time, while TULIP, MARCH and GONTA are written out beside it">
+
+*`chinagat` in MAME, its own BEST 5 PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/chinagat-tulip.png" width="360" alt="China Gate's BEST 5 PLAYERS page as the game shows it, with five scores from TMG with 30000 to PHA with 4000">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 60 seconds after switch-on (66 in the other three sets). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 5 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all four show the same names: `chinagat`, `saiyugou` and the bootlegs `saiyugoub1` and `saiyugoub2`. Seen in MAME only, not on a real board.
+
 ## All American Football (Leland, 1989)
 
 **★ New find: free play at switch-on (start-up bug, player-triggered) (limited search):**
@@ -2336,7 +2549,7 @@ The five columns of names on the game's own high-score page spell this:
 
 All the rows, in order: `MSNTA`, `AAOAN`, `SZRRA`, `UAIAG`, `OESCO`, `SSUHK`, `AAKAU`, `NNENN`.
 
-The names are characters from Sazae-san, a long-running Japanese family comic and cartoon: Masuo, Sazae, Norisuke, Tara-chan and Anago. The -san, -chan and -kun on the end are Japanese forms of address.
+The names are characters from Sazae-san, a long-running Japanese family comic and cartoon: Masuo, Sazae, Norisuke, Tara-chan and Anago. The -san, -chan and -kun on the end are Japanese forms of address. Two more names that may be from the same comic, WAKAME and KATSUO, are in the table of [Thunder Dragon](#thunder-dragon-nmk--tecmo-1991).
 
 <img src="docs/img/tharrier-names.gif" width="720" alt="Task Force Harrier's high-score page with the five columns of names lighting up one letter at a time, while MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN are written out beside it">
 
@@ -2407,11 +2620,45 @@ The second reads:
 
 **Sets.** Run: `liquidk`. Code matches, not run: `liquidku` and `mizubaku`.
 
+**Not the same thing:** the game's default score table spells KUMAGAYA BUNSITU, with no trigger. That is [a separate find](#kumagaya-bunsitu-in-five-taito-games-taito-198790).
+
 <img src="docs/img/liquidk-gameover.gif" width="720" alt="Two runs of Liquid Kids side by side after GAME OVER: on the left COPYRIGHT BY KUMAGAYA LABO, then SPECIAL THANKS TO GAMERS ASSOCIATION AND HIROSAKI SHUTOKEIKAKU; on the right only the Taito logo">
 
 *`liquidk` in MAME, from recordings of real inputs; nothing poked. Left: the two buttons pressed together twice. Right: the control, pressed once, which shows neither page. In MAME only, not tried on a real board.*
 
 Video: [Liquid Kids on YouTube](https://www.youtube.com/watch?v=uCMU9nJhRu8)
+
+## Super Burger Time (Data East, 1990)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The three columns of initials on the BEST PLAYERS page spell this:
+
+**OMAEWASEKA, RASIKAKENA, TUTIEIKEYO**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, then the third. Run the three together. All 30 letters are used.
+
+All the rows, in order: `ORT`, `MAU`, `AST`, `EII`, `WKE`, `AAI`, `SKK`, `EEE`, `KNY`, `AAO`.
+
+**What it says.** Interpretation: run together, it splits into OMAE WA SEKARASIKA KEN ATUTI E IKE YO, a sentence in the dialect of Kyushu, in the south of Japan. In that reading SEKARASIKA is "annoying", KEN is "because" and ATUTI is atchi, "over there". Our translation: "You're annoying, so go away!" No speaker of the dialect has checked it.
+
+<img src="docs/img/supbtime-omae.gif" width="720" alt="Super Burger Time's BEST PLAYERS page with the three columns of initials lighting up one letter at a time, while OMAEWASEKA, RASIKAKENA and TUTIEIKEYO are written out beside it">
+
+*`supbtime` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/supbtime-omae.png" width="360" alt="Super Burger Time's BEST PLAYERS page as the game shows it, with ten scores from ORT with 100000 to AAO with 17800">
+
+*The same page with nothing added. The game itself draws the first line over the headings. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 15 seconds after switch-on (21 in `supbtimej`). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 10 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all three show the same names: `supbtime`, `supbtimea` and `supbtimej`. Seen in MAME only, not on a real board.
 
 ## Racing Beat (Taito, 1991)
 
@@ -2514,6 +2761,105 @@ In `dblaxle`, `$ADBA` to `$ADDC` draws the wall. The same picture data is used i
 
 **Sets.** Run: `dblaxle`. Code matches, not run: `dblaxleua`, `dblaxleul` and `pwheelsj`. Not run or read, because ROMs were missing: `dblaxleu`.
 
+## Thunder Dragon (NMK / Tecmo, 1991)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The first three letters of the names on THE BEST PLAYERS page spell this:
+
+**MARUCHANDAYO, IKEZUKENCHAN, WAKAMEKATSUO**
+
+**How to read it:** read the first letters from top to bottom, then the second letters, then the third. That uses 36 letters. The names are longer than that, and the letters after the third are not part of it.
+
+All the rows, in order: `MIWINTER`, `AKARINGO`, `REKINDLE`, `UZAZAZA`, `CUMBRIA?`, `HKENJI`, `AEKOTO`, `NNA+&YJJ`, `DCTIMER`, `AHSU@:`, `YAUHITSU`, `ONO`.
+
+**What it says.** Interpretation:
+
+- MARUCHAN DAYO is "it's Maru-chan". Maru-chan is a nickname, and we don't know whose.
+- IKEZU KENCHAN is "mean Ken-chan", if IKEZU is the western Japanese word for spiteful.
+- WAKAME and KATSUO may be the younger sister and brother in Sazae-san, the long-running Japanese family comic. Both words are also food: seaweed and bonito. [Task Force Harrier](#task-force-harrier-upl-1989), of 1989, has five names from the same comic in its table.
+
+The rest of each name, such as WINTER and CUMBRIA, is not understood.
+
+<img src="docs/img/tdragon-names.gif" width="720" alt="Thunder Dragon's THE BEST PLAYERS page with the first three letters of the twelve names lighting up one at a time, while MARUCHANDAYO, IKEZUKENCHAN and WAKAMEKATSUO are written out beside it">
+
+*`tdragon` in MAME, its own THE BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/tdragon-names.png" width="360" alt="Thunder Dragon's THE BEST PLAYERS page as the game shows it, with twelve scores from MIWINTER with 3210 to ONO with 6">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 12 seconds after switch-on (6 in `tdragonb2`). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 12 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** `tdragon`, `tdragon1` and the bootlegs `tdragonb2` and `tdragonb3` show the same names. The bootleg `tdragonb` has the same list in memory, but its page did not come up in 4 minutes. Seen in MAME only, not on a real board.
+
+## Hacha Mecha Fighter (NMK, 1991)
+
+**Previously known (Kani Kani Club, April 2026):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+[Kani Kani Club](https://kani.no.coocan.jp/hachamechafighter/hachamechafighter.htm) published the rows of this game's score table first, and says that they read downwards. It does not say what they spell. **New research:** the decoded words.
+
+The ten rows on THE BEST 10 PLAYERS page, in order: `ZMH`, `OOA`, `UNN`, `MKA`, `IIT`, `CCA`, `HHR`, `AIO`, `ADO`, `NAU`.
+
+Read the first letters from top to bottom, then the second letters, then the third:
+
+**ZOUMICHAAN, MONKICHIDA, HANATAROOU**
+
+**In memory only, not on the page.** Kani Kani Club found that the list has 50 places. In MAME we saw only places 1 to 10 come up. We read the rest from the game's memory, without changing it. Read the same way, ten places at a time, they spell:
+
+| Places | First letters | Second letters | Third letters |
+|---|---|---|---|
+| 11 to 20 | LIONELSDEI | MATSUTAAKE | NYORONYORO |
+| 21 to 30 | FLOPPYDISK | ICEMULATOR | TOKYOHOSOU |
+| 31 to 40 | LABORATORY | TECHNOCARD | ADVENTURED |
+| 41 to 50 | WAKAMESOUP | VIDEOGAMES | MAEDAAKIRA |
+
+**What it says.** Interpretation: ZOUMICHAAN and HANATAROOU look like nicknames or given names stretched to ten letters, and MONKICHIDA may be "it's Monkichi". The words in memory are a mix: matsutake is a mushroom, nyoronyoro is a word for slithering, Tokyo hosou is "Tokyo broadcasting", and wakame soup is seaweed soup. Maeda Akira is a man's name. We don't know why they were chosen, and LIONELSDEI is not understood.
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 36 seconds after switch-on.
+
+**Sets checked:** `hachamf`, `hachamfa` and the bootleg `hachamfb` show the page. The location test `hachamfp` has the same list in memory, but its page did not come up in 4 minutes. Not checked: the bootleg `hachamfb2`, because our copy is incomplete. Seen in MAME only, not on a real board.
+
+## RoboCop 2 (Data East, 1991)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+The initials on THE BEST LAW ENFORCERS page spell this:
+
+**NOMURAA, ISHIKAW, INOUE.T &MICHIHO!**
+
+**How to read it:** take places 1 to 7 first. Read the first letters from top to bottom, then the second letters, then the third. Then read places 8 to 10 straight across. All 30 characters are used.
+
+All the rows, in order: `NII`, `OSN`, `MHO`, `UIU`, `RKE`, `AA.`, `AWT`, `&MI`, `CHI`, `HO!`.
+
+**What it says.** Interpretation: NOMURA, ISHIKAWA and INOUE are Japanese surnames, and MICHIHO is a given name. The columns are seven letters long, so ISHIKAWA loses its last A. The spare A after NOMURA and the T after INOUE may be initials. They may be people who made the game, but we have not matched them to a staff list.
+
+<img src="docs/img/robocop2-names.gif" width="720" alt="RoboCop 2's THE BEST LAW ENFORCERS page with the initials lighting up one letter at a time, while NOMURAA, ISHIKAW, INOUE.T and &MICHIHO! are written out beside it">
+
+*`robocop2` in MAME, its own THE BEST LAW ENFORCERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/robocop2-names.png" width="360" alt="RoboCop 2's THE BEST LAW ENFORCERS page as the game shows it, with ten scores from NII with 10000 to HO! with 1000">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 30 seconds after switch-on (33 in the other three sets). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the list in the game's memory has 10 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all four show the same names: `robocop2`, `robocop2j`, `robocop2u` and `robocop2ua`. Seen in MAME only, not on a real board.
+
 ## Arabian Magic (Taito, 1992)
 
 **★ New egg (not found in the sources checked) (limited search):**
@@ -2598,6 +2944,40 @@ A fifth press cancels it. In a real match the check never runs.
 
 *`ringrage` in MAME, from recordings of real inputs; nothing poked. Left: four presses. Right: the control, three presses, and the ring stays still. In MAME only, not tried on a real board.*
 
+## GunNail (NMK / Tecmo, 1993)
+
+**★ New hidden message (no trigger) (limited search):**
+
+Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked). Screenshots or lists of this table may already be online. Only the reading is new.
+
+Two lists of initials share one page, TOTAL HIGH SCORES and STAGE HIGH SCORES. They spell this:
+
+**SANCHAN, MORIODA, KARASHI / BAIRITSU SYSTEM TOUSAICHUU**
+
+**How to read it:** in the top list, read the first letters from top to bottom, then the second letters, then the third. Then do the same in the bottom list. All 45 letters are used.
+
+All the rows, in order. TOTAL HIGH SCORES: `SMK`, `AOA`, `NRR`, `CIA`, `HOS`, `ADH`, `NAI`. STAGE HIGH SCORES: `BSU`, `AYS`, `ISA`, `RTI`, `IEC`, `TMH`, `STU`, `UOU`.
+
+**What it says.** Our translation of the bottom list: "multiplier system on board", worded like a line in an advert. Interpretation: it is about the scoring.
+
+The top list is not understood. SANCHAN looks like a nickname and KARASHI is the word for mustard, but we can't explain MORIODA or how the three go together.
+
+<img src="docs/img/gunnail-system.gif" width="720" alt="GunNail's high-score page with the initials of both lists lighting up one letter at a time, while SANCHAN, MORIODA, KARASHI, BAIRITSU, SYSTEM and TOUSAICHUU are written out beside it">
+
+*`gunnailb` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+<img src="docs/img/gunnail-system.png" width="360" alt="GunNail's high-score page as the game shows it, with seven total scores from SMK with 1964 to NAI with 3, and eight stage scores of 100000 from BSU to UOU">
+
+*The same page with nothing added. There is no control run, because there is no trigger.*
+
+**Where to see it:** switch on and wait. In MAME the page comes up about 54 seconds after switch-on (48 in `gunnailp`). A new high score pushes the lines down and breaks the message.
+
+**The whole table:** the two lists in the game's memory have 7 and 8 places, and the page shows all of them. Nothing else is hidden below. The memory was only read.
+
+**Sets checked:** all three show the same names: `gunnail`, the location test `gunnailp` and the bootleg `gunnailb`. MAME dates the first 1993 and the other two 1992. Seen in MAME only, not on a real board.
+
 ## Also seen, not counted
 
 The Domino Man and Rampage items were found in the same Bally Midway games. All were run in MAME with real inputs. None is counted as an egg.
@@ -2675,6 +3055,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - Tecmo Bowl's two codes were not run in the prototype. The end of Racing Beat's text 1 is from the program, not from the screen.
 - Solomon's Key's initials were read from the ROM and seen on the page of both sets in MAME. They have not been checked on a real board.
 - The messages in the score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier were read from the screen in MAME, not from the ROM. They have not been checked on a real board. Times are from stills taken every 3 seconds, or every half second for Task Force Harrier.
+- The messages in the score tables of the Atari set of Time Pilot, Lode Runner IV, Gondomania, Extermination, The NewZealand Story, Don Doko Don, Liquid Kids, The Ninja Warriors, Heavy Barrel, Midnight Resistance, China Gate, Super Burger Time, Thunder Dragon, Hacha Mecha Fighter, RoboCop 2 and GunNail were read from the screen in MAME, and the whole lists from the game's memory while it ran. Nothing was poked, and the program was not followed. They have not been checked on a real board. Times are from stills taken every 3 seconds. Every meaning given is our own interpretation.
 - The Three Stooges and Eliminator have a table row only, no section.
 - The Taito and Bagman entries were proved with recordings or scripted inputs in MAME, not by hand on a cabinet. Where an
   input could not come from MAME's own controls (Straight Flush's serve button, N.Y. Captor's gun positions) it was
@@ -2794,6 +3175,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Cyberball: switch on, press nothing, and wait about 5 seconds for the team score page.
 - Solomon's Key: switch on, press nothing, and wait about 2 minutes 5 seconds for the BEST PLAYERS page.
 - Demolition Derby's score table, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier: switch on, press nothing, and wait for the high-score page. The time is in each section.
+- Time Pilot (Atari set), Lode Runner IV's PAIR GAME page, Gondomania, the five Taito games with KUMAGAYA BUNSITU, Heavy Barrel, Midnight Resistance, China Gate, Super Burger Time, Thunder Dragon, Hacha Mecha Fighter, RoboCop 2 and GunNail: the same. The time is in each section.
 - Au, Tecmo Bowl, Exzisus, Final Blow, Kageki, Kuri Kinton, Liquid Kids, Racing Beat, Double Axle, Arabian Magic, Dino Rex and Ring Rage: follow the steps in each section.
 - City Connection, Valtric, Psychic 5, P-47 and Legend of Makai: follow the steps in each section.
 - XX Mission, Rootin' Tootin', Mutant Night, Ninja-Kid II, Atomic Robo-Kid, The Return of Ishtar, Shadow Land, Quester and World Stadium: follow the steps in each section.
