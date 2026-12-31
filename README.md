@@ -1,8 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–92 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 16 hidden messages that need no trigger, two of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–93 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 27 hidden messages that need no trigger, three of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 55 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 14 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 65 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 24 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -137,7 +137,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Ring Rage (Taito)](#ring-rage-taito-1992) | 1992 | The demo ring shakes | ★ New egg (not found in the sources checked) (limited search) | 2026 | 34 | real inputs in MAME | – |
 | [GunNail (NMK / Tecmo)](#gunnail-nmk--tecmo-1993) | 1993 | SANCHAN MORIODA KARASHI and BAIRITSU SYSTEM TOUSAICHUU spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 
-Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 16 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
+Trigger found means the earliest published trigger found in the sources checked. Years since release is the difference between the year of release and the year of the new finding, not a claim that nobody knew the egg in between. A dash is used for previously known findings, for the operator screen, for the 27 hidden messages, which have no trigger, for Turbo Tag, which was never released, and for Au, which MAME lists only as a location test.
 
 Real inputs in MAME means the game was played with control inputs, whether scripted or recorded, without changing the game state to make the egg appear. The table notes inputs written into recordings by script and entries read from the ROM only. None has been confirmed on real hardware. See [Candidates](#candidates) for eggs seen only with a memory poke.
 
