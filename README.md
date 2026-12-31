@@ -3084,6 +3084,13 @@ Published, and not claimed here:
 - The rows of three score tables, but not the messages in them: Demolition Derby's by The History of How We Play ([14 May 2023](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/)), Zwackery's by [Arcade History](https://www.arcade-history.com/?n=zwackery-model-385&page=detail&id=3262), which also names Brian Colin and Emil S. Golen as designers, and Wiz Warz's by [Arcade History](https://www.arcade-history.com/?n=wiz-wars&page=detail&id=3462), which names Fred Darmstadt as designer. Screenshots of the tables of Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were already online.
 - Hardcore Gaming 101's [Break Thru page](https://www.hardcoregaming101.net/breakthru/) notes that the initials on the score screen might hint at who made the game. It gives no names and no message.
 - Task Force Harrier's score table, but not the message in it, is in a [MobyGames screenshot](https://www.mobygames.com/game/90340/task-force-harrier/screenshots/arcade/969601/) of 21 April 2019. mills5 published the hidden staff list in the same game's ending in December 2026.
+- More messages in default high-score tables were already published by others, before we looked. None is claimed here:
+  - The Battle Road, Lode Runner, Lode Runner II and Traverse USA, and the single-player table of Lode Runner IV: [Kino](https://mycophobia.org/kino_irem/).
+  - Sky Smasher: a [Japanese games wiki](https://w.atwiki.jp/gcmatome/pages/6849.html), 2018.
+  - Riddle of Pythagoras: the [Game Developer Research Institute](https://gdri.smspower.org/wiki/index.php/Exa_Planning_(credits)), 2022.
+  - Columns and Columns II: [Sega Retro](https://segaretro.org/Columns/Production_credits).
+  - Puzznic: onmode-ky, in the [AtariAge forum](https://forums.atariage.com/topic/189389-2011-taitospace-invaders-plug-n-play-anyone-try-it/), 2011.
+- Hacha Mecha Fighter's rows, and that they read downwards, are on [Kani Kani Club](https://kani.no.coocan.jp/hachamechafighter/hachamechafighter.htm) (April 2026). It does not say what they spell.
 - mills5 published Demolition Derby's steps for the main version ([11 October 2026](https://bsky.app/profile/mills5.bsky.social/post/3mxlzmya5fc2o)), showed World Stadium's JUN AMANAI message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxvh52fk2n)) and was first to publish World Stadium's newspaper message ([6 November 2026](https://bsky.app/profile/mills5.bsky.social/post/3mzmxsvqes22n)), with the two players the other way round from the pair this repo gives.
 - Wayder gave the steps for the face and the logo in The Return of Ishtar, in [a note dated 27 June 2026](https://wayder.blog.fc2.com/blog-entry-3122.html).
 - SynaMax posted Blaster's four steps on [2 May 2026](https://forums.arcade-museum.com/threads/new-documentary-coming-soon.562941/).
@@ -3139,6 +3146,8 @@ Not found in the sources checked (limited search): Clay Pigeon's censored makers
 Not found in the sources checked (limited search): P-47's staff page, and a trigger for either Valtric message. The search was made in December 2026.
 
 Not found in the sources checked (limited search): the messages in the default high-score tables of Demolition Derby, Zwackery, Wiz Warz, Bomb Jack, Ping-Pong King, Express Raider, Break Thru, Silk Worm, Cyber Tank and Task Force Harrier. The search was made in December 2026.
+
+Not found in the sources checked (limited search): the messages in the default high-score tables of the Atari set of Time Pilot, Lode Runner IV's PAIR GAME page, Gondomania, the five Taito games with KUMAGAYA BUNSITU, Heavy Barrel and Midnight Resistance, China Gate, Super Burger Time, Thunder Dragon, RoboCop 2 and GunNail, and what Hacha Mecha Fighter's rows spell. The search was made in December 2026. Screenshots or lists of these tables may already be online. Only the readings are new.
 
 Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials.
 
