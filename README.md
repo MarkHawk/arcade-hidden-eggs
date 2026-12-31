@@ -2124,7 +2124,7 @@ The Ninja Warriors, places 31 to 47: `B.K`, `A.U`, `S.M`, `S.A`, `UMG`, `VIA`, `
 
 **Where to see it:** switch on and wait. In MAME the page comes up after about 9 seconds in Extermination (2 minutes 18 seconds in `extrmatnj`), 33 seconds in The NewZealand Story (42 in the Japanese sets, 60 in the prototype), 48 seconds in Don Doko Don (57 in `dondokodj`, 54 in `dondokodu`), 81 seconds in Liquid Kids (90 in `liquidku`), and 99 seconds in The Ninja Warriors (90 in `ninjawu`, 105 in `ninjawj`). A new high score pushes the lines down and breaks the message.
 
-**The whole table:** in the first four games the list in memory has 5 places, and the page shows all of them. In The Ninja Warriors all 50 places scroll past. The memory was only read.
+**The whole table:** in the first four games the list in memory has 5 places, and the page shows all of them. In The Ninja Warriors places 1 to 50 scroll past, but the list in memory has 102. Places 51 to 102 are in memory only: we did not see them on the page, and they are not part of the find. Places 91 to 102 are names of processor instructions, such as `ADD`, `JMP` and `NOP`. The memory was only read.
 
 **Sets checked:** all 17 sets of the first four games show the same names: `extrmatn`, `extrmatnj`, `extrmatnu`, `extrmatnur`; `tnzs`, `tnzsj`, `tnzsjo`, `tnzso`, `tnzsoa`, `tnzsop`, `tnzsuo`; `dondokod`, `dondokodj`, `dondokodu`; `liquidk`, `liquidku`, `mizubaku`. The Ninja Warriors: every place was seen on the page of `ninjaw`. `ninjaw1`, `ninjawj` and `ninjawu` show the page too, and have the same list in memory. Seen in MAME only, not on a real board.
 
