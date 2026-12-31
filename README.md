@@ -3019,6 +3019,9 @@ The next items are from Jaleco's games, run in MAME with real inputs. They are t
 | Two Tigers | DESIGNED BY ARCADE ENGINEERING INC FTL FLA |
 | Solar Fox | DESIGNED BY ARCADE ENGINEERING |
 | Turbo Tag | TURBO TAG BY, then six sets of initials |
+| FixEight (`fixeight` and the Korean bootleg `fixeightbl`) | KANEKO SAN HA CHIYAHOYA SARETAI |
+| Bad Dudes vs. Dragonninja | I AM A BOY EN AME FURU HI WA TENKI, in places 3 to 11 |
+| Cotton | BIG COTTON PANTSU |
 
 ## Candidates
 
