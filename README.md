@@ -126,7 +126,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [China Gate (Technos Japan)](#china-gate-technos-japan-1988) | 1988 | TULIP, MARCH and GONTA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=Lu9qX79XMfQ) |
-| [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | – |
+| [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration, on a level we found no way to reach in ordinary play, and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
 | [Super Burger Time (Data East)](#super-burger-time-data-east-1990) | 1990 | OMAEWASEKA RASIKAKENA TUTIEIKEYO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
@@ -2596,7 +2596,7 @@ In the ROM since 1989; first trigger found in the sources checked: 2026.
 
 Limited search: see [the sources checked](#prior-art-and-sources-checked).
 
-With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code bring up a special demonstration, extra objects on the title scene and one last object. Two players' controls are needed.
+With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code bring up a special demonstration, played on a level that we found no way to reach in ordinary play, then extra objects on the title scene and one last object. Two players' controls are needed.
 
 **Steps:**
 
@@ -2609,7 +2609,7 @@ With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code b
 5. The next demonstration is the special one. Put a credit in during it.
 6. At the title, small figures come in round the planet. Both players hold **Push 1 + Push 2**, and while they are held, press **1 player Start**. One last object then crosses the star map from right to left.
 
-<img src="docs/img/searcharj-secret.gif" width="360" alt="The ranking page with MEG turning from white to yellow, then a demonstration on a green grated floor, a square ring of small figures closing in and opening out on the title, and a dark red shape crossing the bottom of a star map">
+<img src="docs/img/searcharj-secret.gif" width="360" alt="The ranking page with MEG turning from white to yellow, then a demonstration on a green grated floor, on a level that we found no way to reach in ordinary play, a square ring of small figures closing in and opening out on the title, and a dark red shape crossing the bottom of a star map">
 
 *`searcharj` in MAME, from playback of the MEG recording; all inputs given by script; nothing poked. The GIF is made of selected frames and its timing is not to scale.*
 
@@ -2617,11 +2617,19 @@ With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code b
 
 *Left: the special demonstration after the hold and code. Right: the control with no hold, showing the normal one. Each is 600 frames after its demonstration started. The labels on the picture were added.*
 
+**The level.** The special demonstration starts at position `$7200`, the last entry with anything in it in the map table (`$3362DC`). We found no way to reach it in ordinary play. A new game starts at `$0200`. The doorway tables go no higher than `$7100`, and the doorway there leads elsewhere. Scrolling is locked at `$7100`, and no start, continue or fall that we read gives `$7200`. 48 of its 52 different map blocks are on no other screen. Interpretation (our reading, not proved): it looks unfinished, with no enemies, no exit and blank space past its top edge.
+
+The game that follows plays the same as without the secret, in the two minutes compared (one player, first stage, sound not compared).
+
+<img src="docs/img/searcharj-hidden-level.png" width="720" alt="Four screens side by side: the special demonstration, the same green floor in a game, a grey room with a large machine at the last position the doorways reach, and an ordinary green stage 3 floor">
+
+*`searcharj` in MAME. Left to right: the special demonstration (natural); the same place in a game (start position POKED); `$7100`, the highest position the doorways reach (POKED); ordinary stage 3 at `$2A00`, the nearest in style (POKED). The labels on the picture were added.*
+
 **Controls.** With MEG in the table, leaving the hold out gave none of the three effects. So did Right instead of Left as the fifth press.
 
-**Not known:** who or what MEG, URI and AYA are, and what the small figures and the dark red shape are.
+**Not known:** who or what MEG, URI and AYA are, what the small figures and the dark red shape are, and whether SNK meant the level to be played.
 
-**Limits.** Japanese set `searcharj` only, in MAME, not on real hardware. All inputs, name entry included, were given by script, with no memory write. There was one full run for each of the three names, each with the name in 10th place. By the code any of the ten places will do. `searchar` and `searcharu` were not run.
+**Limits.** Japanese set `searcharj` only, in MAME, not on real hardware. All inputs, name entry included, were given by script, with no memory write. There was one full run for each of the three names, each with the name in 10th place. By the code any of the ten places will do. `searchar` and `searcharu` were not run. The account of the level is one person's reading of the code, and runs in MAME: a route that we missed can't be ruled out.
 
 **In the ROM** (main CPU): the names are at `$4CE2` and the code at `$4CEB`. The hold and names are tested at `$4B56` to `$4BD2`, and the code at `$4C04` to `$4CB6`.
 
