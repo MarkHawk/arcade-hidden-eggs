@@ -6,6 +6,8 @@ The rows marked ★ in the [eggs table](#eggs-table) come to 66 finds: 37 new eg
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
+[Ten of the hidden high-score messages in one video](https://www.youtube.com/watch?v=C9G4X3httf8)
+
 | [Bagman](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | [Super Speed Race Junior](#super-speed-race-junior-taito-1985) |
 |---|---|
 | <img src="docs/img/bagman-valadon.gif" width="360" alt="Bagman showing the hidden Valadon ownership screen"> | <img src="docs/img/ssrj-staff-roll.gif" width="360" alt="Super Speed Race Junior showing the hidden development staff roll"> |
@@ -66,10 +68,10 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Snake Pit (Bally Sente)](#snake-pit-bally-sente-1984) | 1984 | A sentence spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=2eiZ2OyoViU) |
 | The Three Stooges (Mylstar) | 1984 | JOE DERITA, JOE BESSER, SHEMP HOWARD, EMIL SITKA AND THANK YOU TED HEALY, SAM LEE, in the default high-score initials | Previously known ([TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheThreeStooges)): a hidden message, no trigger. New here: the two sets, `3stooges` and `3stoogesa`, have the names in different orders | – | – | shown by itself in MAME, no inputs | – |
 | [Space Ace (Cinematronics)](#space-ace-cinematronics-1984) | 1984 | Endless lives | Previously known (Dragon's Lair Project) | earlier | – | real inputs in MAME set the flag in three sets; the saved lives by the code | – |
-| [Demolition Derby's score table (Bally Midway)](#demolition-derbys-score-table-bally-midway-1984) | 1984 | DEMOLITION DERBY spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
-| [Zwackery (Bally Midway)](#zwackery-bally-midway-1984) | 1984 | BRIAN COLIN and EMILS GOLEN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
-| [Wiz Warz (Mylstar)](#wiz-warz-prototype-mylstar-1984) | 1984 (unreleased prototype) | DESIGNED BY FRED A DARMSTADT spelled out backwards in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
-| [Bomb Jack (Tehkan)](#bomb-jack-tehkan-1984) | 1984 | TEHKAN LTD. spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Demolition Derby's score table (Bally Midway)](#demolition-derbys-score-table-bally-midway-1984) | 1984 | DEMOLITION DERBY spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=VgT9QHS_o-0) |
+| [Zwackery (Bally Midway)](#zwackery-bally-midway-1984) | 1984 | BRIAN COLIN and EMILS GOLEN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=UNZ773rsaNA) |
+| [Wiz Warz (Mylstar)](#wiz-warz-prototype-mylstar-1984) | 1984 (unreleased prototype) | DESIGNED BY FRED A DARMSTADT spelled out backwards in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=KAPjYkJpHQ8) |
+| [Bomb Jack (Tehkan)](#bomb-jack-tehkan-1984) | 1984 | TEHKAN LTD. spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=PV3pI4MbhFw) |
 | [Field Day, The Fairyland Story, Halley's Comet, N.Y. Captor (Taito)](#sex-name-replies-taito-198486) | 1984–86 | SEX-name replies | Previously known (TCRF notes most Taito games replace SEX in the score table) | earlier | – | real inputs in MAME; N.Y. Captor gun positions written by script | – |
 | [Return of the Invaders (Taito)](#return-of-the-invaders-taito-1985) | 1985 | Hidden staff credits | Previously known (Gaming Hell, TCRF): the credits trigger. New research: exactly which inputs are required and when, confirmed across all six MAME sets | earlier | – | real inputs in MAME | – |
 | [Super Speed Race Junior (Taito)](#super-speed-race-junior-taito-1985) | 1985 | DEVELOPMENT STAFF roll | ★ New egg (history.dat gives only the text's address) (limited search) | 2026 | 41 | real inputs, several inputs written by script | [watch](https://www.youtube.com/watch?v=OD2G6WiZx4Q) |
@@ -79,7 +81,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Turbo Tag (Bally Midway)](#turbo-tag-prototype-bally-midway-1985) | 1985 (unreleased prototype) | Staff page | ★ New egg (credits text already known from the ROM, The Cutting Room Floor) (limited search) | 2026 | – | real inputs in MAME | [watch](https://www.youtube.com/watch?v=_5tAetmxqnw) |
 | [Combat (Exidy)](#combat-exidy-1985) | 1985 | A name in Morse code | Previously known (The Cutting Room Floor) | earlier | – | real inputs in MAME, gun positions written by script | – |
 | [City Connection (Jaleco)](#city-connection-jaleco-1985) | 1985 | The title stays on the screen in stage 1 (a fault) | Previously known ([Kani Kani Club](https://kani.no.coocan.jp/others/others.htm)). New research: the cause, which set has it, and that the score table can be left behind too | earlier | – | real inputs in MAME | – |
-| [Ping-Pong King (Taito America)](#ping-pong-king-taito-america-1985) | 1985 | PING.PONG spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Ping-Pong King (Taito America)](#ping-pong-king-taito-america-1985) | 1985 | PING.PONG spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=VooF7iK0Mlg) |
 | [Halley's Comet (Taito America)](#halleys-comet-taito-america-1986) | 1986 | Staff list | Previously known (TCRF) | earlier | – | real inputs in MAME | – |
 | [KiKi KaiKai / Knight Boy (Taito)](#kiki-kaikai--knight-boy-taito-1986) | 1986 | Bear and extra life | Previously known (TCRF, arcade-history) | earlier | – | real inputs in MAME | – |
 | [Land Sea Air Squad / Storming Party (Taito)](#land-sea-air-squad--storming-party-taito-1986) | 1986 | Three stick codes | Previously known (TCRF) | earlier | – | real inputs in MAME | – |
@@ -94,8 +96,8 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "YAMAGUCHI,SAKAMOTO / NAKAMURA ,ORIGAMI" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 40 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
 | [Valtric (NMK / Jaleco)](#valtric-nmk--jaleco-1986) | 1986 | "PROGRAMMED BY TOMMY NAKASATO" | ★ New egg (text already known from the ROM, The Cutting Room Floor; no trigger published) (limited search) | 2026 | 40 | real inputs in MAME, timed by script | [watch](https://www.youtube.com/watch?v=hUiJ1fZHloY) |
 | [Solomon's Key (Tecmo)](#solomons-key-tecmo-1986) | 1986 | TEHKAN LTD spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=jrlrZjWwrks) |
-| [Express Raider (Data East)](#express-raider-data-east-1986) | 1986 | SANOMINORU, KITAHARAHA and NOGUCHIMAS spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
-| [Break Thru (Data East)](#break-thru-data-east-1986) | 1986 | AKINA, MIHO and ETUKO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Express Raider (Data East)](#express-raider-data-east-1986) | 1986 | SANOMINORU, KITAHARAHA and NOGUCHIMAS spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=ewKGJ_Wm5hQ) |
+| [Break Thru (Data East)](#break-thru-data-east-1986) | 1986 | AKINA, MIHO and ETUKO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=55x8BWI_exo) |
 | [Lode Runner IV (Irem)](#lode-runner-iv-irem-1986) | 1986 | A greeting from Mikami, "I made this game", spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [Mutant Night (UPL)](#mutant-night-upl-1987) | 1987 | Staff roll | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
 | [Ninja-Kid II (UPL)](#ninja-kid-ii-upl-1987) | 1987 | CREATE STAFF page | Previously known (Kani Kani Club) | earlier | – | real inputs in MAME | – |
@@ -119,11 +121,11 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [Final Blow (Taito)](#final-blow-taito-1988) | 1988 | Four title-screen messages | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=UFjp75nsuL0) |
 | [Kageki (Kaneko / Taito)](#kageki-kaneko--taito-1988) | 1988 | Two cats and a heart on the continue screen | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=PkddTXLfExs) |
 | [Kuri Kinton (Taito)](#kuri-kinton-taito-1988) | 1988 | "© TAITO CORPORATION 1988" during play (needs the Service button inside the cabinet) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 38 | real inputs in MAME, played by script | [watch](https://www.youtube.com/watch?v=mur9IelQEy8) |
-| [Silk Worm (Tecmo)](#silk-worm-tecmo-1988) | 1988 | TECMO, twice, and HARIMOTO.Y spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
-| [Cyber Tank (Coreland)](#cyber-tank-coreland-1988) | 1988 | CORELAND TECHNOLO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Silk Worm (Tecmo)](#silk-worm-tecmo-1988) | 1988 | TECMO, twice, and HARIMOTO.Y spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=VmoMdkQ1-84) |
+| [Cyber Tank (Coreland)](#cyber-tank-coreland-1988) | 1988 | CORELAND TECHNOLO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=iqyiel8zYN8) |
 | [China Gate (Technos Japan)](#china-gate-technos-japan-1988) | 1988 | TULIP, MARCH and GONTA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
-| [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=Lu9qX79XMfQ) |
 | [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
@@ -1156,6 +1158,8 @@ All the rows, in order. Red: `DID`, `ETE`, `MIR`, `OOB`, `LNY`. Blue: `JLN`, `TI
 
 *`demoderb` in MAME, its own TODAYS TOP DRIVERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Demolition Derby on YouTube](https://www.youtube.com/watch?v=VgT9QHS_o-0)
+
 <img src="docs/img/demoderb-table.png" width="360" alt="Demolition Derby's TODAYS TOP DRIVERS page as the game shows it, with five blue and five red scores of 10000">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -1193,6 +1197,8 @@ Interpretation: EMILS GOLEN is Emil S. Golen, with the middle initial run on to 
 
 *`zwackery` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Zwackery on YouTube](https://www.youtube.com/watch?v=UNZ773rsaNA)
+
 <img src="docs/img/zwackery-names.png" width="360" alt="Zwackery's high-score page as the game shows it, with ten pairs of initials, scores from 500000 to 10000 and ranks from ZWACKMASTER to AMATEUR">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -1223,6 +1229,8 @@ Places 1 to 13 read forwards, straight down the rows. Interpretation: "DAN LEE D
 
 *`wizwarz` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Wiz Warz on YouTube](https://www.youtube.com/watch?v=KAPjYkJpHQ8)
+
 <img src="docs/img/wizwarz-designer.png" width="360" alt="Wiz Warz's HALL OF HONOR page as the game shows it, with 21 places from DAN with 10000 to SED with 80">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -1252,6 +1260,8 @@ Tehkan is the name Tecmo used before. The maker's name is also at the bottom of 
 <img src="docs/img/bombjack-tehkan.gif" width="720" alt="Bomb Jack's BEST PLAYERS page with the first letter of each line lighting up in turn, while TEHKAN LTD. is written out beside it">
 
 *`bombjack` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+Video: [Bomb Jack on YouTube](https://www.youtube.com/watch?v=PV3pI4MbhFw)
 
 <img src="docs/img/bombjack-tehkan.png" width="360" alt="Bomb Jack's BEST PLAYERS page as the game shows it: ten scores of 10000, with the initials T.T, E.E, H.H, K.K, A.A, N.N, L.L, T.T, D.D and three full stops">
 
@@ -1508,6 +1518,8 @@ All the rows, in order: `PPM`, `ICE`, `NOT`, `GXY`, `.VH`, `PIA`, `OXY`, `NOA`, 
 <img src="docs/img/ppking-title.gif" width="720" alt="Ping-Pong King's HI-SCORE RANK TABLE page with the first letter of places 1 to 9 lighting up in turn, while PING.PONG is written out beside it">
 
 *`ppking` in MAME, its own HI-SCORE RANK TABLE page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+Video: [Ping-Pong King on YouTube](https://www.youtube.com/watch?v=VooF7iK0Mlg)
 
 <img src="docs/img/ppking-title.png" width="360" alt="Ping-Pong King's HI-SCORE RANK TABLE page as the game shows it, with ten places from PPM to BA">
 
@@ -1790,6 +1802,8 @@ A [Japanese staff list](https://w.atwiki.jp/gmclw/pages/21.html) links Yukihiko 
 
 *`exprraid` in MAME, its own BEST 10 RAIDERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Express Raider on YouTube](https://www.youtube.com/watch?v=ewKGJ_Wm5hQ)
+
 <img src="docs/img/exprraid-names.png" width="360" alt="Express Raider's BEST 10 RAIDERS page as the game shows it, with ten scores from SKN with 150000 to UAS with 7700">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -1819,6 +1833,8 @@ AKINA, MIHO and ETUKO are Japanese women's names. Who they were is not known. Th
 <img src="docs/img/brkthru-names.gif" width="720" alt="Break Thru's BEST 5 PLAYERS page with the three columns of initials lighting up one letter at a time, while AKINA, MIHO and ETUKO are written out beside it">
 
 *`brkthru` in MAME, its own BEST 5 PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+Video: [Break Thru on YouTube](https://www.youtube.com/watch?v=55x8BWI_exo)
 
 <img src="docs/img/brkthru-names.png" width="360" alt="Break Thru's BEST 5 PLAYERS page as the game shows it, with five scores from AME with 15000 to A O with 8000">
 
@@ -2428,6 +2444,8 @@ Interpretation: HARIMOTO is probably a person's name, with the initial Y. That i
 
 *`silkworm` in MAME, its own BEST PLAYERS page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
 
+Video: [Silk Worm on YouTube](https://www.youtube.com/watch?v=VmoMdkQ1-84)
+
 <img src="docs/img/silkworm-tecmo.png" width="360" alt="Silk Worm's BEST PLAYERS page as the game shows it, with five HELI and five JEEP scores of 30000">
 
 *The same page with nothing added. There is no control run, because there is no trigger.*
@@ -2457,6 +2475,8 @@ The message stops at TECHNOLO. The maker was Coreland Technology. Places 1 to 8 
 <img src="docs/img/cybertnk-coreland.gif" width="720" alt="Cyber Tank's FAR OUT PLAYERS page across two screens, with the groups of letters in places 9 to 16 lighting up in turn, while CORELAND TECHNOLO is written out below">
 
 *`cybertnk` in MAME, its own FAR OUT PLAYERS page, across two screens; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+Video: [Cyber Tank on YouTube](https://www.youtube.com/watch?v=iqyiel8zYN8)
 
 <img src="docs/img/cybertnk-coreland.png" width="360" alt="Cyber Tank's FAR OUT PLAYERS page as the game shows it, with places 1 to 10 on the left screen and 11 to 20 on the right">
 
@@ -2555,6 +2575,8 @@ The names are characters from Sazae-san, a long-running Japanese family comic an
 <img src="docs/img/tharrier-names.gif" width="720" alt="Task Force Harrier's high-score page with the five columns of names lighting up one letter at a time, while MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN are written out beside it">
 
 *`tharrier` in MAME, its own high-score page; nothing pressed, nothing poked. The colours and the words at the side were added by us. The game does not highlight anything.*
+
+Video: [Task Force Harrier on YouTube](https://www.youtube.com/watch?v=Lu9qX79XMfQ)
 
 <img src="docs/img/tharrier-names.png" width="360" alt="Task Force Harrier's high-score page as the game shows it, with eight scores from MSNTA with 82400 to NNENN with 8900">
 
