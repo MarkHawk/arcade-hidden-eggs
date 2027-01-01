@@ -2,7 +2,7 @@
 
 Hidden credits, greetings, jokes and ownership screens in 1978–93 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 27 hidden messages that need no trigger, three of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 65 finds: 36 new eggs, 3 new triggers, 2 new finds that are not eggs, and 24 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 66 finds: 37 new eggs, 3 new triggers, 2 new finds that are not eggs, and 24 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -124,6 +124,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [China Gate (Technos Japan)](#china-gate-technos-japan-1988) | 1988 | TULIP, MARCH and GONTA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
+| [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | – |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
 | [Super Burger Time (Data East)](#super-burger-time-data-east-1990) | 1990 | OMAEWASEKA RASIKAKENA TUTIEIKEYO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
@@ -2565,6 +2566,43 @@ The names are characters from Sazae-san, a long-running Japanese family comic an
 
 **Not the same thing:** the hidden staff list in this game's ending is separate. It needs a trigger, and mills5 published it in December 2026.
 
+## SAR - Search And Rescue (SNK, 1989)
+
+**★ New egg (not found in the sources checked) (limited search):**
+
+In the ROM since 1989; first trigger found in the sources checked: 2026.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code bring up a special demonstration, extra objects on the title scene and one last object. Two players' controls are needed.
+
+**Steps:**
+
+1. Enter **MEG**, **URI** or **AYA** as your name in the best ten. The score must be over 5010. At name entry each letter starts at a dot: Up adds one, Push 1 confirms, and a fourth Push 1 ends it. Do not switch off, or the table is lost.
+2. With no credit in, wait for attract mode to show the ranking page.
+3. Before the colour sweep on that page ends, hold all of these together, and keep holding until the name turns yellow:
+   - player 1: **Up, Left, Push 1, Push 2, Start**;
+   - player 2: **Down, Right, Push 1, Push 2, Start**.
+4. Let go of everything and at once enter **Up, Up, Down, Down, Left, Right, Left, Right, Push 1, Push 2**. Centre the controls after every press, the last one included. There are about 3 seconds for the whole code, counted from when the hold was accepted. Player 1 entered it here.
+5. The next demonstration is the special one. Put a credit in during it.
+6. At the title, small figures come in round the planet. Both players hold **Push 1 + Push 2**, and while they are held, press **1 player Start**. One last object then crosses the star map from right to left.
+
+<img src="docs/img/searcharj-secret.gif" width="360" alt="The ranking page with MEG turning from white to yellow, then a demonstration on a green grated floor, a square ring of small figures closing in and opening out on the title, and a dark red shape crossing the bottom of a star map">
+
+*`searcharj` in MAME, from playback of the MEG recording; all inputs given by script; nothing poked. The GIF is made of selected frames and its timing is not to scale.*
+
+<img src="docs/img/searcharj-demo-compare.png" width="720" alt="Left: the special demonstration, two armed figures on a green grated floor. Right: the normal demonstration on a grey tiled floor">
+
+*Left: the special demonstration after the hold and code. Right: the control with no hold, showing the normal one. Each is 600 frames after its demonstration started. The labels on the picture were added.*
+
+**Controls.** With MEG in the table, leaving the hold out gave none of the three effects. So did Right instead of Left as the fifth press.
+
+**Not known:** who or what MEG, URI and AYA are, and what the small figures and the dark red shape are.
+
+**Limits.** Japanese set `searcharj` only, in MAME, not on real hardware. All inputs, name entry included, were given by script, with no memory write. There was one full run for each of the three names, each with the name in 10th place. By the code any of the ten places will do. `searchar` and `searcharu` were not run.
+
+**In the ROM** (main CPU): the names are at `$4CE2` and the code at `$4CEB`. The hold and names are tested at `$4B56` to `$4BD2`, and the code at `$4C04` to `$4CB6`.
+
 ## Pig Out (Leland, 1990)
 
 **★ New hidden message (no trigger) (limited search):**
@@ -3051,6 +3089,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - The Namco entries have not been tried on a real board. Their recordings and scripts are not in this repo. World Stadium's presses were scripted at the pace of a person, not made by hand.
 - The Cinematronics and Leland entries have not been tried on a real board. Their recordings and scripts are not in this repo. Dragon's Lair and Space Ace were run without their discs. All American Football's timings are MAME's, where the memory starts at zero; a real board may differ.
 - Pig Out's rhyme was read from the ROM of both sets and seen on the page of both in MAME. A photo of a real machine also shows it (see [Pig Out](#pig-out-leland-1990)); we have not run it on a board.
+- SAR - Search And Rescue was run on `searcharj` only, in MAME, not on a real board. Its recordings and script are not in this repo. All inputs were given by script.
 - The Clay Pigeon entry has not been tried on a real board. Its recordings and scripts are not in this repo. All eleven makers' names were entered in MAME.
 - The Combat entry has not been tried on a real board. Its recordings and scripts are not in this repo.
 - Cyberball's names were read from the ROM of all three sets and seen on the page of all three in MAME. They have not been checked on a real board.
@@ -3075,7 +3114,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK, Tehkan, Tecmo and Clay Pigeon eggs, and for the new hidden messages, it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK, Tehkan, Tecmo, Clay Pigeon and SAR - Search And Rescue eggs, and for the new hidden messages, it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -3156,6 +3195,8 @@ Not found in the sources checked (limited search): the messages in the default h
 
 Not found in the sources checked (limited search): Au's three special names, Tecmo Bowl's two cheerleader codes, and TEHKAN LTD in Solomon's Key's initials.
 
+Not found in the sources checked (limited search): SAR - Search And Rescue's hidden names and code. Sources checked: web searches in English and Japanese, Arcade History's page for the game, `history.dat` and the MAME cheat file for the game. Old Japanese magazines could not be searched. Nothing found, 31 December 2026.
+
 Not found in the sources checked (limited search): Final Blow's four title messages, Kageki's cats, the triggers for the copyright lines in Exzisus and Kuri Kinton, Liquid Kids' two pages, Racing Beat's mirror texts, Double Axle's hidden wall, Arabian Magic's bear, Dino Rex's BYE-BYE TARABAR and Ring Rage's shaking ring.
 
 Sources checked for those 13 games: December 2026, limited web search in English, with some Japanese. Search results included The Cutting Room Floor (summaries only), arcade-history, GameFAQs, MobyGames, StrategyWiki, Wikipedia, Sudden Desu and Time Extension. Kani Kani Club was read in part.
@@ -3183,6 +3224,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
 - Demolition Derby, Crater Raider and Turbo Tag: follow the steps in each section, with no credits.
 - Zzyzzyxx, Dragon's Lair, Space Ace, Danger Zone, Quarterback and All American Football: follow the steps in each section.
+- SAR - Search And Rescue: follow the steps in its section.
 - Pig Out: switch on, press nothing, and wait about 11 seconds for THE CALORIE GALLERY!
 - Clay Pigeon: follow the steps in its section.
 - Combat: follow the steps in its section, with the sound on.
