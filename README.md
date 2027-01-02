@@ -127,7 +127,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [China Gate (Technos Japan)](#china-gate-technos-japan-1988) | 1988 | TULIP, MARCH and GONTA spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
 | [All American Football (Leland)](#all-american-football-leland-1989) | 1989 | Free play at switch-on (a bug) | ★ New find: free play at switch-on (start-up bug, player-triggered) (limited search) | 2026 | 37 | real inputs in MAME | – |
 | [Task Force Harrier (UPL)](#task-force-harrier-upl-1989) | 1989 | MASUOSAN, SAZAESAN, NORISUKE, TARACHAN and ANAGOKUN spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=Lu9qX79XMfQ) |
-| [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration, on a level we found no way to reach in ordinary play, and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | – |
+| [SAR - Search And Rescue (SNK)](#sar---search-and-rescue-snk-1989) | 1989 | Hidden names MEG, URI and AYA with a ten-press code: special demonstration, on a level we found no way to reach in ordinary play, and extra objects | ★ New egg (not found in the sources checked) (limited search) | 2026 | 37 | all inputs given by script, in MAME | [watch](https://www.youtube.com/watch?v=IIIUjCRsnUY) |
 | [Pig Out (Leland)](#pig-out-leland-1990) | 1990 | A nursery rhyme spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | [watch](https://www.youtube.com/watch?v=4e0cBOgrzMg) |
 | [Liquid Kids (Taito)](#liquid-kids-taito-1990) | 1990 | Two hidden pages after GAME OVER, "COPYRIGHT BY KUMAGAYA LABO" | ★ New egg (not found in the sources checked) (limited search) | 2026 | 36 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=uCMU9nJhRu8) |
 | [Super Burger Time (Data East)](#super-burger-time-data-east-1990) | 1990 | OMAEWASEKA RASIKAKENA TUTIEIKEYO spelled out in the default high-score initials | ★ New hidden message (no trigger) (limited search) | – | – | shown by itself in MAME, no inputs | – |
@@ -2695,6 +2695,8 @@ With MEG, URI or AYA in the best-ten table, a button hold and a ten-press code b
 <img src="docs/img/searcharj-secret.gif" width="360" alt="The ranking page with MEG turning from white to yellow, then a demonstration on a green grated floor, on a level that we found no way to reach in ordinary play, a square ring of small figures closing in and opening out on the title, and a dark red shape crossing the bottom of a star map">
 
 *`searcharj` in MAME, from playback of the MEG recording; all inputs given by script; nothing poked. The GIF is made of selected frames and its timing is not to scale.*
+
+Video: [SAR - Search And Rescue on YouTube](https://www.youtube.com/watch?v=IIIUjCRsnUY)
 
 <img src="docs/img/searcharj-demo-compare.png" width="720" alt="Left: the special demonstration, two armed figures on a green grated floor. Right: the normal demonstration on a grey tiled floor">
 
