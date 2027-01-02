@@ -415,7 +415,7 @@ Interpretation: the first six keys and the last three spell NICHIBUTU, the maker
 | 1st | Credits bet |
 | 2nd | Credits paid out |
 | 3rd | Credits the game still owes the players: the first number times the pay-out rate, less the second, never below 0. The Pay Out Rate switch sets the rate, from 16/32 to 31/32 |
-| 4th | Where the game starts refusing hands, in han (the points that rank a winning hand). During play it is the value of the cheapest hand that, at the current bet, pays more than the third number. 255 means every hand can be paid, 0 that nothing is owed. After a win it says instead whether a double-up can be paid: 1 yes, 0 no |
+| 4th | Where the game starts refusing hands, in han (the points that rank a winning hand). It is set again after each credit bet, to the value of the cheapest hand that, at the current bet, pays more than the third number. 255 means every hand can be paid, 0 that nothing is owed. After a win it says instead whether a double-up can be paid: 1 yes, 0 no |
 
 **What they reveal: pay-out control.** If a tile would complete a winning hand for the player, and the hand is worth the fourth number or more, the game swaps the tile for a random one. It does this in two places: to the player's own draw, before it is shown, and to the computer's discard, as it is thrown. The limit rises as more is owed. No switch setting turns this off.
 
