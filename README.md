@@ -419,7 +419,7 @@ Interpretation: the first six keys and the last three spell NICHIBUTU, the maker
 
 **What they reveal: pay-out control.** If a tile would complete a winning hand for the player, and the hand is worth the fourth number or more, the game swaps the tile for a random one. It does this in two places: to the player's own draw, before it is shown, and to the computer's discard, as it is thrown. The limit rises as more is owed. No switch setting turns this off.
 
-The general idea was already known. A player's [blog post of 2009](http://migzou.blog84.fc2.com/blog-entry-238.html) said that bet mahjong games of this kind swing the odds back after paying out. It gives no password and no tile swap.
+The idea behind this was already published. A [blog post of 15 March 2009](http://migzou.blog84.fc2.com/blog-entry-238.html), about strip mahjong conversions of Royal Mahjong, says that credit-bet mahjong games of this kind, at the highest pay-out setting, are programmed to swing the odds back to the player after taking a certain number of coins. What this page adds, not found in the sources checked, is the password, the four numbers and how the swap works.
 
 Interpretation: it keeps the pay-out near the operator's setting, and the password lets an operator check on it.
 
@@ -3237,7 +3237,7 @@ Published, and not claimed here:
 
 - The rows marked "Previously known" name their sources in the label. These include TCRF (The Cutting Room Floor), arcade-history,
   the Atari Compendium, StrategyWiki, Lost in Translation, Gaming Hell, the shmups wiki and the Arcade Museum forum.
-- The general idea behind Royal Mahjong's tile swap was already known: a player's [blog post of 2009](http://migzou.blog84.fc2.com/blog-entry-238.html) said that bet mahjong games of this kind swing the odds back after paying out. It gives no password and no tile swap.
+- The general idea behind Royal Mahjong's tile swap was already published, in a [blog post of 15 March 2009](http://migzou.blog84.fc2.com/blog-entry-238.html) about strip mahjong conversions of Royal Mahjong, not the original. The writer bought a board and played it. The post says that credit-bet mahjong games of this kind, at the highest pay-out setting, are programmed to swing the odds back to the player after taking a certain number of coins, and its tip was to play after someone who had lost heavily. It shows no code, and mentions no password, four numbers or tile swap.
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
 - The rows of three score tables, but not the messages in them: Demolition Derby's by The History of How We Play ([14 May 2023](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/)), Zwackery's by [Arcade History](https://www.arcade-history.com/?n=zwackery-model-385&page=detail&id=3262), which also names Brian Colin and Emil S. Golen as designers, and Wiz Warz's by [Arcade History](https://www.arcade-history.com/?n=wiz-wars&page=detail&id=3462), which names Fred Darmstadt as designer. Screenshots of the tables of Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were already online.
@@ -3280,7 +3280,7 @@ Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
 
-Not found in the sources checked (limited search): Royal Mahjong's password, its four numbers and the tile swap. Searched on 1 January 2027. Operator manuals and old Japanese magazines were not searched. MAME's `royalmah.cpp` driver (0.285) has no comment about this password; it notes a different one for later Dynax games.
+Not found in the sources checked (limited search): Royal Mahjong's password, its four numbers and the tile swap. Searched on 1 January 2027. Not searched: operator manuals, old Japanese magazines, and "Nichibutsu Dokuhon" (2014), a fan book about Nichibutsu by the writer of that blog post. MAME's `royalmah.cpp` driver (0.285) has no comment about this password; it notes a different one for later Dynax games.
 
 Not found in the sources checked (limited search): The Pit's free game at switch-on. Sources checked: a short web search (24 December 2026).
 
