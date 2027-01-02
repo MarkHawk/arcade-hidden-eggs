@@ -1,8 +1,8 @@
 # Hidden arcade Easter eggs
 
-Hidden credits, greetings, jokes and ownership screens in 1978–93 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code is listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 27 hidden messages that need no trigger, three of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
+Hidden credits, greetings, jokes and ownership screens in 1978–93 arcade games, triggered by player actions but not part of normal gameplay. One operator screen reached by a secret code and one hidden operator password are listed too. So are two start-up bugs that give a free game, a fault that leaves the title on the screen, and 27 hidden messages that need no trigger, three of them already known. [Williams' hidden screens](#williams-hidden-screens) are grouped together. Found by reading the original ROMs and confirmed in MAME; the individual sections say which triggers were replayed, which entries were read from the ROM table and where recordings exist.
 
-The rows marked ★ in the [eggs table](#eggs-table) come to 66 finds: 37 new eggs, 3 new triggers, 2 new finds that are not eggs, and 24 new hidden messages.
+The rows marked ★ in the [eggs table](#eggs-table) come to 67 finds: 37 new eggs, 3 new triggers, 3 new finds that are not eggs, and 24 new hidden messages.
 
 [Watch the new finds on YouTube](https://www.youtube.com/playlist?list=PLLIbQ13-Vagg)
 
@@ -21,7 +21,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 - **★ New egg (what was known before):** no earlier report of it appearing in play. A hidden signature counts even when it needs a switch inside the cabinet; the row says so.
 - **★ New trigger (what was known before):** reported appearing in play before, but the steps were never published, or were wrong or incomplete.
 - **Previously known (source):** the steps, or the hidden message, were already published.
-- **★ New find (what it is) (limited search):** a player-triggered start-up bug, not a planted egg. Short web searches in December 2026 were the check.
+- **★ New find (what it is) (limited search):** something that is not a planted egg: a player-triggered start-up bug, or a hidden operator password. Short web searches in December 2026 and January 2027 were the check.
 - **★ New hidden message (no trigger) (limited search):** Hidden message: something hidden on a screen the game shows by itself. The player does nothing to bring it up, so it is not counted as an egg.
 - **Trigger found in the code; one manual checked:** an operator screen, not an egg. The Mr. Do's Castle manual does not mention it; the other games' manuals have not been checked. A short web search (23 December 2026) found no earlier report.
 
@@ -39,6 +39,7 @@ This repo holds hidden features outside normal gameplay that are triggered by a 
 | [12 Universal games](#universals-operator-statistics-screen-198187) | 1981–87 | Operator statistics screen | Trigger found in the code; one manual checked (Mr. Do's Castle: no mention), the others not | – | – | real inputs in MAME | – |
 | [Stargate (Williams)](#stargate-williams-1981) | 1981 | Ownership screen | Previously known (Sean Riddle, 1997) | earlier | – | real inputs in MAME | – |
 | Eliminator (Gremlin) | 1981 | MLH AND MEX AND LBC AND SRH AND THE KID, in the default high-score initials | Previously known ([The History of How We Play](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/), which explains the initials and the ANDs): a hidden message, no trigger | – | – | shown by itself in MAME in two sets, no inputs; the other three by the ROM | – |
+| [Royal Mahjong (Nichibutsu)](#royal-mahjong-nichibutsu-1981) | 1981 | Operator password spelling the maker's name, entered in the test screen: shows four pay-out control numbers | ★ New find: hidden operator password, not an egg (limited search) | 2027 | 46 | inputs given by script in MAME | – |
 | [Bagman / Le Bagnard / Super Bagman (Valadon Automation)](#bagman--le-bagnard--super-bagman-valadon-automation-1982) | 1982 | Valadon credit screen (ownership mark, see [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/README.md#bagman-valadon-automation-1982)) | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=kZjbU3XqnH0) |
 | [Zoo Keeper (Taito America)](#zoo-keeper-taito-america-1982) | 1982 (see note) | Programmer credit | ★ New egg (not found in the sources checked) (limited search) | 2026 | 44 | real inputs, diagonal written by script | [watch](https://www.youtube.com/watch?v=GR7b_8pAd5A) |
 | [The Pit (Zilec)](#the-pit-zilec-1982) | 1982 | Hidden free game at switch-on (a bug) | ★ New find: hidden free game (start-up bug, player-triggered) (limited search) | 2026 | 44 | real inputs in MAME | [watch](https://www.youtube.com/watch?v=1NsLlGx7M1A) |
@@ -386,6 +387,86 @@ The released Mr. Do! sets and the current `docastle` and `docastle2` do not have
 | <img src="docs/img/dorunrun-statistics.png" width="360" alt="Do! Run Run statistics screen with operating hours, total plays and two columns of counts"> | <img src="docs/img/idsoccer-statistics.png" width="360" alt="Indoor Soccer statistics screen with income, extra-time and score counts for two players"> |
 
 *`dorunrun` and `idsoccer` in MAME, from recordings of real inputs; nothing poked.*
+
+## Royal Mahjong (Nichibutsu, 1981)
+
+**★ New find: hidden operator password, not an egg (limited search):**
+
+In the ROM since 1981; first trigger found in the sources checked: 2027.
+
+Limited search: see [the sources checked](#prior-art-and-sources-checked).
+
+This is not a player's Easter egg. It is a password for the operator, entered in the test screen. It shows four numbers from the game's pay-out control. The Pay Out Rate switch is a normal operator setting and is no secret.
+
+**Steps**, in the set `royalmj` (version 1.13), with MAME's control names:
+
+1. Press **Service Mode** (it stays on). Wait about five seconds for the test screen to finish drawing. Keys pressed before that are lost.
+2. Press the **P1 Mahjong** keys **N, I, C, H, I, B**, then **P1 Mahjong Double Up**, **P1 Mahjong Take Score**, **P1 Mahjong Double Up**.
+3. Set the number to the right of BACK UP to **1981**. P1 Mahjong A, B, C and D each step one digit, first to last. C and B have already moved two digits while the password went in. Set D first and A last: D also means "on", so finishing on D might switch it on at once (read in the code, not tried). BACK UP changes to **PASS UP**.
+4. Press **P1 Mahjong D** for on. Nothing on the screen says so, and the last digit moves on to 2. **P1 Mahjong E** switches it off.
+5. Press **Service Mode** again to leave. Insert a coin and press **P1 Mahjong Bet**. Four numbers appear under the pay table, and change with each bet.
+
+Interpretation: the first six keys and the last three spell NICHIBUTU, the maker's name, with the Double Up, Take Score and Double Up keys standing in for U, T and U.
+
+**The four numbers**, left to right. Their meanings are read from the code.
+
+| Number | What it is |
+|---|---|
+| 1st | Credits bet |
+| 2nd | Credits paid out |
+| 3rd | Credits the game still owes the players: the first number times the pay-out rate, less the second, never below 0. The Pay Out Rate switch sets the rate, from 16/32 to 31/32 |
+| 4th | Where the game starts refusing hands, in han (the points that rank a winning hand). During play it is the value of the cheapest hand that, at the current bet, pays more than the third number. 255 means every hand can be paid, 0 that nothing is owed. After a win it says instead whether a double-up can be paid: 1 yes, 0 no |
+
+**What they reveal: pay-out control.** If a tile would complete a winning hand for the player, and the hand is worth the fourth number or more, the game swaps the tile for a random one. It does this in two places: to the player's own draw, before it is shown, and to the computer's discard, as it is thrown. The limit rises as more is owed. No switch setting turns this off.
+
+Interpretation: it keeps the pay-out near the operator's setting, and the password lets an operator check on it.
+
+**Proved in MAME**, with inputs given by script and no memory writes. Memory was read to follow what happened.
+
+- The password gives PASS UP, and D switches the numbers on. With the last key wrong (P1 Mahjong Flip Flop), the screen stays at BACK UP and no numbers appear.
+- The setting stays on after MAME is started again with its saved memory. E switches it off (seen in memory, not on the screen).
+- After nine credits bet at 31/32, the numbers were 9, 0, 7 and 1: 7 owed, with the game's rounding down.
+- The tile swap was run separately, without the password: 105 hands at the lowest switch setting and 105 at the highest, 3 credits a hand, each setting starting from empty memory.
+
+| | Lowest setting (16/32) | Highest setting (31/32) |
+|---|---:|---:|
+| Winning tiles tested against the limit | 39 | 28 |
+| Swapped: player's draw | 10 | 5 |
+| Swapped: computer's discard | 12 | 3 |
+| Let through | 17 | 20 |
+
+All 67 tests followed the rule. This is one small run, at one bet size and one way of playing, so the counts do not give the odds of anything.
+
+**Read in the code only**, not seen running:
+
+- The numbers after a winning hand, and a second number above 0.
+- A limit of 0 (every winning tile refused), and limits of 11, 128 or 255.
+- The swap on the extra tile that can be bought after a hand runs out.
+- **The double-up.** After a win, if twice the win cannot be paid, the card always falls on the losing side.
+- The power-on check clears the saved memory if it fails, which would switch the numbers off.
+
+**Not known:** whether a real board keeps the setting in its battery memory, and what tiles a real board would deal. It was not tried on hardware.
+
+**Other sets.** None of them was run.
+
+- `openmj`, `royalmah`, `janoha`, `janohb`, `janyoup2`, `janyoup2a`, `janyoup2702`, `janputera`: code matches, not run. In the last four sets named, the sum for the fourth number runs extra code that was not read, so its meaning may differ.
+- `janoh`, `janputer`: the password code matches, not run. The tile swap calls or uses different code, so the account of the swap may not hold for them.
+- `rkjanoh2`: the same routine, but its key labels have moved, so the password cannot be typed.
+- `tahjong`: the table and routine were not found. `janyou`: not checked.
+
+<img src="docs/img/royalmj-password-pair.gif" width="720" alt="Royal Mahjong, two runs side by side: on the left, with the password, the test screen says PASS UP and four numbers appear on the betting screen; on the right, with the last key wrong, it stays at BACK UP and no numbers appear">
+
+*Left: `royalmj` with the password. Right: the control, with the last key wrong. Both in MAME, played back from recordings of inputs given by script; nothing poked.*
+
+| PASS UP | The four numbers |
+|---|---|
+| <img src="docs/img/royalmj-pass-up.png" width="360" alt="The test screen showing PASS UP and 1981"> | <img src="docs/img/royalmj-numbers.png" width="360" alt="The betting screen with the numbers 9, 0, 7 and 1 under the pay table"> |
+
+*Left: the test screen once the password and 1981 are in. Right: the betting screen after nine credits bet, showing 9, 0, 7 and 1. `royalmj` in MAME, nothing poked.*
+
+<img src="docs/img/royalmj-tile-swap.png" width="360" alt="A hand in play with a 4 of circles drawn at the far right, given in place of a winning 6 of bamboo">
+
+*The tile given instead: the 4 of circles, at the far right (N). The tile refused was a 6 of bamboo, which the screen never shows; it was read from memory. With the 7 and 8 of bamboo in hand it would have won, for 4 han (15 credits at a bet of 3), with a limit of 3 and 6 credits owed. From a separate run at the lowest setting, without the password: inputs given by script, nothing poked.*
 
 ## Williams' hidden screens
 
@@ -3111,6 +3192,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
 - For the operator screen, the search for earlier reports was a short web search and one manual, Mr. Do's Castle, read as scanned text that is incomplete in places. The other games' manuals have not been checked.
 - The operator screen's codes were read from each set's table. Loss of the counters at power-off follows from the drivers and the boot code; only a soft reset was tried. In the games with Button 1 codes, one DIP switch is read by the test for leaving the screen, so with it changed Left may not close it (read from the code, not run).
 - Williams' hidden screens have not been tried on a cabinet. Their recordings and scripts are not in this repo. MAME was started from [saved settings memory](#saved-settings-memory), which holds the factory settings.
+- Royal Mahjong was run on `royalmj` only, in MAME, not on a real board. Its recordings and scripts are not in this repo. All inputs were given by script. The tile swap was a small test; the double-up result is from the code only.
 - The Pit's free game has not been tried on a real board. Its recordings and scripts are not in this repo.
 - Snake Pit's sentence was read from the ROM of both sets and seen on the page of `snakepit` in MAME. It has not been checked on a real board.
 - The Bally Midway entries have not been tried on a real board. Their recordings and scripts are not in this repo.
@@ -3144,7 +3226,7 @@ Not in the table above. Each was seen only with a memory write ("poked"), so non
   are accounted for by the ROM table.
 - The Return of the Invaders credits trigger is a recorded run of real inputs; the recording is not committed. The six-input combination was
   not tried by hand.
-- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK, Tehkan, Tecmo, Clay Pigeon and SAR - Search And Rescue eggs, and for the new hidden messages, it rests on a limited
+- "Not found in the sources checked" rests on the sources listed below for each game. For the new Taito, Bagman, Bally Midway, UPL, Data East, Namco, Cinematronics, Leland, Jaleco, NMK, Tehkan, Tecmo, Clay Pigeon and SAR - Search And Rescue eggs, for Royal Mahjong's password, and for the new hidden messages, it rests on a limited
   search: see [Prior art and sources checked](#prior-art-and-sources-checked). If you know of an earlier report, open an issue; I'd love to hear it.
 
 ### Prior art and sources checked
@@ -3153,6 +3235,7 @@ Published, and not claimed here:
 
 - The rows marked "Previously known" name their sources in the label. These include TCRF (The Cutting Room Floor), arcade-history,
   the Atari Compendium, StrategyWiki, Lost in Translation, Gaming Hell, the shmups wiki and the Arcade Museum forum.
+- The general idea behind Royal Mahjong's tile swap was already known: a player's [blog post of 2009](http://migzou.blog84.fc2.com/blog-entry-238.html) said that bet mahjong games of this kind swing the odds back after paying out. It gives no password and no tile swap.
 - Journey's steps are on arcade-history, StrategyWiki and The Cutting Room Floor; Domino Man's staff page is on the Atari
   Compendium and The Cutting Room Floor; Discs of Tron's is in the Arcade Museum forum thread "Hidden messages in roms".
 - The rows of three score tables, but not the messages in them: Demolition Derby's by The History of How We Play ([14 May 2023](https://thehistoryofhowweplay.wordpress.com/2023/05/14/arcade-authorship-high-score-table-credits/)), Zwackery's by [Arcade History](https://www.arcade-history.com/?n=zwackery-model-385&page=detail&id=3262), which also names Brian Colin and Emil S. Golen as designers, and Wiz Warz's by [Arcade History](https://www.arcade-history.com/?n=wiz-wars&page=detail&id=3462), which names Fred Darmstadt as designer. Screenshots of the tables of Bomb Jack, Ping-Pong King, Express Raider, Silk Worm and Cyber Tank were already online.
@@ -3194,6 +3277,8 @@ For Return of the Invaders, MAME's [driver](https://github.com/mamedev/mame/blob
 Gaming Hell: https://www.gaminghell.co.uk/ReturnOfTheInvaders.html
 
 Not found in the sources checked (limited search): Space Panic's hidden second line. Sources checked: MAME's `cosmic.cpp` driver (0.285) and a short web search (23 December 2026). The Cutting Room Floor was not checked: it does not permit automated access. This repo's own author also describes the line in [arcade-bootleg-traps](https://github.com/MarkHawk/arcade-bootleg-traps/blob/main/docs/universal-space-panic.md#the-hidden-second-line).
+
+Not found in the sources checked (limited search): Royal Mahjong's password, its four numbers and the tile swap. Searched on 1 January 2027. Operator manuals and old Japanese magazines were not searched. MAME's `royalmah.cpp` driver (0.285) has no comment about this password; it notes a different one for later Dynax games.
 
 Not found in the sources checked (limited search): The Pit's free game at switch-on. Sources checked: a short web search (24 December 2026).
 
@@ -3249,6 +3334,7 @@ rebuilt by writing the analogue and DIP fields of a recorded coin-and-Start base
 - Fire One: enter T, M, I with Button 1 and hold Button 2; the credits should show.
 
 - Williams' hidden screens: follow the steps in [each section](#williams-hidden-screens).
+- Royal Mahjong: follow the steps in its section, starting with empty saved memory.
 - Space Panic: insert a coin and hold Button 1 + Right + 1P Start.
 - The Pit: switch on and hold 1P Start, with no coin.
 - Snake Pit: switch on with fresh saved memory, press nothing, and wait about 20 seconds for the HIGH SCORES page.
