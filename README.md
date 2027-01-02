@@ -414,10 +414,12 @@ Interpretation: the first six keys and the last three spell NICHIBUTU, the maker
 |---|---|
 | 1st | Credits bet |
 | 2nd | Credits paid out |
-| 3rd | Credits the game still owes the players: the first number times the pay-out rate, less the second, never below 0. The Pay Out Rate switch sets the rate, from 16/32 to 31/32 |
+| 3rd | Credits the game still owes the players: the first number times the pay-out rate, less the second, never below 0. The Pay Out Rate switch sets the rate, from 16/32 to 31/32. The game adds up the rate's halves, quarters and so on down to thirty-seconds, rounding each part down, so the result can be lower than exact arithmetic gives |
 | 4th | Where the game starts refusing hands, in han (the points that rank a winning hand). It is set again after each credit bet, to the value of the cheapest hand that, at the current bet, pays more than the third number. 255 means every hand can be paid, 0 that nothing is owed. After a win it says instead whether a double-up can be paid: 1 yes, 0 no |
 
 **What they reveal: pay-out control.** If a tile would complete a winning hand for the player, and the hand is worth the fourth number or more, the game swaps the tile for a random one. It does this in two places: to the player's own draw, before it is shown, and to the computer's discard, as it is thrown. The limit rises as more is owed. No switch setting turns this off.
+
+The general idea was already known. A player's [blog post of 2009](http://migzou.blog84.fc2.com/blog-entry-238.html) said that bet mahjong games of this kind swing the odds back after paying out. It gives no password and no tile swap.
 
 Interpretation: it keeps the pay-out near the operator's setting, and the password lets an operator check on it.
 
@@ -425,7 +427,7 @@ Interpretation: it keeps the pay-out near the operator's setting, and the passwo
 
 - The password gives PASS UP, and D switches the numbers on. With the last key wrong (P1 Mahjong Flip Flop), the screen stays at BACK UP and no numbers appear.
 - The setting stays on after MAME is started again with its saved memory. E switches it off (seen in memory, not on the screen).
-- After nine credits bet at 31/32, the numbers were 9, 0, 7 and 1: 7 owed, with the game's rounding down.
+- After nine credits bet at 31/32, the numbers were 9, 0, 7 and 1: 7 owed, because the game rounds each part down separately (4 + 2 + 1, then nothing for the sixteenth and thirty-second).
 - The tile swap was run separately, without the password: 105 hands at the lowest switch setting and 105 at the highest, 3 credits a hand, each setting starting from empty memory.
 
 | | Lowest setting (16/32) | Highest setting (31/32) |
